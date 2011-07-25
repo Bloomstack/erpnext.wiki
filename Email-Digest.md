@@ -1,6 +1,6 @@
-### Feature: Email Digest
+### Objective: 
 
-### Objective: To send daily, weekly notifications to users about activity in the system
+To send daily, weekly notifications to users about activity in the system
 
 ### Digest Info:
 
