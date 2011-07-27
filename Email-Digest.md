@@ -19,6 +19,9 @@ To send daily, weekly notifications to users about activity in the system
 2. Select users who will get this info - in a table
   - User, Daily (check), Weekly (check)
 
-## Design
+## To Do
 
-1. Need only dicts, can create a custom UI for this?
+1. Style
+2. Queries (for getting data)
+3. Email composition
+4. Scheduler
