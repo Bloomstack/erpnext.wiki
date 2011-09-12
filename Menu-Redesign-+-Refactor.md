@@ -9,12 +9,21 @@ to hide / show features based on user preferences
 
 ## Type of Features
 
-- Function based - example: Project, Inventory
+- Function based - example: Project, Inventory, Import, Export
 - Country based - example: Country Settings - India
 
 ## Industry Type
 
 - Keep features enabled / disabled based on Industry Type
+
+## Structure
+
+There will be main config dictionaries
+
+- feature-field (Brahma)
+- feature-module
+- industry-feature
+- module-subitem (currently in db)
 
 ## To do
 
