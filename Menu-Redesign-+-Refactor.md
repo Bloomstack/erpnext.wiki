@@ -21,6 +21,7 @@ to hide / show features based on user preferences
 There will be main config dictionaries
 
 - feature-field (Brahma)
+- feature-doctype
 - feature-module
 - industry-feature
 - module-subitem (currently in db)
