@@ -18,3 +18,8 @@ Welcome to the ERPNext wiki!
 **ERPNext as SaaS**
 
  ERPNext is provided as a SaaS product at [_www.erpnext.com_](htttp://www.erpnext.com) for a very small cost.
+
+Connect with us at:
+
+twitter: @erpnext
+irc    : Freenode - #erpnext
