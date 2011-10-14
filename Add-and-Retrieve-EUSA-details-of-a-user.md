@@ -10,8 +10,8 @@ We need a new master table _tabEUSA_ for storing EUSA name along with its descri
 2. If there is no serial number, then the invoice would have to be found first from which the EUSA option can be viewed.
 
 Altered(A)/New(N) Table list  
-1. _tabEUSA_       (N)    
-2. _tabItem_       (A)  
+1. _tabEUSA_       (N)
+2. _tabItem_       (A)
 3. _tabSerial No_  (A)  
 4. _tabRV Detail_  (A)  
 
