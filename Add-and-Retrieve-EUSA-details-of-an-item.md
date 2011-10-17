@@ -11,12 +11,20 @@ We need a new master table _tabEUSA_ for storing EUSA name along with its descri
 
 Altered(A)/New(N) Table list  
 1. _tabServiceAgreement_       (N)
+From  :A new doctype for entering these details need to be created.
 Column:
-a:ServiceAgreementName:Name used to refer to an Agreement.(alphanum)   
-b:ServiceAgreementDescription:Description of Service Agreement.(Text)
-c:DefaultAgreemnt:One of that will be default company
-2. _tabItem_       (A)  
+a:ServiceAgreementName:Name used to refer to an Agreement.(Alphanumeric)     
+b:ServiceAgreementDescription:Description of Service Agreement.(Text)  
+c:DefaultAgreemnt:One of that will be the default for all items without preset agreement.(For items which doesn't have compulsory Service Agreements).If there is no agreement set a doc with no agreement or something. - True or false
+d:isActive :Is an active agrement or not
+2. _tabItem_                   (A)  
+From  :'Create a new item' doctype - following columns will be appended along with the existing columns. 
+Columns:
+a:isServiceAgreementCompulsory:Is Service Agreement Necessary for that particular item.
+b:SetDefaultServiceAgreement:Set a Service Agreement for a particular item.
+#c:AllowedAgreements :Allowed agreement options for a particular 
 3. _tabSerial No_  (A)    
 4. _tabRV Detail_  (A)    
 
+# - Optional
 **Implementation**
