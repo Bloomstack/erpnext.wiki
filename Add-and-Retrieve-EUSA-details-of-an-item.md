@@ -18,13 +18,17 @@ b:ServiceAgreementDescription:Description of Service Agreement.(Text)
 c:DefaultAgreemnt:One of that will be the default for all items without preset agreement.(For items which doesn't have compulsory Service Agreements).If there is no agreement set a doc with no agreement or something. - True or false
 d:isActive :Is an active agrement or not
 2. _tabItem_                   (A)  
-From  :'Create a new item' doctype - following columns will be appended along with the existing columns. 
+From   :'Create a new item' doctype - following columns will be appended along with the existing columns. 
 Columns:
 a:isServiceAgreementCompulsory:Is Service Agreement Necessary for that particular item.
 b:SetDefaultServiceAgreement:Set a Service Agreement for a particular item.
-#c:AllowedAgreements :Allowed agreement options for a particular 
-3. _tabSerial No_  (A)    
+#c:AllowedAgreements :Allowed agreement options for a particular item.
+3. _tabSerial No_              (A)  
+From   : If an Agreement is necessary for a sale - then Quotation doctype and Sales Invoice doctype page 
+Columns:
+a:ServiceAgreements:For that Service Agreement
 4. _tabRV Detail_  (A)    
 
 # - Optional
+PS:If a cost is accompanied along with a Service Agreement then a column in its master should be added which has the price. 
 **Implementation**
