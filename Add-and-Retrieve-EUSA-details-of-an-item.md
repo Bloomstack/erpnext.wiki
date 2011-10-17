@@ -10,7 +10,11 @@ We need a new master table _tabEUSA_ for storing EUSA name along with its descri
 2. If there is no serial number, then the invoice would have to be found first from which the EUSA option can be viewed.
 
 Altered(A)/New(N) Table list  
-1. _tabEUSA_       (N)  
+1. _tabServiceAgreement_       (N)
+Column:
+a:ServiceAgreementName:Name used to refer to an Agreement.(alphanum)   
+b:ServiceAgreementDescription:Description of Service Agreement.(Text)
+c:DefaultAgreemnt:One of that will be default company
 2. _tabItem_       (A)  
 3. _tabSerial No_  (A)    
 4. _tabRV Detail_  (A)    
