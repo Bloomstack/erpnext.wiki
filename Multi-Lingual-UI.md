@@ -1,4 +1,4 @@
-### View ###
+### DocLayer ###
 The rendering of a view will be done in the following order:
 
 1. Text Files
@@ -11,11 +11,10 @@ The rendering of a view will be done in the following order:
     
     The table will have the following columns:
     * Language
-    * Base (Base Record)
-    * Label
-    * Importance (A Number)
+    * Base (Base record)
+    * zIndex (A number signifying hierarchy of rendering)
    
-    Depending on the user's language selection and the order of importance of the record, the consequent layers of view will be loaded. Only the changed values of columns will be stored. The rest will be stored as null.
+    Depending on the user's language selection and the order of zIndex of the record, the consequent layers of view will be loaded. Only the changed values of columns will be stored. The rest will be stored as null.
 
 ***
 
@@ -27,11 +26,28 @@ The rendering of a view will be done in the following order:
 ***
 
 ### Implementation Stages ###
-- DocView architecture using TDD
-- DocView caching using localStorage
+
+- DocLayer architecture using TDD
+   - loading - load from files (if module exists), then from base sorted by zIndex
+   - rendering only on client side (???)
+
+- DocLayer editing
+
+   - if layer, then show full rendered layer upto that zIndex for editing
+   - on saving, save diff with the previous rendered layer
+   - new layer, assume zIndex=(max+1)
+   - validate zIndex before saving (zIndex must be unique)
+   - load all individual records with zIndex and render dynamically onchange of zIndex
+
+- DocLayer caching & rendering in client (docstore js)
+
+- Rendering
+   - based on "__base", "__lang" and "__zIndex"
+
 - Translations using Google Translate API
 
-### DocView Architecture ###
+### Discussion ###
+
 - If a table (say tabDoctype) contains a column 'module', search for [path to the module]/doctype/[name]/[name].txt
 - If file exists, import JSON dict from the file. This will form the set of base records on which customizations, if any, will be applied in order of importance. Then apply the [name] record over the JSON dict imported from the file.
 - If file doesn't exists, then the [name] record forms the base record on which customizations, if any, will be applied in order of importance.
