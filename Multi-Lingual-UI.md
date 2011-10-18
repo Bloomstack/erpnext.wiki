@@ -32,9 +32,9 @@ The rendering of a view will be done in the following order:
 - Translations using Google Translate API
 
 ### DocView Architecture ###
-- If a table (say tabDoctype) contains a column 'module', search for <path to the module>/doctype/<name>/<name>.txt
-- If file exists, import JSON dict from the file. This will form the set of base records on which customizations, if any, will be applied in order of importance. Then apply the <name> record over the JSON dict imported from the file.
-- If file doesn't exists, then the <name> record forms the base record on which customizations, if any, will be applied in order of importance.
+- If a table (say tabDoctype) contains a column 'module', search for [path to the module]/doctype/[name]/[name].txt
+- If file exists, import JSON dict from the file. This will form the set of base records on which customizations, if any, will be applied in order of importance. Then apply the [name] record over the JSON dict imported from the file.
+- If file doesn't exists, then the [name] record forms the base record on which customizations, if any, will be applied in order of importance.
 - While applying the layers of customization, the records maybe filtered according to any criteria/column (say language), and only those records with the required criteria will be applicable as customization layers and these will be applied in order of importance. This will allow, for a start, language based DocViews. Taken further, it can be used to create highly personalized views.
 
 
