@@ -1,35 +1,20 @@
-### DocLayer ###
-The rendering of a view will be done in the following order:
+# A. DocLayer
 
-1. Text Files
-
-    If a text file exists, it will be loaded as the first layer.
-2. Table
-   
-    Then, the corresponding table will be referenced for a base record. This base record will hold all properties, and no value will be null.
-3. Secondary view layers
-    
-    The table will have the following columns:
-    * Language
-    * Base (Base record)
-    * zIndex (A number signifying hierarchy of rendering)
-   
-    Depending on the user's language selection and the order of zIndex of the record, the consequent layers of view will be loaded. Only the changed values of columns will be stored. The rest will be stored as null.
-
-***
-
-#### Example: ####
-
-* For DocType Account, there will be a text file, which is a JSON dict containing required specifications. This will be pulled first while rendering the view.
-* Then from tabDoctype, it will fetch the base record for DocType Account which will have any changes made on the default text specifications.
-* Then from tabDoctype, it will fetch the secondary records of DocType Account for, say, English language and render a view depending on the importance of the secondary record. The lower the importance value (just like rank), the later that specification is applied. The non changed values in secondary records are kept null.
+DocLayer is a pattern by which we can layer any record (doc) in the system with masks or layers. These layers will be rendered on the client side and will over-ride properties of the layers below it. This pattern will used to implement multi-lingual views as well as customizations in DocTypes   
 
 ## Design / Implementation
 
-#### DocLayer - serverside (in doc.py)
+#### Additional Columns
+    The table will have the following columns:
+    * `__lang`: Language
+    * `__base`: Base record
+    * `__zIndex`: A number signifying hierarchy of rendering
+
+#### DocLayer - serverside
    - make_layered method will add additional columns in the table to make it layerable
-   - loading - load from files (if module exists), then from base sorted by zIndex
-   - rendering only on client side (???)
+   - loading - load from files (if module exists), then from base sorted by zIndex  (in doc.py)
+   - install_language method
+      - import .txt files for that record and language in the db
 
 #### Editing
    - if layer, then show full rendered layer upto that zIndex for editing
@@ -55,12 +40,6 @@ The rendering of a view will be done in the following order:
 
    - on save, if a record for the corresponding (language, zIndex) is not present, create it
 
-#### Translations using Google Translate API
-   - create "i18n" subfolder in the doc folder
-   - install_language method
-      - import .txt files for that record and language in the db
-
-
 ## Discussion
 
 - If a table (say tabDoctype) contains a column 'module', search for [path to the module]/doctype/[name]/[name].txt
@@ -68,4 +47,14 @@ The rendering of a view will be done in the following order:
 - If file doesn't exists, then the [name] record forms the base record on which customizations, if any, will be applied in order of importance.
 - While applying the layers of customization, the records maybe filtered according to any criteria/column (say language), and only those records with the required criteria will be applicable as customization layers and these will be applied in order of importance. This will allow, for a start, language based DocViews. Taken further, it can be used to create highly personalized views.
 
+# B. Messages
 
+Make a message DocType and layer it. The method `msgprint` will get the message record for that language and display it. Messages for a particular language will have to be installed along with the `install_language` method.
+
+# C. Translating current DocTypes, Search Criteria, modules etc from Google Translate API
+
+Create "i18n" subfolder in the doc folder for each translated record (doc)
+
+# D. Convert tables to utf8
+
+Verify
