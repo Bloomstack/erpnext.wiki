@@ -1,8 +1,8 @@
-# A. DocLayer
+## A. DocLayer
 
 DocLayer is a pattern by which we can layer any record (doc) in the system with masks or layers. These layers will be rendered on the client side and will over-ride properties of the layers below it. This pattern will used to implement multi-lingual views as well as customizations in DocTypes   
 
-## Design / Implementation
+### Design / Implementation
 
 #### Additional Columns
     The table will have the following columns:
@@ -40,21 +40,22 @@ DocLayer is a pattern by which we can layer any record (doc) in the system with 
 
    - on save, if a record for the corresponding (language, zIndex) is not present, create it
 
-## Discussion
+### Discussion
 
 - If a table (say tabDoctype) contains a column 'module', search for [path to the module]/doctype/[name]/[name].txt
 - If file exists, import JSON dict from the file. This will form the set of base records on which customizations, if any, will be applied in order of importance. Then apply the [name] record over the JSON dict imported from the file.
 - If file doesn't exists, then the [name] record forms the base record on which customizations, if any, will be applied in order of importance.
 - While applying the layers of customization, the records maybe filtered according to any criteria/column (say language), and only those records with the required criteria will be applicable as customization layers and these will be applied in order of importance. This will allow, for a start, language based DocViews. Taken further, it can be used to create highly personalized views.
 
-# B. Messages
+## B. Messages
 
 Make a message DocType and layer it. The method `msgprint` will get the message record for that language and display it. Messages for a particular language will have to be installed along with the `install_language` method.
 
-# C. Translating current DocTypes, Search Criteria, modules etc from Google Translate API
+## C. Translate
 
-Create "i18n" subfolder in the doc folder for each translated record (doc)
+- Translating current DocTypes, Search Criteria, modules etc from Google Translate API
+- Create "i18n" subfolder in the doc folder for each translated record (doc)
 
-# D. Convert tables to utf8
+## D. Convert tables to utf8
 
 Verify
