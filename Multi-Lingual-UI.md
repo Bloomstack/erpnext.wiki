@@ -42,7 +42,7 @@ The rendering of a view will be done in the following order:
 - DocLayer caching & rendering in client (docstore js)
 
 - Rendering
-   - based on "__base", "__lang" and "__zIndex"
+   - based on `__base`, `__lang` and `__zIndex`
 
 - Translations using Google Translate API
 
