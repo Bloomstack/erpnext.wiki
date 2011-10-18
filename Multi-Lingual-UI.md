@@ -24,7 +24,17 @@ The rendering of a view will be done in the following order:
 * Then from tabDoctype, it will fetch the base record for DocType Account which will have any changes made on the default text specifications.
 * Then from tabDoctype, it will fetch the secondary records of DocType Account for, say, English language and render a view depending on the importance of the secondary record. The lower the importance value (just like rank), the later that specification is applied. The non changed values in secondary records are kept null.
 
-   
+***
+
+### Implementation Stages ###
+- DocView architecture using TDD
+- DocView caching using localStorage
+- Translations using Google Translate API
+
+### DocView Architecture ###
+- If a table (say tabDoctype) contains a column 'module', search for <path to the module>/doctype/<name>/<name>.txt
+- If file exists, import JSON dict from the file. This will form the set of base records on which customizations, if any, will be applied in order of importance. Then apply the <name> record over the JSON dict imported from the file.
+- If file doesn't exists, then the <name> record forms the base record on which customizations, if any, will be applied in order of importance.
 
 
 
