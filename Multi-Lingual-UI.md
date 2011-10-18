@@ -27,6 +27,7 @@ The rendering of a view will be done in the following order:
 ## Design / Implementation
 
 #### DocLayer - serverside (in doc.py)
+   - make_layered method will add additional columns in the table to make it layerable
    - loading - load from files (if module exists), then from base sorted by zIndex
    - rendering only on client side (???)
 
@@ -54,7 +55,11 @@ The rendering of a view will be done in the following order:
 
    - on save, if a record for the corresponding (language, zIndex) is not present, create it
 
-- Translations using Google Translate API
+#### Translations using Google Translate API
+   - create "i18n" subfolder in the doc folder
+   - install_language method
+      - import .txt files for that record and language in the db
+
 
 ## Discussion
 
