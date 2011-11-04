@@ -21,6 +21,6 @@ Welcome to the ERPNext wiki!
 
 Connect with us at:
 
-twitter: @erpnext
-mail: info@erpnext.com
-irc    : Freenode - #erpnext
+twitter: @erpnext   
+mail: info@erpnext.com   
+irc    : Freenode - #erpnext   
