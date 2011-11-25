@@ -25,3 +25,36 @@ To send daily, weekly notifications to users about activity in the system
 2. Queries (for getting data)
 3. Email composition
 4. Scheduler
+
+### New Thoughts
+
+## Scheduled Report Parameters
+
+1. Type:
+
+    * Daily
+    * Weekly --> Monday-Sunday: emailed on monday??
+    * Monthly --> Emailed at start of next month??
+
+2. Delivery Time:
+
+    * At what time of day should the email be delivered.
+    * Time Zone aware
+    * Half hour intervals
+
+3. Deliver To:
+
+    * List of email addresses separated by comma(,)
+    * Role based bulk addition
+
+## Form
+
+* Standard: Yes/No
+* Email Format Selector/Editor (Saved as a Print Format)
+* Python Script Editor
+* Enabled checkbox
+* Generate Now button
+
+## Notes
+
+* Before sending email, the email addresses need to be verified as enabled profiles
