@@ -44,7 +44,7 @@ To send daily, weekly notifications to users about activity in the system
 
 3. Deliver To:
 
-    * List of email addresses separated by comma(,)
+    * Enter Email addresses in a table
     * Role based bulk addition
 
 ### Form
