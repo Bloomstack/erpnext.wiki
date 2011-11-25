@@ -26,9 +26,9 @@ To send daily, weekly notifications to users about activity in the system
 3. Email composition
 4. Scheduler
 
-### New Thoughts
+## New Thoughts
 
-## Scheduled Report Parameters
+### Scheduled Report Parameters
 
 1. Type:
 
@@ -47,7 +47,7 @@ To send daily, weekly notifications to users about activity in the system
     * List of email addresses separated by comma(,)
     * Role based bulk addition
 
-## Form
+### Form
 
 * Standard: Yes/No
 * Email Format Selector/Editor (Saved as a Print Format)
@@ -55,6 +55,6 @@ To send daily, weekly notifications to users about activity in the system
 * Enabled checkbox
 * Generate Now button
 
-## Notes
+### Notes
 
 * Before sending email, the email addresses need to be verified as enabled profiles
