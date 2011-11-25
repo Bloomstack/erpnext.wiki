@@ -45,7 +45,8 @@ To send daily, weekly notifications to users about activity in the system
 3. Deliver To:
 
     * Enter Email addresses in a table
-    * Role based bulk addition
+    - or - 
+    * Role based sending
 
 ### Form
 
