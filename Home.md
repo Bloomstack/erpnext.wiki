@@ -4,17 +4,17 @@ Welcome to the ERPNext wiki!
 
 Discussion of features:
 
-** Features under development / consideration **
+#### Features under development / consideration
 
 - [Customer Vendor Login]
 
-** Completed Features **
+#### Completed Features
 
 - [Feature Updates]
 - [Setup Wizard]
 - [Patch System]
 
-** Other Features **
+#### Other Features
 
 - [Add and Retrieve EUSA details of an item]
 - [Production System]
