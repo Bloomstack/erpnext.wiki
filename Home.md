@@ -6,18 +6,18 @@ Discussion of features:
 
 #### Features under development / consideration
 
-- [Customer Vendor Login]
+- [Customer Vendor Login](Customer Vendor Login)
 
 #### Completed Features
 
-- [Feature Updates]
-- [Setup Wizard]
-- [Patch System]
+- [Feature Updates]()
+- [Setup Wizard]()
+- [Patch System]()
 
 #### Other Features
 
-- [Add and Retrieve EUSA details of an item]
-- [Production System]
+- [Add and Retrieve EUSA details of an item]()
+- [Production System]()
 
 ## Introduction
 
@@ -32,16 +32,11 @@ Discussion of features:
 * There is ability to plug-in (event driven) code on the client and server side.
  The underlying web app framework is called "wnframework" and is maintained as a separate Project. wnframework started as a web based metadata framework based on though it has evolved differently.This architecture allows rapid application development.
 
-**Innovations**
-
-  The core innovation has been in the metadata modeling. The concept is not new but the implementation for a highly complex product like ERP is rare. This results in ERPNext in having one of the smallest code bases among ERPs.ERPNext has also tried to model its user interface with modern usability paradigms.The project is still undergoing rapid development and the latest efforts include addition of Test Cases and use of HTML5 (localStorage).All developers are welcome to try this out and contribute to the project.The full code of ERPNext is covered under GNU/GPL licence.
-
 **ERPNext as SaaS**
 
- ERPNext is provided as a SaaS product at [_www.erpnext.com_](htttp://www.erpnext.com) for a very small cost.
+ERPNext is provided as a SaaS product at [_www.erpnext.com_](htttp://www.erpnext.com) for a very small cost.
 
 Connect with us at:
 
 twitter: @erpnext   
-mail: info@erpnext.com   
-irc    : Freenode - #erpnext   
+mail: info@erpnext.com
