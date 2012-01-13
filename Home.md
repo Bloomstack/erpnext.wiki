@@ -6,18 +6,18 @@ Discussion of features:
 
 #### Features under development / consideration
 
-- [Customer Vendor Login]()
+- [[Customer Vendor Login]]
 
 #### Completed Features
 
-- [Feature Updates]()
-- [Setup Wizard]()
-- [Patch System]()
+- [[Feature Updates]]
+- [[Setup Wizard]]
+- [[Patch System]]
 
 #### Other Features
 
-- [Add and Retrieve EUSA details of an item]()
-- [Production System]()
+- [[Add and Retrieve EUSA details of an item]]
+- [[Production System]]
 
 ## Introduction
 
