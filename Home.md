@@ -10,7 +10,6 @@ Discussion of features:
 
 #### Completed Features
 
-- [[Feature Design]]
 - [[Setup Wizard]]
 - [[Patch System]]
 
