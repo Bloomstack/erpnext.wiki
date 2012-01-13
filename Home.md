@@ -6,7 +6,7 @@ Discussion of features:
 
 #### Features under development / consideration
 
-- [Customer Vendor Login](Customer Vendor Login)
+- [Customer Vendor Login]()
 
 #### Completed Features
 
