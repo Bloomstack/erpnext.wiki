@@ -65,4 +65,4 @@ These are high-level instructions and by no means cover every installation issue
 	</VirtualHost>
 
 > Attributions:
-> Thanks to Sudev KK for contributing to the setup steps.
+> [Thanks to Sudev KK for contributing to the setup steps.](http://groups.google.com/group/wnframework/msg/c31548973484094b)
