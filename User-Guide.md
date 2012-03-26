@@ -2,19 +2,20 @@ When we first login to the ERPNEXT we land/reach a page by the name "Home" which
 
 To get help on each module click on the link of each module to go the respective page.
 
-### Accounts
-### Activity
-### Buying
-### Calendar
-### Human Resource
-### Knowledge Base
-### Messages
-### Production
-### Projects
-### Selling
-### Stock
-### Support
-### To Do
-### Website
-### Dashboard
-### Setup
+### [Accounts](htp://)
+### [Activity](http://)
+### [Buying] ()
+### [Calendar] ()
+### [Human Resource] ()
+### [Knowledge Base] ()
+### [Messages] ()
+### [Production] ()
+### [Projects] ()
+### [Selling] ()
+### [Stock] ()
+### [Support] ()
+### [To Do] ()
+### [Website] ()
+### [Dashboard] ()
+### [Setup] ()
+![Setup](C:\Users\Aditya\Desktop\Setup.png)
