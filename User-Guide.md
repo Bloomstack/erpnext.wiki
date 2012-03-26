@@ -18,4 +18,4 @@ To get help on each module click on the link of each module to go the respective
 ### [Website] ()
 ### [Dashboard] ()
 ### [Setup] ()
-![Setup](C:\Users\Aditya\Desktop\Setup.png)
+![Setup](https://picasaweb.google.com/117215064539227201083/WebPhotos#5724154470530730722)
