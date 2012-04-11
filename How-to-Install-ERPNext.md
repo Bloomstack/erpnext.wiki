@@ -32,6 +32,7 @@ These are high-level instructions and by no means cover every installation issue
 1. ensure mysql service is running
 1. `./wnf.py --install {mysql_root_password} {new_db_name} data/master.sql`
 1. `./wnf.py -d {new_db_name} --sync_with_gateway 0` (This step will get deprecated very soon)
+1. `./wnf.py -d {new_db_name} -l` (Runs the latest patches on the database)
 1. edit apache configuration file (or create an erpnext.conf file. see example below)
 1. restart apache service
 1. start your browser and go to localhost/erpnext
