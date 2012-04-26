@@ -15,6 +15,7 @@ These are high-level instructions and by no means cover every installation issue
 * pytz
 * jinja2
 * markdown2
+* dateutil
 
 ### Steps: (replace contents written like {something} with appropriate data)
 
