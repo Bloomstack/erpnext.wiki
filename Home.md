@@ -1,9 +1,7 @@
 [ERPNext](http://www.erpnext.org) is an open source ERP written on Python and has MySQL at the back-end and includes Financial Accounting, Inventory Management, CRM, Project Management, Human Resource MS. It is designed to be easy to use and ideal for small businesses.
 
-## Installation Guide
+Pages:
 
-[How to Install ERPNext](wiki/How-to-install-ERPNext)
-
-## User Guide
-
-[User Guide](wiki/User-Guide)
+- [How to Install ERPNext](wiki/How-to-install-ERPNext)
+- [User Guide](wiki/User-Guide)
+- [Feature Suggestions](wiki/Feature-Suggestions)
