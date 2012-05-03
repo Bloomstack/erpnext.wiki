@@ -1,0 +1,11 @@
+## Customer Sales Prediction, Triggers
+
+I am trying to find out of my existing customers who have been buying regularly and who are not, now it seems simple but I would put up the conditions which make the scenario really a challenge which I have not been able to conquer.
+
+Some customers are large and they buy in the tune of 200,000 per month or maybe more but their order sizes are small. So these might have big number of orders of smaller values.
+Some customers are only buying like 50k a month but they give order in one shot every month.
+I think the customer master is missing one major ingredient here and that is: Estimated Monthly Sale field or we could have 2 fields, one for the amount of orders and the other the frequency of orders.
+
+This/ these fields would act like triggers of Minimum  Inventory level so when a customer falls below this amount of SO then the system alerts the predefined person by email or a Task to call and find out the problem.
+
+(via Aditya Duggal)
