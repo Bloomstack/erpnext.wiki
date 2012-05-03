@@ -4,7 +4,7 @@
 
 ## Installation Guide
 
-[How to Install ERPNext](How-to-Install-ERPNext)
+[How to Install ERPNext](How-to-install-ERPNext)
 
 ## User Guide
 
