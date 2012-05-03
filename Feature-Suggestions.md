@@ -1,4 +1,6 @@
-## Customer Sales Prediction, Triggers
+Features Suggestions and Comments
+
+### Customer Sales Prediction, Triggers
 
 I am trying to find out of my existing customers who have been buying regularly and who are not, now it seems simple but I would put up the conditions which make the scenario really a challenge which I have not been able to conquer.
 
