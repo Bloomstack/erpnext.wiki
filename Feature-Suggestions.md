@@ -1,5 +1,21 @@
 Features Suggestions and Comments
 
+## General
+
+### Ability to make some Filters as default via Customize Form View
+
+With the latest release of ERPNext there is now advanced searching possible through the filters. I think this is a great addition to an already robust system. The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
+
+## Editing Record Names within Records
+
+We try to edit Cheque to Check by clicking on the Cheque record on the above URL. While we see "Save" as a choice, no field is displayed in edit mode that we can edit. Per a support session online today, they above field may be a key field and renaming may be the only way to "edit" it. Request that this field be made editable and that key fields not be used as data fields in the future.
+
+## EMail 
+
+- From email address needs to be sent with name: "John Doe <johndoe@example.com>"
+
+## Sales
+
 ### Customer Sales Prediction, Triggers
 
 I am trying to find out of my existing customers who have been buying regularly and who are not, now it seems simple but I would put up the conditions which make the scenario really a challenge which I have not been able to conquer.
@@ -12,5 +28,6 @@ This/ these fields would act like triggers of Minimum  Inventory level so when a
 
 (via Aditya Duggal)
 
-### Ability to make some Filters as default via Customize Form View
-With the latest release of ERPNext there is now advanced searching possible through the filters. I think this is a great addition to an already robust system. The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
+## Stock / Inventory
+
+When making delivery note, user should get search option where he can see all serial nos. with status = in store for selected item in selected warehouse.
