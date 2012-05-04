@@ -2,7 +2,9 @@ Features Suggestions and Comments
 
 ## General
 
-- User should have an option to set an alignment (left, right, center) for fields
+- User should have an option to set an alignment (left, right, center) for fields.
+- Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
+- From email address needs to be sent with name: "John Doe <johndoe@example.com>"
 
 ### Ability to make some Filters as default via Customize Form View
 
@@ -12,9 +14,29 @@ With the latest release of ERPNext there is now advanced searching possible thro
 
 We try to edit Cheque to Check by clicking on the Cheque record on the above URL. While we see "Save" as a choice, no field is displayed in edit mode that we can edit. Per a support session online today, they above field may be a key field and renaming may be the only way to "edit" it. Request that this field be made editable and that key fields not be used as data fields in the future.
 
-### EMail 
 
-- From email address needs to be sent with name: "John Doe <johndoe@example.com>"
+
+
+## Accounts
+
+- Their should be an option in payment entry which will calculate different between invoice and payment value caused due to currency rate fluctuation. Same difference will be booked in pre-defined account head. Same thing is done manually at the moment..
+
+### Item / customer wise profitability report
+
+An "extended price" list showing purchase rate, production cost rate,
+(if applicable), the tax rate (or rates), the sales price, the taxes
+(Vat amount), the profit (sales rate- purchase rate)/(1+vat/100), and
+the profit as an % of sales rate.
+I believe such a table is a crucial information for any business.
+
+Related to this the profit of the actual sales in the trend analyser
+(that allows grouping per item, customer etc) also taking into account
+the "real sales price" (one may have typed over the fetched price, or
+not avialble, and the discounts offered. This would give a quick
+overview whether the discounts (Dogs Love It, is quite generous in
+this sense, but I am not capable of seeing the profitability per
+customer/sales, and as a consequence "see" that we are maybe somewhat
+overgenerous)
 
 ## Sales
 
