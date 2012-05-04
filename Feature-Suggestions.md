@@ -6,11 +6,16 @@ Features Suggestions and Comments
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
 - From email address needs to be sent with name: "John Doe <johndoe@example.com>"
 
-### Ability to make some Filters as default via Customize Form View
+#### Numerical Precision
+
+Say I by a bag of 100 items XYZ, for Euro 38,52. I enter the unit price as purchase price, but I am limited to 2 decimals. So one item, costing Euro 0.3852 is rounded of to 0.39. No in entering the PO/PI/PR etc The calculated price becomes Euro 39, so I introduce an error of almost half a Euro!!
+Request is that more than two decimals can be used!!
+
+#### Ability to make some Filters as default via Customize Form View
 
 With the latest release of ERPNext there is now advanced searching possible through the filters. I think this is a great addition to an already robust system. The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
 
-### Editing Record Names within Records
+#### Editing Record Names within Records
 
 We try to edit Cheque to Check by clicking on the Cheque record on the above URL. While we see "Save" as a choice, no field is displayed in edit mode that we can edit. Per a support session online today, they above field may be a key field and renaming may be the only way to "edit" it. Request that this field be made editable and that key fields not be used as data fields in the future.
 
@@ -21,7 +26,7 @@ We try to edit Cheque to Check by clicking on the Cheque record on the above URL
 
 - Their should be an option in payment entry which will calculate different between invoice and payment value caused due to currency rate fluctuation. Same difference will be booked in pre-defined account head. Same thing is done manually at the moment..
 
-### Item / customer wise profitability report
+#### Item / customer wise profitability report
 
 An "extended price" list showing purchase rate, production cost rate,
 (if applicable), the tax rate (or rates), the sales price, the taxes
@@ -38,11 +43,13 @@ this sense, but I am not capable of seeing the profitability per
 customer/sales, and as a consequence "see" that we are maybe somewhat
 overgenerous)
 
+The inclusion of one (1) more field namely, the "standard price" (or the calculated cost price) in "Itemwise Sales Register" would allow the user to easily generate and item wise and custom wise profit reports in Excel, pending availability of such functionality in ERPNext., rgds robert
+
 ## Sales
 
 - System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
 
-### Customer Sales Prediction, Triggers
+#### Customer Sales Prediction, Triggers
 
 I am trying to find out of my existing customers who have been buying regularly and who are not, now it seems simple but I would put up the conditions which make the scenario really a challenge which I have not been able to conquer.
 
@@ -67,7 +74,7 @@ This/ these fields would act like triggers of Minimum  Inventory level so when a
 - Itemwise sales / purchase report with other charges and taxes detail
 - System manager should be able to run the report to see users activities on any given date...
 
-### Debitor / Creditor Report
+#### Debitor / Creditor Report
 
 We had been using ERP next for the past 1 year & found it very useful
 for all our accounting purpose. We need few upgradations in your
