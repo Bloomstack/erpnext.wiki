@@ -16,6 +16,8 @@ We try to edit Cheque to Check by clicking on the Cheque record on the above URL
 
 ## Sales
 
+- System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
+
 ### Customer Sales Prediction, Triggers
 
 I am trying to find out of my existing customers who have been buying regularly and who are not, now it seems simple but I would put up the conditions which make the scenario really a challenge which I have not been able to conquer.
@@ -28,10 +30,20 @@ This/ these fields would act like triggers of Minimum  Inventory level so when a
 
 (via Aditya Duggal)
 
+## Purchase
+
+- Option to pull items in purchase order from BOM
+
 ## Stock / Inventory
 
-When making delivery note, user should get search option where he can see all serial nos. with status = in store for selected item in selected warehouse.
+- When making delivery note, user should get search option where he can see all serial nos. with status = in store for selected item in selected warehouse.
 
 ## Reports
 
 - Itemwise sales / purchase report with other charges and taxes detail
+- System manager should be able to run the report to see users activities on any given date...
+
+## Code / Model Optimization
+
+- There is no need to save Amount in words. Wherever required, we should call amount in words function.
+- Fractional Currency (for example: cents in case of USD), should be defined in Currency Master itself.
