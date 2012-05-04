@@ -2,6 +2,8 @@ Features Suggestions and Comments
 
 ## General
 
+- User should have an option to set an alignment (left, right, center) for fields
+
 ### Ability to make some Filters as default via Customize Form View
 
 With the latest release of ERPNext there is now advanced searching possible through the filters. I think this is a great addition to an already robust system. The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
@@ -42,6 +44,20 @@ This/ these fields would act like triggers of Minimum  Inventory level so when a
 
 - Itemwise sales / purchase report with other charges and taxes detail
 - System manager should be able to run the report to see users activities on any given date...
+
+### Debitor / Creditor Report
+
+We had been using ERP next for the past 1 year & found it very useful
+for all our accounting purpose. We need few upgradations in your
+software. Right now, we are unable to take a report for both debtors &
+creditors together as we normally take out from Tally because that
+report is very helpful for finalising the balances.
+Request your feedback on the same.
+
+Debtor Ledger format:
+
+Date Party Name Bill raise Payment received Balance REMARKS
+party 'A' All Transactions related to party 'A'
 
 ## Code / Model Optimization
 
