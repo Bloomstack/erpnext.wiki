@@ -11,3 +11,6 @@ I think the customer master is missing one major ingredient here and that is: Es
 This/ these fields would act like triggers of Minimum  Inventory level so when a customer falls below this amount of SO then the system alerts the predefined person by email or a Task to call and find out the problem.
 
 (via Aditya Duggal)
+
+### Ability to make some Filters as default via Customize Form View
+With the latest release of ERPNext there is now advanced searching possible through the filters. I think this is a great addition to an already robust system. The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
