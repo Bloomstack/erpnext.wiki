@@ -4,9 +4,28 @@ Features Suggestions and Comments
 
 - User should have an option to set an alignment (left, right, center) for fields.
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
-- From email address needs to be sent with name: "John Doe <johndoe@example.com>"
 - Show all connected records that form a part of the workflow in the document, like Quotation -> SO -> Deivery Note -> Invoice -> Payment and same for purchase
 - Unified search box that searches across tables
+- I think adding a drop-down to the Print Preview screen of various transactions to see the print preview in different formats would be a good addition.
+- Support Ticket to Lead / Opportunity
+- Delete a contact
+- Validation error to bring to relevant field.
+- Ability to change User Ids.
+
+#### Import / Export
+
+- Import / Export from DocList
+- Import Data template **with data**
+
+#### EMail Suggestions
+
+- Auto-notification emails from user id.
+- From email address needs to be sent with name: "John Doe <johndoe@example.com>"
+- Email backup link every monday.
+- Check authentication before saving SMTP settings.
+- IMAP instead of POP for incoming tickets.
+- CC / BCC Option
+- Auto select email id when mailing
 
 #### Numerical Precision
 
@@ -34,12 +53,6 @@ I know though this thing would not remove the need for custom scripts but would 
 
 -- Aditya Duggal
 
-#### Autonotification emails from user id
-
-Well we all know the auto notification is sent through a common email id which is setup in the system in Email Settings. Now the problem with this is that people generally reply to those emails and update their records with that email Id.
-
-Now I would like to suggest that we should send the emails through the email ID of the user submitting the document for auto notification. This would be great and I think it is possible since on my website if a person sends an enquiry then we receive a notification email which is coming from the email id entered by the person in the email box.
-
 #### Improvement in Tagging
 
 I recently was working on the great ability to add tags and the vast uses of it but in the process I came across a situation. Now suppose I want to create a new tag in DNs, apart from the existing automatic tags of "Fully billed", "Partly Billed" & "Billed", like "Don't Submit".
@@ -48,11 +61,24 @@ Now if I am creating this tag for the first time then it is not reflected in the
 
 Another small point I want to add here is that if a tag is created and then deleted then it should not come in the search for the tag as that would have been deleted.
 
+#### Restrictions on Reports
+
+This is a major query as we are not able to control as to which reports a User can access and which reports a user cannot access.
+Let me give a scenario:
+-There is a person who is there to enter sales orders and make delivery notes.
+-Then he has the access to the reports like total sales and item wise details of the whole company in a snapshot and now if this person colludes with someone outside then can probably just export the report to excel and give away all the data.
+-Similarly all have access to the analysis pack which is also not a desirable thing.
+
 ## Accounts
 
 - Closing balance of ledger on daily / weekly / monthly basis.
 - There should be an option in payment entry which will calculate different between invoice and payment value caused due to currency rate fluctuation. Same difference will be booked in pre-defined account head. Same thing is done manually at the moment.
 - Make a generic tool to upload General Ledger entries (GL) via Journal Voucher directly from CSV files. Could be used for uploading bank entries.
+- Automated depreciation entries.
+- When making JV against JV, filter based on selected party / supplier / customer.
+- Export Financial Statements to Excel.
+- Multiple Currency Balances.
+- Print Format for Debit / Credit Notes.
 
 #### Item / customer wise profitability report
 
@@ -94,6 +120,9 @@ ledger in that group with ledger wise summary and group summary. but now no ledg
 ## Sales
 
 - System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
+- Discount management based on party type, geographic location, order quantity, order grand total, product category etc. It can be implemented by setting up some rules for each discount scheme.
+- Add communication history in Customer.
+- Track Customer Payments in Customer Master.
 
 #### Customer Sales Prediction, Triggers
 
@@ -113,15 +142,41 @@ This/ these fields would act like triggers of Minimum  Inventory level so when a
 - Just like we have customer address and contact report, same way, we will should create report which will pull data from different doctypes supplier, address and contact in same report..
 - It will be helpful to users to track all the transaction (PR/PI/Payment) against PO from a single place.
 - For customers that do purchasing only when there is order. So, each purchase transaction will be tagged with some sales transaction. They need a report for checking DEALWISE profitability.
+- Allow subcontract only for items with BOM
+- Warehouse, reqd date to be auto selected in all rows in PO and Purchase Request.
+- Supplier wise contract.
 
 ## Stock / Inventory
 
 - When making delivery note, user should get search option where he can see all serial nos. with status = in store for selected item in selected warehouse.
+- Show image in Item Master.
+- Batch-wise stock level report.
+- Request for Quote (RFQ) and Supplier Quotation forms.
+
+#### Standard Cost and Last Cost methods of Valuation
+
+You may want to also allow the simultaneous tracking of Standard Costs and Last Costs.
+
+- Last costs are generally more in line with current market costs.
+- Standard costs allow companies to set target costs and measure variances against those standards.
+
+Also, you may want to consider a cost roll-up feature that allows users to do mass modification of the standard cost to the last cost or average cost. I can supply a screen shot of a utility from another ERP system for this feature if you would like.
+
+#### Improvements to Batching System
+
+- For "batch number", you may want to add to the Help documentation that batch number = lot control number.
+- For "batch number", you may want to have that auto-generated and maybe auto-enforced. In our current ERP system, lot control numbers are generated as:
+    - for purchased items, the receiver number + receiver line item (example: 010221-002 means line item 002 on receiver 010221)
+    - for manufactured items, the job order number of the job order that produced them (example: 20211)
+
+"Auto-enforced" means when kitting a job with components, the user is forced to indicate the lot control number for each component on the BOM (pick list). Possibly make "auto-enforced" user set -- some companies may not want it.
+
 
 ## Reports
 
 - Itemwise sales / purchase report with other charges and taxes detail
-- System manager should be able to run the report to see users activities on any given date...
+- System manager should be able to run the report to see users activities on any given date.
+- Fetch reports directly into Excel
 
 #### Debitor / Creditor Report
 
@@ -151,8 +206,24 @@ able to view the stock as per the Particular WAREHOUSE TYPE.
 ## Website
 
 - CAPTCHA verification to avoid unwanted people clicking mails is a must in the Contact us page.
-- 
+
+## HR / Payroll
+
+- Filter on Employment Type in Salary Manager
+
+## Projects and Timesheets
+
+- Ability to make invoice from Timesheet
+- Keep track of Timesheets yet to be billed etc.
+- Mark Timesheets as billable or not-billable
+- Directly enter hours (rather than start and end times) in the timesheet table
+
+
+
 ## Code / Model Optimization
 
 - There is no need to save Amount in words. Wherever required, we should call amount in words function.
 - Fractional Currency (for example: cents in case of USD), should be defined in Currency Master itself.
+- Restrict fieldnames from being python, js keywords.
+- i18n
+- Merge renaming and bulk renaming tools.
