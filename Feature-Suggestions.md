@@ -5,6 +5,7 @@ Features Suggestions and Comments
 - User should have an option to set an alignment (left, right, center) for fields.
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
 - From email address needs to be sent with name: "John Doe <johndoe@example.com>"
+- Show all connected records that form a part of the workflow in the document, like Quotation -> SO -> Deivery Note -> Invoice -> Payment and same for purchase
 
 #### Numerical Precision
 
@@ -19,12 +20,26 @@ With the latest release of ERPNext there is now advanced searching possible thro
 
 We try to edit Cheque to Check by clicking on the Cheque record on the above URL. While we see "Save" as a choice, no field is displayed in edit mode that we can edit. Per a support session online today, they above field may be a key field and renaming may be the only way to "edit" it. Request that this field be made editable and that key fields not be used as data fields in the future.
 
+#### Workflow Rules
+
+I have been doing some searching on the old projects that were there in the ERP and I came across a very special form "Work Flow Rules". I don't know what it was intended for but it created an idea in my mind which could probably replace the need for custom script. Basically we already have the Amount Based Authorization Rule so I think we could use this as a replacement for Custom Scripts.
+
+Basically this form can be used to create rules for Automatic checking for various rules, like some rules that I can think of in my organisation, but are not there in the ERP since I am not good at writing scripts and they are not supposed to be part of the stock product, are:
+Rules for Invoice: If the Other Charges = CST2+ED then the Series = RB1112 or
+Rule for Invoice: If other charges = CST2+ED then C-Form Required = YES
+Like this there are so many rules which I think can be implemented by users at their own end and hence get the work done in a more efficient manner without worrying for errors.
+
+I know though this thing would not remove the need for custom scripts but would definitely reduce the requirement of custom scripts and would also give the users the much needed customisation power.
+
+-- Aditya Duggal
 
 
 
 ## Accounts
 
-- Their should be an option in payment entry which will calculate different between invoice and payment value caused due to currency rate fluctuation. Same difference will be booked in pre-defined account head. Same thing is done manually at the moment..
+- Closing balance of ledger on daily / weekly / monthly basis.
+- There should be an option in payment entry which will calculate different between invoice and payment value caused due to currency rate fluctuation. Same difference will be booked in pre-defined account head. Same thing is done manually at the moment.
+- Make a generic tool to upload General Ledger entries (GL) via Journal Voucher directly from CSV files. Could be used for uploading bank entries.
 
 #### Item / customer wise profitability report
 
@@ -45,6 +60,19 @@ overgenerous)
 
 The inclusion of one (1) more field namely, the "standard price" (or the calculated cost price) in "Itemwise Sales Register" would allow the user to easily generate and item wise and custom wise profit reports in Excel, pending availability of such functionality in ERPNext., rgds robert
 
+#### Payment Entries against Purchase Invoice
+
+We are trying to make a payment voucher for a Journal Voucher.
+Now if we click on the against JV button then ideally the list of only pending JVs for that particular vendor or customer should be listed but in this case we are getting a list of all the JV which becomes almost impossible to select which JV is needed till the time we know the exact JV number.
+
+The problem was highlighted earlier but was told to be not viable due to some technical issues by Mr Anand, but I would like to bring this point up again as this is a major problem in implementing Accounts with ERP as it compares much lower to the Tally which has the same functionality.
+
+-- Aditya Duggal
+
+#### Payment mode linked to POS
+
+Pull bank / cash account based on option the select in "mode of payment" field. Firstly, we can have preset record of "mode of payment", like cash, bank, wire transfer etc. Then, this master should have an option to select account head, which will be fetched when select in sales invoice.
+
 ## Sales
 
 - System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
@@ -64,6 +92,8 @@ This/ these fields would act like triggers of Minimum  Inventory level so when a
 ## Purchase
 
 - Option to pull items in purchase order from BOM
+- Just like we have customer address and contact report, same way, we will should create report which will pull data from different doctypes supplier, address and contact in same report..
+- It will be helpful to users to track all the transaction (PR/PI/Payment) against PO from a single place.
 
 ## Stock / Inventory
 
