@@ -13,6 +13,7 @@ Features Suggestions and Comments.
 - Delete a contact
 - Validation error to bring to relevant field.
 - Ability to change User Ids.
+- Remember Password does not work.
 
 #### Import / Export
 
