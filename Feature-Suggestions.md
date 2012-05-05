@@ -73,6 +73,11 @@ The problem was highlighted earlier but was told to be not viable due to some te
 
 Pull bank / cash account based on option the select in "mode of payment" field. Firstly, we can have preset record of "mode of payment", like cash, bank, wire transfer etc. Then, this master should have an option to select account head, which will be fetched when select in sales invoice.
 
+#### Ledger Balance Report
+
+In ledger balance export report, if we run a report for a group, earlier it use to show the details of sub
+ledger in that group with ledger wise summary and group summary. but now no ledger summary & no name of ledger only entries can be seen.
+
 ## Sales
 
 - System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
@@ -94,6 +99,7 @@ This/ these fields would act like triggers of Minimum  Inventory level so when a
 - Option to pull items in purchase order from BOM
 - Just like we have customer address and contact report, same way, we will should create report which will pull data from different doctypes supplier, address and contact in same report..
 - It will be helpful to users to track all the transaction (PR/PI/Payment) against PO from a single place.
+- For customers that do purchasing only when there is order. So, each purchase transaction will be tagged with some sales transaction. They need a report for checking DEALWISE profitability.
 
 ## Stock / Inventory
 
@@ -117,6 +123,17 @@ Debtor Ledger format:
 
 Date Party Name Bill raise Payment received Balance REMARKS
 party 'A' All Transactions related to party 'A'
+
+## Production
+
+#### New Material Report
+
+This is in refernce to the reports generating through Production Planning.
+The view of the report is being generated with total no. of stock
+available in the factory, which includes STORES, WIP, SHOP FLOOR, RESERVED,
+SCRAP, REJECTION, etc.
+We request you to kindly make the changes in this report so that we are
+able to view the stock as per the Particular WAREHOUSE TYPE.
 
 ## Code / Model Optimization
 
