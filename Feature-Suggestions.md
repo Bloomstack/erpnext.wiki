@@ -1,4 +1,6 @@
-Features Suggestions and Comments
+Features Suggestions and Comments.
+
+**Note:** Please update feature request in the right section so that its easier to link requests to one another.
 
 ## General
 
