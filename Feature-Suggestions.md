@@ -6,6 +6,7 @@ Features Suggestions and Comments
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
 - From email address needs to be sent with name: "John Doe <johndoe@example.com>"
 - Show all connected records that form a part of the workflow in the document, like Quotation -> SO -> Deivery Note -> Invoice -> Payment and same for purchase
+- Unified search box that searches across tables
 
 #### Numerical Precision
 
@@ -33,7 +34,19 @@ I know though this thing would not remove the need for custom scripts but would 
 
 -- Aditya Duggal
 
+#### Autonotification emails from user id
 
+Well we all know the auto notification is sent through a common email id which is setup in the system in Email Settings. Now the problem with this is that people generally reply to those emails and update their records with that email Id.
+
+Now I would like to suggest that we should send the emails through the email ID of the user submitting the document for auto notification. This would be great and I think it is possible since on my website if a person sends an enquiry then we receive a notification email which is coming from the email id entered by the person in the email box.
+
+#### Improvement in Tagging
+
+I recently was working on the great ability to add tags and the vast uses of it but in the process I came across a situation. Now suppose I want to create a new tag in DNs, apart from the existing automatic tags of "Fully billed", "Partly Billed" & "Billed", like "Don't Submit".
+
+Now if I am creating this tag for the first time then it is not reflected in the auto search which is quite obvious. But after the creation of this tag, if a person wants to tag another DN with the same tag then the tag should get searched which is not happening.
+
+Another small point I want to add here is that if a tag is created and then deleted then it should not come in the search for the tag as that would have been deleted.
 
 ## Accounts
 
@@ -135,6 +148,10 @@ SCRAP, REJECTION, etc.
 We request you to kindly make the changes in this report so that we are
 able to view the stock as per the Particular WAREHOUSE TYPE.
 
+## Website
+
+- CAPTCHA verification to avoid unwanted people clicking mails is a must in the Contact us page.
+- 
 ## Code / Model Optimization
 
 - There is no need to save Amount in words. Wherever required, we should call amount in words function.
