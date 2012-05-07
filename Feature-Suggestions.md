@@ -126,6 +126,7 @@ ledger in that group with ledger wise summary and group summary. but now no ledg
 - Discount management based on party type, geographic location, order quantity, order grand total, product category etc. It can be implemented by setting up some rules for each discount scheme.
 - Add communication history in Customer.
 - Track Customer Payments in Customer Master.
+-Ability to search customers based on City, State from address tables.
 
 #### Customer Sales Prediction, Triggers
 
