@@ -14,6 +14,7 @@ Features Suggestions and Comments.
 - Validation error to bring to relevant field.
 - Ability to change User Ids.
 - Remember Password does not work.
+- Option to save filters in records list and report builder
 
 #### Import / Export
 
