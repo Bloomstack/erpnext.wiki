@@ -16,6 +16,7 @@ Features Suggestions and Comments.
 - Remember Password does not work.
 - Option to save filters in records list and report builder
 - Option for multiple selection in item table of transactions.
+- Renaming of address and contact master with customer and supplier name.
 
 #### Import / Export
 
@@ -34,7 +35,7 @@ Features Suggestions and Comments.
 
 #### Numerical Precision
 
-Say I by a bag of 100 items XYZ, for Euro 38,52. I enter the unit price as purchase price, but I am limited to 2 decimals. So one item, costing Euro 0.3852 is rounded of to 0.39. No in entering the PO/PI/PR etc The calculated price becomes Euro 39, so I introduce an error of almost half a Euro!!
+Say I buy a bag of 100 items XYZ, for Euro 38,52. I enter the unit price as purchase price, but I am limited to 2 decimals. So one item, costing Euro 0.3852 is rounded of to 0.39. No in entering the PO/PI/PR etc The calculated price becomes Euro 39, so I introduce an error of almost half a Euro!!
 Request is that more than two decimals can be used!!
 
 #### Ability to make some Filters as default via Customize Form View
