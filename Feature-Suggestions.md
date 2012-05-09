@@ -15,6 +15,7 @@ Features Suggestions and Comments.
 - Ability to change User Ids.
 - Remember Password does not work.
 - Option to save filters in records list and report builder
+- Option for multiple selection in item table of transactions.
 
 #### Import / Export
 
