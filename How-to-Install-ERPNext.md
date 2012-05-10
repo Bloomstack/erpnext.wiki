@@ -50,13 +50,14 @@ Note:
 	</VirtualHost>
 
 
-## Want to update a recently pulled implementation?
+## Upgrade
 1. Backup your database!
-1. pull the latest master branches for both erpnext and wnframework
-1. from erpnext folder, run `lib/wnf.py -l`
-1. after this, run `lib/wnf.py --sync_all -f`
-1. change your apache config file. directory now points to public folder in erpnext.
+1. pull the latest master branches for both erpnext and wnframework. (`git pull origin master`)
+1. from erpnext folder, run `lib/wnf.py -l` to update your database with latest patches
+1. after this, run `lib/wnf.py --sync_all -f` to sync the schema
+1. change your apache config file. DocumentRoot now points to public folder in erpnext.
 1. change owner of all files to apache user and group
 1. restart apache
+
 
 > Looking for a one click installer? Help us build one.
