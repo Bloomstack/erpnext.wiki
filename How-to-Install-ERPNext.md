@@ -1,8 +1,14 @@
 Note:
+1. You will need some linux background to be able to install this on your system.
+1. These are high-level instructions and by no means cover every installation issue.
 
-You will need some linux background to be able to install this on your system.
-
-These are high-level instructions and by no means cover every installation issue.
+### Want to update a recently pulled implementation?
+1. pull the latest master branches for both erpnext and wnframework
+1. from erpnext folder, run `lib/wnf.py -l`
+1. after this, run `lib/wnf.py --sync_all -f`
+1. change your apache config file. directory now points to public folder in erpnext.
+1. change owner of all files to apache user and group
+1. restart apache
 
 ### Pre-requisites:
 
