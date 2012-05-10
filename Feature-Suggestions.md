@@ -217,6 +217,7 @@ able to view the stock as per the Particular WAREHOUSE TYPE.
 ## HR / Payroll
 
 - Filter on Employment Type in Salary Manager
+- Attendance template should not pull dates listed in holiday list master.
 
 ## Projects and Timesheets
 
