@@ -19,43 +19,24 @@ These are high-level instructions and by no means cover every installation issue
 
 ### Steps: (replace contents written like {something} with appropriate data)
 
-1. go to a folder where you want to install erpnext. (This folder should be accessible to apache)
+1. ensure mysql service is running
+1. go to a folder where you want to install erpnext.
 1. `git clone git@github.com:webnotes/erpnext.git`
 1. go to erpnext folder
-1. `git clone git@github.com:webnotes/wnframework.git lib`
-1. `mkdir logs`
-1. `touch ./logs/error_log.txt`
-1. go to ./lib/py/webnotes
-1. `copy defs_template.py defs.py`
-1. edit defs.py (make sure that you write full paths. see example below.)
-1. go back to erpnext folder
-1. `gunzip ./data/master.sql.gz`
-1. ensure mysql service is running
-1. `./wnf.py --install {mysql_root_password} {new_db_name} data/master.sql`
-1. `./wnf.py -d {new_db_name} --sync_with_gateway 0` (This step will get deprecated very soon)
-1. `./wnf.py -d {new_db_name} -l` (Runs the latest patches on the database)
-1. edit apache configuration file (or create an erpnext.conf file. see example below)
+1. `chmod 755 install_erpnext.py`
+1. `./install_erpnext.py`
+1. check your apache/httpd user and group. Most often it is either apache or _www. This can be found in its conf file.
+1. go to erpnext folder and run `chown -R apache:apache *` or `chown -R _www:_www *`. This will make the erpnext folder accessible to apache webserver.
+1. edit apache configuration file (or create an erpnext.conf file and include it in apache conf. see example below)
 1. restart apache service
-1. start your browser and go to localhost/erpnext
+1. start your browser and go to localhost/erpnext/public
 1. login as user: Administrator and password: admin
-
-
-### What to write in defs.py?
-
-	## paths should be accessible by apache
-	## these are minimum settings required to get you started
-
-	default_db_name = '{new_db_name}'
-	db_password = '{mysql_root_password}'
-	files_path = '{full path to a folder where attachments should be saved}'
-	modules_path = '{full path to erpnext}/erpnext/'
-	log_file_name = '{full path to erpnext}/logs/error_log.txt'
 
 ### What to write in apache configuration file?
 
 	<VirtualHost *:80>
 		ServerName *
-		DocumentRoot {full path to erpnext folder}/
+		DocumentRoot {full path to erpnext folder}/public/
 		AddHandler cgi-script .cgi .xml
 		Options -Indexes +FollowSymLinks +ExecCGI
 		RewriteEngine on
