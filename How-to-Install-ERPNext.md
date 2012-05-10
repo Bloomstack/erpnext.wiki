@@ -58,3 +58,5 @@ Note:
 1. change your apache config file. directory now points to public folder in erpnext.
 1. change owner of all files to apache user and group
 1. restart apache
+
+> Looking for a one click installer? Help us build one.
