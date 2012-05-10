@@ -27,7 +27,7 @@ Note:
 1. go to erpnext folder
 1. `chmod 755 install_erpnext.py`
 1. `./install_erpnext.py`
-1. check your apache/httpd user and group. Most often it is either apache or _www. This can be found in its conf file.
+1. check your apache/httpd user and group. Most often it is either `apache` or `_www`. This can be found in its conf file.
 1. go to erpnext folder and run `chown -R apache:apache *` or `chown -R _www:_www *`. This will make the erpnext folder accessible to apache webserver.
 1. edit apache configuration file (or create an erpnext.conf file and include it in apache conf. see example below)
 1. restart apache service
