@@ -36,6 +36,7 @@ Note:
 
 ### What to write in apache configuration file? 
 
+	Listen 8080
 	<VirtualHost *:8080>
 		ServerName *
 		DocumentRoot {full path to erpnext folder}/public/
