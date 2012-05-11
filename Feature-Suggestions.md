@@ -15,8 +15,11 @@ Features Suggestions and Comments.
 - Ability to change User Ids.
 - Remember Password does not work.
 - Option to save filters in records list and report builder
-- Option for multiple selection in item table of transactions.
-- Renaming of address and contact master with customer and supplier name.
+- While making delivery from a sales order, it becomes very tedious if my SO
+has 25 items and the delivery note is to be prepared for only 2-3 items. I
+need to delete the other 22 items to create the delivery note. If a
+multiselect option is there it will make life easier.
+
 
 #### Import / Export
 
