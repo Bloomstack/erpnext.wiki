@@ -4,6 +4,7 @@ Features Suggestions and Comments.
 
 ## General
 
+- User wise default. On login, user will select company and fiscal in which wish to make entries. Data of companies other than selected one will be hidden.
 - User should have an option to set an alignment (left, right, center) for fields.
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
 - Show all connected records that form a part of the workflow in the document, like Quotation -> SO -> Deivery Note -> Invoice -> Payment and same for purchase
@@ -15,11 +16,8 @@ Features Suggestions and Comments.
 - Ability to change User Ids.
 - Remember Password does not work.
 - Option to save filters in records list and report builder
-- While making delivery from a sales order, it becomes very tedious if my SO
-has 25 items and the delivery note is to be prepared for only 2-3 items. I
-need to delete the other 22 items to create the delivery note. If a
-multiselect option is there it will make life easier.
-
+- Option for multiple selection in item table of transactions.
+- Renaming of address and contact master with customer and supplier name.
 
 #### Import / Export
 
