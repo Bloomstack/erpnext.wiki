@@ -85,6 +85,7 @@ Let me give a scenario:
 - Export Financial Statements to Excel.
 - Multiple Currency Balances.
 - Print Format for Debit / Credit Notes.
+- Email notification to track payables and receivables.
 
 #### Item / customer wise profitability report
 
