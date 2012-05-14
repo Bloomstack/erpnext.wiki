@@ -15,7 +15,8 @@ Features Suggestions and Comments.
 - Validation error to bring to relevant field.
 - Ability to change User Ids.
 - Remember Password does not work.
-- Option to save filters in records list and report builder
+- Option to save filters in records list and report builder.
+- No auto-suggest in new filters for link field.
 - Option for multiple selection in item table of transactions.
 - Renaming of address and contact master with customer and supplier name.
 
