@@ -16,15 +16,9 @@ Features Suggestions and Comments.
 - Ability to change User Ids.
 - Remember Password does not work.
 - Option to save filters in records list and report builder.
-- Search button after selecting filter.
 - No auto-suggest in new filters for link field.
 - Option for multiple selection in item table of transactions.
 - Renaming of address and contact master with customer and supplier name.
-
-#### Import / Export
-
-- Import / Export from DocList
-- Import Data template **with data**
 
 #### EMail Suggestions
 
