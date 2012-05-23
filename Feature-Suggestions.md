@@ -1,6 +1,6 @@
 Features Suggestions and Comments.
 
-**Note:** Please update feature request in the right section so that its easier to link requests to one another.
+**Note:** Please update feature request in the correct section so that its easier to link requests to one another.
 
 ## General
 
@@ -19,6 +19,8 @@ Features Suggestions and Comments.
 - No auto-suggest in new filters for link field.
 - Option for multiple selection in item table of transactions.
 - Renaming of address and contact master with customer and supplier name.
+- Deprecate Deleting instead make something like "MAKE INACTIVE", this would be very useful and would not create errors due to validation or in calculations.
+
 
 #### EMail Suggestions
 
