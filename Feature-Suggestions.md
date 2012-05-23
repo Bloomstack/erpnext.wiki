@@ -21,8 +21,7 @@ Features Suggestions and Comments.
 - Renaming of address and contact master with customer and supplier name.
 - Deprecate Deleting instead make something like "MAKE INACTIVE", this would be very useful and would not create errors due to validation or in calculations.
 - There should be a file manager in the system since attaching 1 file in 2 transactions make the system have 2 copies of the file which unnecessarily creates duplicate files. Also the deletion of attachment should not be so easy since some attachments are very important but are easy to delete by any user even by mistake.
-- Permission defined on master is not applicable on masters maintained in tree structure. It comes difficult
-for company to add multiple company in one erpnext account.
+- Permission defined on master is not applicable on masters maintained in tree structure. It becomes difficult for company to add multiple companies in one erpnext account.
 
 
 #### EMail Suggestions
