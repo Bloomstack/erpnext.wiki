@@ -16,6 +16,7 @@ Note:
     * jinja2
     * markdown2
     * dateutil
+    * termcolor
 
 ## Fresh Installation
 
