@@ -1,6 +1,7 @@
-user input is indicated using (-->)
+Note:
 
-a comment is indicated using (#)
+* user input is indicated using (-->)
+* a comment is indicated using (#)
 
 ```
 sudo apt-get install vim
