@@ -88,7 +88,7 @@ Let me give a scenario:
 - Print Format for Debit / Credit Notes.
 - Email notification to track payables and receivables.
 
-#### Item / customer wise profitability report
+#### Item / customer / sales wise profitability report
 
 An "extended price" list showing purchase rate, production cost rate,
 (if applicable), the tax rate (or rates), the sales price, the taxes
