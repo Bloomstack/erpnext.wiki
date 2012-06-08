@@ -107,6 +107,10 @@ overgenerous)
 
 The inclusion of one (1) more field namely, the "standard price" (or the calculated cost price) in "Itemwise Sales Register" would allow the user to easily generate and item wise and custom wise profit reports in Excel, pending availability of such functionality in ERPNext., rgds robert
 
+### Customer/Supplier should fetch automatically when create new transaction from customer/ supplier master.
+--Prakash Hodage
+
+
 #### Payment Entries against Purchase Invoice
 
 We are trying to make a payment voucher for a Journal Voucher.
