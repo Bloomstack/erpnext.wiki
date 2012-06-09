@@ -75,6 +75,7 @@ Let me give a scenario:
 -There is a person who is there to enter sales orders and make delivery notes.
 -Then he has the access to the reports like total sales and item wise details of the whole company in a snapshot and now if this person colludes with someone outside then can probably just export the report to excel and give away all the data.
 -Similarly all have access to the analysis pack which is also not a desirable thing.
+-Suggestion: All reports should have a Permissions Manager which should specify the type of access for a user or user group. Like some users should only have the ability to View the Reports and NOT EXPORT them and some users cannot access the reports all together.
 
 ## Accounts
 
@@ -224,6 +225,7 @@ able to view the stock as per the Particular WAREHOUSE TYPE.
 
 - Filter on Employment Type in Salary Manager
 - Attendance template should not pull dates listed in holiday list master.
+- Ability to upload attendance by the hour, basically there are some employees in the company who are paid by the hour and over and above the regular hours they are paid the Overtime. Currently in attendance there is only the option to put Present, Absent and Half Day but no provision to have the attendance by the hour.
 
 ## Projects and Timesheets
 
