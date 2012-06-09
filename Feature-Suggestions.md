@@ -134,9 +134,9 @@ ledger in that group with ledger wise summary and group summary. but now no ledg
 
 - System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
 - Discount management based on party type, geographic location, order quantity, order grand total, product category etc. It can be implemented by setting up some rules for each discount scheme.
-- Add communication history in Customer.
 - Track Customer Payments in Customer Master.
 -Ability to search customers based on City, State from address tables.
+- Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
 
 #### Customer Sales Prediction, Triggers
 
@@ -147,6 +147,12 @@ Some customers are only buying like 50k a month but they give order in one shot 
 I think the customer master is missing one major ingredient here and that is: Estimated Monthly Sale field or we could have 2 fields, one for the amount of orders and the other the frequency of orders.
 
 This/ these fields would act like triggers of Minimum  Inventory level so when a customer falls below this amount of SO then the system alerts the predefined person by email or a Task to call and find out the problem.
+
+- The possible solution for this thing is that Customers should have 2 fields:
+1. Average Expected Sales
+2. Average Period
+
+The two fields should be the driving force for email notifications or TASK creation in the Sales Person's account. For example: One customer gives orders every 3 days and his average of 3 days is 40,000 then we would have one field as 40,000 in average expected sales and the average period (in days) would be 3. So the system should check every 3 days if the average SO received from this customer is is below this value or not and if it is then it would create a TASK in the sales person's column to CALL this Customer.
 
 (via Aditya Duggal)
 
