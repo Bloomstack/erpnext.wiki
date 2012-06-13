@@ -27,6 +27,7 @@ Features Suggestions and Comments.
 #### EMail Suggestions
 
 - Auto-notification emails from user id.
+- Autopopulate TO would still be a wish , for those who Opt out of auto-email-notifications
 - From email address needs to be sent with name: "John Doe <johndoe@example.com>"
 - Email backup link every monday.
 - Check authentication before saving SMTP settings.
