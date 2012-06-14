@@ -224,6 +224,20 @@ SCRAP, REJECTION, etc.
 We request you to kindly make the changes in this report so that we are
 able to view the stock as per the Particular WAREHOUSE TYPE.
 
+#### Engineering Change Request
+
+I have been trying to get to implement the ECN system which a lot of engineering companies follow but I have not been able to find a way to do that in the ERP.
+
+What is ECN?
+http://en.wikipedia.org/wiki/Engineering_Change_Notice 
+It is basically a process by which a design data can be changed in a product. So in common language it means that if there is a product then the drawing of the product needs to be changed then the person wanting the change would first issue a ECR (Engineering Change Request) and this request is forwarded to the person who would pass t his ECR and it would become a ECN.
+
+Now I have had a thought that we could attach individual drawings of each item in the item master itself but the file management system is such that there is no way to track the changes made to the file.
+
+Is there a way to do such thing in ERP?
+
+(via Aditya Duggal)
+
 ## Website
 
 - CAPTCHA verification to avoid unwanted people clicking mails is a must in the Contact us page.
