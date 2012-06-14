@@ -23,18 +23,15 @@ Features Suggestions and Comments.
 - There should be a file manager in the system since attaching 1 file in 2 transactions make the system have 2 copies of the file which unnecessarily creates duplicate files. Also the deletion of attachment should not be so easy since some attachments are very important but are easy to delete by any user even by mistake.
 - Permission defined on master is not applicable on masters maintained in tree structure. It becomes difficult for company to add multiple companies in one erpnext account.
 - Search Box in item search of forms like "Sales Order" needs to be replaced with search boxes with multiple filters
-- Need better integration between To Dos, Calendar, Tasks and Email like reminders prior to deadline, progress, etc.
 
 #### EMail Suggestions
 
 - Auto-notification emails from user id.
-- Autopopulate TO would still be a wish , for those who Opt out of auto-email-notifications
 - From email address needs to be sent with name: "John Doe <johndoe@example.com>"
 - Email backup link every monday.
-- Check authentication before saving SMTP settings.
 - IMAP instead of POP for incoming tickets.
 - CC / BCC Option
-- Auto select email id when mailing
+- Need better integration between To Dos, Calendar, Tasks and Email like reminders prior to deadline, progress, etc.
 
 #### Numerical Precision
 
