@@ -27,7 +27,7 @@ Features Suggestions and Comments.
 #### EMail Suggestions
 
 - Auto-notification emails from user id.
-- From email address needs to be sent with name: "John Doe <johndoe@example.com>"
+- From email address needs to be sent with name: "John Doe &lt;johndoe@example.com&gt;"
 - Email backup link every monday.
 - IMAP instead of POP for incoming tickets.
 - CC / BCC Option
