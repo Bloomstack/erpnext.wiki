@@ -13,7 +13,6 @@ Features Suggestions and Comments.
 - Support Ticket to Lead / Opportunity
 - Delete a contact
 - Validation error to bring to relevant field.
-- Ability to change User Ids.
 - Remember Password does not work.
 - Option to save filters in records list and report builder.
 - No auto-suggest in new filters for link field.
@@ -137,6 +136,7 @@ ledger in that group with ledger wise summary and group summary. but now no ledg
 - Track Customer Payments in Customer Master.
 -Ability to search customers based on City, State from address tables.
 - Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
+- While creating Quotation from Opportunity, prices of price list should be fetched across corresponding items.
 
 #### Customer Sales Prediction, Triggers
 
