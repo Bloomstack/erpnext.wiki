@@ -124,16 +124,11 @@ The problem was highlighted earlier but was told to be not viable due to some te
 
 Pull bank / cash account based on option the select in "mode of payment" field. Firstly, we can have preset record of "mode of payment", like cash, bank, wire transfer etc. Then, this master should have an option to select account head, which will be fetched when select in sales invoice.
 
-#### Ledger Balance Report
-
-In ledger balance export report, if we run a report for a group, earlier it use to show the details of sub
-ledger in that group with ledger wise summary and group summary. but now no ledger summary & no name of ledger only entries can be seen.
 
 ## Sales
 
 - System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
 - Discount management based on party type, geographic location, order quantity, order grand total, product category etc. It can be implemented by setting up some rules for each discount scheme.
-- Track Customer Payments in Customer Master.
 -Ability to search customers based on City, State from address tables.
 - Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
 - While creating Quotation from Opportunity, prices of price list should be fetched across corresponding items.
@@ -198,7 +193,7 @@ Also, you may want to consider a cost roll-up feature that allows users to do ma
 - System manager should be able to run the report to see users activities on any given date.
 - Fetch reports directly into Excel
 
-#### Debitor / Creditor Report
+#### Debtor / Creditor Report
 
 We had been using ERP next for the past 1 year & found it very useful
 for all our accounting purpose. We need few upgradations in your
@@ -216,7 +211,7 @@ party 'A' All Transactions related to party 'A'
 
 #### New Material Report
 
-This is in refernce to the reports generating through Production Planning.
+This is in reference to the reports generating through Production Planning.
 The view of the report is being generated with total no. of stock
 available in the factory, which includes STORES, WIP, SHOP FLOOR, RESERVED,
 SCRAP, REJECTION, etc.
