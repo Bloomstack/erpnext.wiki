@@ -32,7 +32,7 @@ Features Suggestions and Comments.
 - IMAP instead of POP for incoming tickets.
 - CC / BCC Option
 - Need better integration between To Dos, Calendar, Tasks and Email like reminders prior to deadline, progress, etc.
-- FROM ID field to be read-only so user won't send email from personal or other than companies id. (Sonal Ramnathkar).
+- FROM ID field to be read-only so user won't send email from personal or other than companies id. (Sonal Ramnathkar)
 
 #### Numerical Precision
 
