@@ -88,7 +88,7 @@ Let me give a scenario:
 - Multiple Currency Balances.
 - Print Format for Debit / Credit Notes.
 - Email notification to track payables and receivables.
-- Tax inclusive sales invoice, option for user to define where discount should be calculated over tax inclusive or tax exclusive rate.
+- Tax inclusive sales invoice, option for user to define where discount should be calculated over tax inclusive or tax exclusive rate. (Robert)
 
 #### Item / customer / sales wise profitability report
 
