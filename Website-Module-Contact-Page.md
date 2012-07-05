@@ -1,6 +1,8 @@
 A sample contact us page:
 
-### Content Section:
+Create a new **Web Page** and add the content and code
+
+### Content Section
 
     # Write to us.
 
@@ -14,7 +16,7 @@ A sample contact us page:
       <button class="btn btn-primary btn-send">Send</button>
     </div>
 
-### Code Section:
+### Code Section
 
 The name of the page is "contact-us". If it is something else, just update the correct name page.
 
