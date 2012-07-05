@@ -5,3 +5,7 @@ Pages:
 - [How to Install ERPNext](wiki/How-to-install-ERPNext)
 - [User Guide](wiki/User-Guide)
 - [Feature Suggestions](wiki/Feature-Suggestions)
+
+How Tos:
+
+- [Adding a contact us page in the website](wiki/Website-Module-Contact-Page)
