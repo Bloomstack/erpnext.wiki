@@ -9,3 +9,4 @@ Pages:
 How Tos:
 
 - [Adding a contact us page in the website](wiki/Website-Module-Contact-Page)
+- [Adding Google Analytics and Social Buttons on web pages](wiki/Adding-Analytics-and-Social-Buttons-to-Website)
