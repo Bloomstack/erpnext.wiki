@@ -132,6 +132,7 @@ Pull bank / cash account based on option the select in "mode of payment" field. 
 -Ability to search customers based on City, State from address tables.
 - Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
 - While creating Quotation from Opportunity, prices of price list should be fetched across corresponding items.
+- In SALES ORDER ITEM table, i can click on edit row and get a popup and use the keyboard to make entries. If this same popup would at the end allow for options like "UPDATE & NEXT ROW" , "UPDATE & PREVIOUS ROW" .... insert , delete etc. it will make entries into the item table a charm. 
 
 #### POS
 
