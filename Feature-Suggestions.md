@@ -11,7 +11,7 @@ Features Suggestions and Comments.
 - Unified search box that searches across tables
 - I think adding a drop-down to the Print Preview screen of various transactions to see the print preview in different formats would be a good addition.
 - Support Ticket to Lead / Opportunity
-- Delete a contact
+- Delete a contact [COMPLETED]
 - Validation error to bring to relevant field.
 - Remember Password does not work.
 - Option to save filters in records list and report builder.
@@ -23,7 +23,8 @@ Features Suggestions and Comments.
 - Permission defined on master is not applicable on masters maintained in tree structure. It becomes difficult for company to add multiple companies in one erpnext account.
 - Search Box in item search of forms like "Sales Order" needs to be replaced with search boxes with multiple filters
 - Searching for items should be intuitive with multiple filters like in EXCEL AUTO-FILTERS. Like if for Filter A there are 3 options X,Y & Z then on selecting option X the values of other filters should be updated accordingly with only available options and not with other options like in Filter B for X there is only 1,2,3 whereas for Y there are could be 4,5,7 etc.
-
+- Customer/Supplier should fetch automatically when create new transaction from customer/ supplier master.
+ (Prakash Hodage)
 #### EMail Suggestions
 
 - Auto-notification emails from user id.
@@ -109,9 +110,6 @@ overgenerous)
 
 The inclusion of one (1) more field namely, the "standard price" (or the calculated cost price) in "Itemwise Sales Register" would allow the user to easily generate and item wise and custom wise profit reports in Excel, pending availability of such functionality in ERPNext., rgds robert
 
-### Customer/Supplier should fetch automatically when create new transaction from customer/ supplier master.
---Prakash Hodage
-
 
 #### Payment Entries against Purchase Invoice
 
@@ -134,6 +132,17 @@ Pull bank / cash account based on option the select in "mode of payment" field. 
 -Ability to search customers based on City, State from address tables.
 - Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
 - While creating Quotation from Opportunity, prices of price list should be fetched across corresponding items.
+
+#### POS
+
+1.  Make the dropdown list field wider, so more info can be displayed, and also display price.
+2. I have a coding scheme that works well. However, quite regular I will go into the search window, if from the droplist I cannot identify the correct  item. If a partial code is entered, an annoying “this code does not exit” window pops up, that I have to close first. This was before not the case (I believe). Remove.
+3. A small + and – sign in the quantity box would make entering small quantities much faster, as compared to the present backspace, backspace, enter the number. Clicking the plus would increase quantity by one (1).
+4. Quantity, price: if numerical is entered the content should be removed automatically>> so no need to clean the field first, using backspace.
+5. If one knows the code by heart (as I do for frequent items) it would be quick if I cld type the code with quantity in one go. Allow the use of a special character (user defined eg #) to allow to add quantity to code. Our most sold article has code dami1. So 5 packs of dami1 wld be entered as damai1#5.
+6. Old request: if “mode of payment” = bank than the “bank account field under payment” should be automatically filled with a user defined account.
+
+(via Robert Becht)
 
 #### Customer Sales Prediction, Triggers
 
