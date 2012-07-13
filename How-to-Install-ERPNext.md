@@ -24,7 +24,7 @@ Note:
 
 1. ensure mysql service is running
 1. go to a folder where you want to install erpnext.
-1. `git clone git@github.com:webnotes/erpnext.git`
+1. `git clone https://github.com/webnotes/erpnext.git`
 1. go to erpnext folder
 1. `chmod 755 install_erpnext.py`
 1. `./install_erpnext.py`
@@ -37,26 +37,45 @@ Note:
 
 ### What to write in apache configuration file? 
 
+```
 	Listen 8080
+	NameVirtualHost *:8080
 	<VirtualHost *:8080>
-		ServerName *
-		DocumentRoot {full path to erpnext folder}/public/
-		AddHandler cgi-script .cgi .xml
-		Options -Indexes +FollowSymLinks +ExecCGI
-		RewriteEngine on
-		RewriteRule \.py - [F]
-		## uncomment below lines if required
-		#Order allow,deny
-		#Allow from all
-		DirectoryIndex index.html index.cgi
-	</VirtualHost>
+		ServerName localhost
+		DocumentRoot [PATH TO ERPNEXT INSTALLATION]/public/
+	    AddHandler cgi-script .cgi .xml .py
 
+		<Directory [PATH TO ERPNEXT INSTALLATION]/public/>
+			# directory specific options
+			Options -Indexes +FollowSymLinks +ExecCGI
+		
+			# directory's index file
+			DirectoryIndex web.py
+
+			# rewrite rule
+			RewriteEngine on
+		
+			# condition 1:
+			# ignore login-page.html, app.html, blank.html, unsupported.html
+			RewriteCond %{REQUEST_URI} ^((?!app\.html|blank\.html|unsupported\.html).)*$
+		
+			# condition 2: if there are no slashes
+			# and file is .html or does not containt a .
+			RewriteCond %{REQUEST_URI} ^(?!.+/)((.+\.html)|([^.]+))$
+
+			# rewrite if both of the above conditions are true
+			RewriteRule ^(.+)$ web.py?page=$1 [NC,L]
+		
+			AllowOverride all
+			Order Allow,Deny
+			Allow from all
+		</Directory>
+	</VirtualHost>
+```
 
 ## Upgrade
 1. Backup your database!
-1. pull the latest master branches for both erpnext and wnframework. (`git pull origin master`)
-1. from erpnext folder, run `lib/wnf.py -l` to update your database with latest patches
-1. after this, run `lib/wnf.py --sync_all -f` to sync the schema
+1. from erpnext folder, run `lib/wnf.py --update origin master` to update your erpnext setup with latest code, patch database and synchronize the schema (DocTypes)
 1. change your apache config file. DocumentRoot now points to public folder in erpnext.
 1. change owner of all files to apache user and group
 1. restart apache
