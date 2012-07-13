@@ -75,7 +75,10 @@ Note:
 
 ## Upgrade
 1. Backup your database!
-1. from erpnext folder, run `lib/wnf.py --update origin master` to update your erpnext setup with latest code, patch database and synchronize the schema (DocTypes)
+1. from erpnext folder
+    * run `lib/wnf.py --pull origin master` to pull the latest changes
+    * run `lib/wnf.py --update origin master` to update your erpnext setup with latest code, patch database and synchronize the schema (DocTypes)
+
 1. change your apache config file. DocumentRoot now points to public folder in erpnext.
 1. change owner of all files to apache user and group
 1. restart apache
