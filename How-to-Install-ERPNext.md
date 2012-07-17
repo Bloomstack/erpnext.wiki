@@ -32,7 +32,7 @@ Note:
 1. go to erpnext folder and run `chown -R apache:apache *` or `chown -R _www:_www *`. This will make the erpnext folder accessible to apache webserver.
 1. edit apache configuration file (or create an erpnext.conf file and include it in apache conf. see example below)
 1. restart apache service
-1. setup cron using `crontab -e` and enter the following:
+1. setup cron using `crontab -e` and enter the following and then save it:
 ```
 */3 * * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --run_scheduler >> /var/log/erpnext-sch.log 2>&1
 ```
