@@ -261,6 +261,7 @@ Is there a way to do such thing in ERP?
 - Keep track of Timesheets yet to be billed etc.
 - Mark Timesheets as billable or not-billable
 - Directly enter hours (rather than start and end times) in the timesheet table
+- Cost center should be auto-created on creating Project.
 
 
 
