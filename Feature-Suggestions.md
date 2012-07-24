@@ -25,6 +25,7 @@ Features Suggestions and Comments.
 - Searching for items should be intuitive with multiple filters like in EXCEL AUTO-FILTERS. Like if for Filter A there are 3 options X,Y & Z then on selecting option X the values of other filters should be updated accordingly with only available options and not with other options like in Filter B for X there is only 1,2,3 whereas for Y there are could be 4,5,7 etc.
 - Customer/Supplier should fetch automatically when create new transaction from customer/ supplier master.
  (Prakash Hodage)
+- Restriction set for employees in permission manager should be effective at the time of creating new record also.
 #### EMail Suggestions
 
 - Auto-notification emails from user id.
