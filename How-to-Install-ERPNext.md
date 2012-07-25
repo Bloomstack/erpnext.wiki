@@ -77,7 +77,7 @@ Note:
 	</VirtualHost>
 ```
 
-**Settings for Mac:** [apache.conf settings for Mac OS](wiki/Apache-HTTP-Settings-for-Mac-OS)
+**Settings for Mac:** [apache.conf settings for Mac OS](Apache-HTTP-Settings-for-Mac-OS)
 
 ## Upgrade
 1. Backup your database!
