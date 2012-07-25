@@ -24,7 +24,7 @@ Local apache httpd settings for mac
         RewriteCond %{REQUEST_URI} ^(?!.+public/.+/)((.+\.html)|([^.]+))$
 
         # rewrite if both of the above conditions are true
-        RewriteRule ^(.+)$ web.py?page= [NC,L]
+        RewriteRule ^(.+)$ web.py?page=$1 [NC,L]
 
         AllowOverride all
         Order Allow,Deny
