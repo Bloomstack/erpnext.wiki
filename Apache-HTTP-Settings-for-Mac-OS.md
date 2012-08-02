@@ -4,7 +4,7 @@ Local apache httpd settings for mac
     
     AddHandler cgi-script .cgi .xml .py
 
-    <Directory "[path/to/repos]">
+    <Directory "[path/to/public/folder/ending/with/slash/]">
         # directory specific options
         Options -Indexes +FollowSymLinks +ExecCGI
         
