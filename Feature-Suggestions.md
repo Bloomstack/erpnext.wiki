@@ -35,6 +35,7 @@ Features Suggestions and Comments.
 - CC / BCC Option
 - Need better integration between To Dos, Calendar, Tasks and Email like reminders prior to deadline, progress, etc.
 - FROM ID field to be read-only so user won't send email from personal or other than companies id. (Sonal Ramnathkar)
+- We requires signature availability of the user while sending a quotation from the system in the selling module. We can add this in the profile and fetch it from there. One more thing required is cc: and bcc: options at the section of entering the e-mail address.
 
 #### Numerical Precision
 
