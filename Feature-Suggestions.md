@@ -11,7 +11,6 @@ Features Suggestions and Comments.
 - Unified search box that searches across tables
 - I think adding a drop-down to the Print Preview screen of various transactions to see the print preview in different formats would be a good addition.
 - Support Ticket to Lead / Opportunity
-- Delete a contact [COMPLETED]
 - Validation error to bring to relevant field.
 - Remember Password does not work.
 - Option to save filters in records list and report builder.
@@ -26,6 +25,8 @@ Features Suggestions and Comments.
 - Customer/Supplier should fetch automatically when create new transaction from customer/ supplier master.
  (Prakash Hodage)
 - Restriction set for employees in permission manager should be effective at the time of creating new record also.
+- There should be an Auditor role, with read only access to accounting entries.
+
 #### EMail Suggestions
 
 - Auto-notification emails from user id.
