@@ -248,6 +248,10 @@ Is there a way to do such thing in ERP?
 
 (via Aditya Duggal)
 
+#### Quality Checking after manufacturing
+
+The system should ask for a quality inspection, based on inspection criteria specified for an Item, after the item is manufactured. (Just like it happens for goods purchased)
+
 ## Website
 
 - CAPTCHA verification to avoid unwanted people clicking mails is a must in the Contact us page.
