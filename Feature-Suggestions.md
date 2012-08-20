@@ -270,6 +270,7 @@ Is there a way to do such thing in ERP?
 
 - There is no need to save Amount in words. Wherever required, we should call amount in words function.
 - Fractional Currency (for example: cents in case of USD), should be defined in Currency Master itself.
+- Implement Currency Symbols, like $, ¢, £, ₹
 - Restrict fieldnames from being python, js keywords.
 - i18n
 - Merge renaming and bulk renaming tools.
