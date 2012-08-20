@@ -26,6 +26,7 @@ Features Suggestions and Comments.
  (Prakash Hodage)
 - Restriction set for employees in permission manager should be effective at the time of creating new record also.
 - There should be an Auditor role, with read only access to accounting entries.
+- Audit Trail system using filterable "Feed" / "Activity" page.
 
 #### EMail Suggestions
 
