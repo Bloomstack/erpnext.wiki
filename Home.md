@@ -5,6 +5,7 @@ Pages:
 - [How to Install ERPNext](wiki/How-to-install-ERPNext)
 - [User Guide](wiki/User-Guide)
 - [Feature Suggestions](wiki/Feature-Suggestions)
+- [New Manufacturing Module: Aug-2012 discussion](wiki/Manufacturing-Module)
 
 How Tos:
 
