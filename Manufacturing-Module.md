@@ -5,6 +5,10 @@ Feature / Workflow of new Manufacturing Module
 - There will be a new table Flat BOM and Flat BOM item that will contain the exploded BOM for all BOMs for "Finished Goods" items.
 - Flat BOMs will be re-built everytime a linked BOM is updated.
 - Flat BOMs can be rebuilt manually to reflect latest purchase rates.
+- _What should be the units of operation time? and how do we treat it in terms of dependencies?_
+  - Gantt chart works well in days.
+  - Operation time is good in minutes
+  - What about setup time?
 
 ## Project
 
