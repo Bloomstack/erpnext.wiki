@@ -208,7 +208,7 @@ Also, you may want to consider a cost roll-up feature that allows users to do ma
 - Itemwise sales / purchase report with other charges and taxes detail
 - System manager should be able to run the report to see users activities on any given date.
 - Fetch reports directly into Excel
-- A break-even analysis system - (See Wikipedia article)[http://en.wikipedia.org/wiki/Break-even_(economics)]
+- A break-even analysis system - [See Wikipedia article](http://en.wikipedia.org/wiki/Break-even_(economics))
 
 #### Debtor / Creditor Report
 
