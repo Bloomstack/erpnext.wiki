@@ -39,6 +39,7 @@ x new directory structure
 
 ### Moving to version 1209
 
+   ```
    # new root directory for the folder
    mkdir erpnext1209
    cd erpnext1209
@@ -56,3 +57,4 @@ x new directory structure
    # build public files
    mv erpnext_old/files public/files
    mv erpnext_old/backups public/backups
+   ```
