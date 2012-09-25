@@ -36,6 +36,7 @@ x new directory structure
 - Customer-vendor logins
 - Web shop
 - Tally import
+- Item variant generator
 
 ### Moving to version 1209
 
