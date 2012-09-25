@@ -9,7 +9,7 @@
 - Module Home Pages
 
 ### Framework
-- new directory structure
+x new directory structure
 - install
 - memcached
 - Patch system
@@ -36,3 +36,23 @@
 - Customer-vendor logins
 - Web shop
 - Tally import
+
+### Moving to version 1209
+
+   # new root directory for the folder
+   mkdir erpnext1209
+   cd erpnext1209
+
+   # move repositories
+   mv erpnext_old/lib lib
+   mv erpnext_old app
+
+   # move conf.py
+   mv erpnext_old/conf.py conf.py
+
+   # build public folder
+   lib/wnf.py -b
+
+   # build public files
+   mv erpnext_old/files public/files
+   mv erpnext_old/backups public/backups
