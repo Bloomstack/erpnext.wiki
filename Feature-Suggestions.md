@@ -185,6 +185,7 @@ The two fields should be the driving force for email notifications or TASK creat
 - Show image in Item Master.
 - Batch-wise stock level report.
 - Request for Quote (RFQ) and Supplier Quotation forms.
+- Report on how reserve qty is getting calculated. Some analysis on Sales Order. Also, Stock level and ledger report should be linked. Clicking on items actual qty should take me Stock ledger report to show how this figure was achieved. Same way for reserve qty also. (Tarun, Neural India)
 
 #### Standard Cost and Last Cost methods of Valuation
 
