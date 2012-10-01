@@ -1,6 +1,14 @@
+### Priority
+
+- Item Variant Generator
+- Query reports
+- Production Module
+- Communication Cleanup (pull from email) - Use the app exclusively to communicate
+
+
 ### UX
 - Query Report
-- keyboard driven
+x keyboard driven
 - "Linked With"
 - Email Thread
 - Parallel form1 & form2
@@ -20,7 +28,6 @@ x new directory structure
 - mapper
 - Data varchar 180
 - Versions
-- de-unicode
 
 ### ERPNext
 
