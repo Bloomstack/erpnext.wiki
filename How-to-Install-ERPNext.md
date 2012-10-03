@@ -83,7 +83,6 @@ Note:
 1. rename your existing erpnext install folder. (If it was installed at `/var/www/erpnext`, rename it using `mv /var/www/erpnext /var/www/erpnext-old`)
 1. create a new erpnext install folder with the same name as the old one. (`mkdir /var/www/erpnext`)
 1. go to this folder i.e. `cd /var/www/erpnext`
-
 1. `git clone git://github.com/webnotes/wnframework.git lib`
 1. `git clone git://github.com/webnotes/erpnext.git app`
 1. `mkdir public`
