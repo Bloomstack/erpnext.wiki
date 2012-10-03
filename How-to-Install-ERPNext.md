@@ -82,6 +82,7 @@ Note:
 1. Backup your database!
 1. rename your existing erpnext install folder. (If it was installed at `/var/www/erpnext`, rename it using `mv /var/www/erpnext /var/www/erpnext-old`)
 1. create a new erpnext install folder with the same name as the old one. (`mkdir /var/www/erpnext`)
+1. go to this folder i.e. `cd /var/www/erpnext`
 1. `wget https://raw.github.com/gist/3817923/94eb18db9f8f882ffefe4e0aefca0b8c28e9aca0/install_erpnext.py`
 1. `python install_erpnext.py`
 1. copy the following files from the old folder to the new one:
