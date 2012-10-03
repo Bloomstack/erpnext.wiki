@@ -95,6 +95,7 @@ Note:
 1. make sure that the apache config file matches with the one in the example above
 1. change owner of all files to apache user and group
 1. restart apache
+1. go to erpnext folder and run `lib/wnf.py --update origin master`
 
 #### An explanation of these roundabout upgrade steps
 
