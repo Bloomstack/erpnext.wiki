@@ -83,8 +83,12 @@ Note:
 1. rename your existing erpnext install folder. (If it was installed at `/var/www/erpnext`, rename it using `mv /var/www/erpnext /var/www/erpnext-old`)
 1. create a new erpnext install folder with the same name as the old one. (`mkdir /var/www/erpnext`)
 1. go to this folder i.e. `cd /var/www/erpnext`
-1. `wget https://raw.github.com/gist/3817923/94eb18db9f8f882ffefe4e0aefca0b8c28e9aca0/install_erpnext.py`
-1. `python install_erpnext.py`
+
+1. `git clone git://github.com/webnotes/wnframework.git lib`
+1. `git clone git://github.com/webnotes/erpnext.git app`
+1. `mkdir public`
+1. `mkdir public/files`
+1. `mkdir public/backups`
 1. copy the following files from the old folder to the new one:
     * conf.py -- `mv /var/www/erpnext-old/conf.py /var/www/erpnext/conf.py`
     * all files in the files folder to public/files/ in the new folder -- `mv /var/www/erpnext-old/public/files/* /var/www/erpnext/public/files/*`
@@ -96,7 +100,9 @@ Note:
 1. make sure that the apache config file matches with the one in the example above
 1. change owner of all files to apache user and group
 1. restart apache
-1. go to erpnext folder and run `lib/wnf.py --update origin master`
+1. go to erpnext folder i.e. `/var/www/erpnext`
+1. run `lib/wnf.py --update origin master`
+1. `lib/wnf.py --build_web_cache`
 
 #### An explanation of these roundabout upgrade steps
 
