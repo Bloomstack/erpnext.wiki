@@ -17,6 +17,8 @@ Note:
     * markdown2
     * dateutil
     * termcolor
+    * python-memcached
+* memcached
 
 ## Fresh Installation
 
