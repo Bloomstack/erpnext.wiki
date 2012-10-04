@@ -104,6 +104,8 @@ Note:
 1. go to erpnext folder i.e. `/var/www/erpnext`
 1. run `lib/wnf.py --update origin master`
 1. `lib/wnf.py --build_web_cache`
+1. install memcached
+1. `sudo pip install python-memcached`
 
 #### An explanation of these roundabout upgrade steps
 
