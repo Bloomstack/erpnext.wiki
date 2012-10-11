@@ -184,4 +184,4 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 ### Notes
 
-- In case of new back-dated stock transactions or cancellation/amendment of an existing one, all the future Stock Ledger Entries and GL Entries will recalculated for all related items.
+- In case of new back-dated stock transactions or cancellation/amendment of an existing one, all the future Stock Ledger Entries and GL Entries will recalculated for all related items. The same is applicable if any cost is added to Purchase Receipt through Landed Cost Wizard.
