@@ -15,6 +15,8 @@
       - East Wind Inc.
     - Stock Liabilities
       - Stock Received But Not Billed
+    - Tax Liabilities
+      - Service Tax
 - Income (Cr)
   - Direct Income
     - Sales Account
@@ -83,4 +85,58 @@
   </tbody>
 </table>
 
+--
 
+#### Delivery Note
+**Customer:** Jane Doe
+
+**Items:**
+
+- Item = Home Desktop 100 ; Qty = 5 ; Rate = 100 ; Amount = 500
+
+**Taxes:**
+
+- VAT = 80
+- Service Tax = 50
+
+**GL Entry**
+
+Item Valuation Rate for this transaction = 750 / 10 = 75
+
+<table>
+  <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
+  <tbody>
+  <tr><td>Stock In Hand</td><td>0</td><td>75 * 5 = 375</td></tr>
+  <tr><td>Stock Delivered But Not Billed</td><td>375</td><td>0</td></tr>
+  </tbody>
+</table>
+
+--
+
+#### Sales Invoice
+**Customer:** Jane Doe
+
+**Items:**
+
+- Item = Home Desktop 100 ; Qty = 5 ; Rate = 100 ; Amount = 500
+
+**Taxes:**
+
+- VAT = 80
+- Service Tax = 50
+
+**GL Entry**
+
+Item Valuation Rate for this transaction = 750 / 10 = 75
+
+<table>
+  <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
+  <tbody>
+  <tr><td>Jane Doe</td><td>375 + 80 + 50 = 505</td><td>0</td></tr>
+  <tr><td>VAT</td><td>0</td><td>80</td></tr>
+  <tr><td>Service Tax</td><td>0</td><td>50</td></tr>
+  <tr><td>Sales Account</td><td>0</td><td>375</td></tr>
+  <tr><td>Cost Of Goods Sold</td><td>75 * 5 = 375</td><td>0</td></tr>
+  <tr><td>Stock Delivered But Not Billed</td><td>0</td><td>375</td></tr>
+  </tbody>
+</table>
