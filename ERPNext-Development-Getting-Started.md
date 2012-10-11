@@ -85,6 +85,10 @@ To open the customer **DocType**, you can go to `#Form/DocType/Customer` or to o
 
 Static pages in the application are accessed by their name. For example, the home page called `desktop` can be accessed by `#desktop`
 
+#### Client Application
+
+The client application is bunch of js libraries that help in navigation, rendering forms, reports and other components. The application code in `public/js/all-app.js` is built by combining files specified in `lib/public/build.json` and `app/public/build.json`. To rebuild the client application after making a change, call `lib/wnf.py -b` from the command line.
+
 ## Application / Module Development
 
 ### Creating / Editing DocTypes
@@ -121,30 +125,18 @@ The main serverside events are:
 
 See a sample server side file for more info!
 
-### Making Pages
+## Custom UI: Pages
 
-#### Creating a new page
+Custom UI like **Chart of Accounts** etc, is made by Pages. Pages are free form virtual pages in that are rendered on the client side. A page can have an `.html` (layout), `.py` (server calls), `.js` (user interface) and `.css` (style) components.
 
-Explain page, directory structure, how js files are used
+Understand how pages work, it is best to open an existing page and see how it works.
 
-#### Calling server methods
+## Patching & Deployment
 
-Explain wn.call and whitelisting
+Data / schema changes are done to ERPNext via patches released in the `app/patches` module. To run all latest patches that have not been executed, run `lib/wnf.py -l`
 
-### Framework Client Development
+ERPNext deployment is done by the `lib/wnf.py` utility.
 
-#### File Build
+See `lib/wnf.py --help` for more help.
 
-#### Boot
-
-#### Form
-
-#### Calls
-
-#### Model
-
-#### Reports
-
-### Deployment
-
-#### wnf.py command line
+_Good luck!_
