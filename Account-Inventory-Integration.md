@@ -140,3 +140,42 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
   <tr><td>Stock Delivered But Not Billed</td><td>0</td><td>375</td></tr>
   </tbody>
 </table>
+
+--
+
+#### Stock Entry
+**Transfer Type:** Material Receipt
+
+**Items:**
+
+- Item = Home Desktop 200 ; Qty = 20 ; Rate = 80 ; Amount = 1600
+
+**GL Entry**
+
+<table>
+  <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
+  <tbody>
+  <tr><td>Stock In Hand</td><td>1600</td><td>0</td></tr>
+  <tr><td>Stock Adjustment</td><td>0</td><td>1600</td></tr>
+  </tbody>
+</table>
+
+
+--
+
+#### Stock Entry
+**Transfer Type:** Material Issue
+
+**Items:**
+
+- Item = Home Desktop 200 ; Qty = 12 ; Valuation Rate = 1600 / 20 = 80 ; Amount = 960
+
+**GL Entry**
+
+<table>
+  <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
+  <tbody>
+  <tr><td>Stock In Hand</td><td>0</td><td>960</td></tr>
+  <tr><td>Stock Adjustment</td><td>960</td><td>0</td></tr>
+  </tbody>
+</table>
