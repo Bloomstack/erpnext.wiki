@@ -13,6 +13,9 @@ sudo apt-get install apache2
 sudo apt-get install mysql-server
 --> root password: erpnext
 
+mysql_secure_installation
+--> as root user or doing sudo
+
 sudo apt-get install libmysqlclient-dev
 
 sudo apt-get install python-dev
