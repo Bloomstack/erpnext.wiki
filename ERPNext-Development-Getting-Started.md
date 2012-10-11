@@ -24,3 +24,45 @@ All web pages are served by `public/web.py` and all data requests are served by 
 
 #### Requests
 
+This section will explain how requests are handled by server.py and whitelisting
+
+### Creating / Editing DocTypes
+
+Open doctype
+Set fields
+
+#### How are DocTypes Saved?
+
+Explain application directory structure
+
+#### Adding server events
+
+Explain main events
+
+### Making Pages
+
+#### Creating a new page
+
+Explain page, directory structure, how js files are used
+
+#### Calling server methods
+
+Explain wn.call and whitelisting
+
+### Framework Client Development
+
+#### File Build
+
+#### Boot
+
+#### Form
+
+#### Calls
+
+#### Model
+
+#### Reports
+
+### Deployment
+
+#### wnf.py command line
