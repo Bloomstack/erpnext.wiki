@@ -33,7 +33,7 @@
 ### Transaction-wise Accounting Entries
 --
 
-#### Purchase Receipt
+### Purchase Receipt
 **Supplier:** East Wind Inc.
 
 **Items:**
@@ -58,7 +58,7 @@
 
 --
 
-#### Purchase Invoice
+### Purchase Invoice
 
 **Supplier:** East Wind Inc.
 
@@ -87,7 +87,7 @@
 
 --
 
-#### Delivery Note
+### Delivery Note
 **Customer:** Jane Doe
 
 **Items:**
@@ -113,7 +113,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 --
 
-#### Sales Invoice
+### Sales Invoice
 **Customer:** Jane Doe
 
 **Items:**
@@ -143,7 +143,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 --
 
-#### Stock Entry
+### Stock Entry
 **Transfer Type:** Material Receipt
 
 **Items:**
@@ -163,7 +163,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 --
 
-#### Stock Entry
+### Stock Entry
 **Transfer Type:** Material Issue
 
 **Items:**
@@ -179,3 +179,9 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
   <tr><td>Stock Adjustment</td><td>960</td><td>0</td></tr>
   </tbody>
 </table>
+
+---
+
+### Notes
+
+- In case of new back-dated stock transactions or cancellation/amendment of an existing one, all the future Stock Ledger Entries and GL Entries will recalculated for all related items.
