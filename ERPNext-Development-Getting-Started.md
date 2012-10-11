@@ -36,7 +36,7 @@ There are 2 types of requests, requests for web pages (when the user is not logg
 
 All data requests are made on `public/server.py`. The method and parameters are passed as form parameters. 
 
-The `cmd` paramter represents the python method to be executed. This is the "routing" used in ERPNext. To make a method discoverable, use the `@webnotes.whitelist()` decorator to whitelist a particular method to be accessible by the web.
+The `cmd` paramter represents the python method to be executed. This is the "routing" used in ERPNext. Use the `@webnotes.whitelist()` decorator to whitelist a particular method to be accessible by the web.
 
 For example, the request:
 
@@ -44,10 +44,18 @@ For example, the request:
 server.py?cmd=accounts.utils.get_account&account_name=Test
 ```
 
-will call the `get_account` method in `app/accounts/utils.py`. The return to that will be sent as a JSON object
+will call the `get_account` method in `app/accounts/utils.py`. 
+
+#### Repsonse
+
+The return to that will be sent as a JSON object
 
 ```
-{"message": "returned by get_account", "server_messages":"Any popup messages to be displayed", "exc": "Any exceptions encountered"}
+{
+  "message": "returned by get_account", 
+  "server_messages":"Any popup messages to be displayed", 
+  "exc": "Any exceptions encountered"
+}
 ```
 
 Once the control is passed on to the method, the response is sent back via JSON.
