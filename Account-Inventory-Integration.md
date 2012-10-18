@@ -24,7 +24,7 @@
   - Direct Expenses
     - Stock Expenses
       - Cost of Goods Sold
-      - Valuation Price Difference
+      - Expenses Included In Valuation
       - Stock Adjustment
       - Shipping Charges
       - Customs Duty
@@ -81,7 +81,7 @@
   <tr><td>Stock Received But Not Billed</td><td>500 + 100 + 150 = 750</td><td>0</td></tr>
   <tr><td>Shipping Charges</td><td>100</td><td>0</td></tr>
   <tr><td>VAT</td><td>120</td><td>0</td></tr>
-  <tr><td>Valuation Price Difference</td><td>0</td><td>100 + 150 = 250</td></tr>
+  <tr><td>Expenses Included In Valuation</td><td>0</td><td>100 + 150 = 250</td></tr>
   </tbody>
 </table>
 
