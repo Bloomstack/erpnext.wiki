@@ -266,6 +266,7 @@ The system should ask for a quality inspection, based on inspection criteria spe
 - Filter on Employment Type in Salary Manager
 - Attendance template should not pull dates listed in holiday list master.
 - Ability to upload attendance by the hour, basically there are some employees in the company who are paid by the hour and over and above the regular hours they are paid the Overtime. Currently in attendance there is only the option to put Present, Absent and Half Day but no provision to have the attendance by the hour.
+- Form to post job vacancy and track applications against it.
 
 ## Projects and Timesheets
 
