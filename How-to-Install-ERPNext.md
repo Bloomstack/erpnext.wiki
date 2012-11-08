@@ -22,10 +22,11 @@ Note:
 
 ## Fresh Installation
 
-### Steps:
+### Steps: [using terminal]
 
 1. ensure mysql service is running
 1. create a folder where you want to install erpnext
+1. go to the new folder
 1. `wget https://raw.github.com/gist/3817923/94eb18db9f8f882ffefe4e0aefca0b8c28e9aca0/install_erpnext.py`
 1. `python install_erpnext.py`
 1. check your apache/httpd user and group. Most often it is either `apache` or `_www`. This can be found in its conf file.
@@ -36,6 +37,7 @@ Note:
 ```
 */3 * * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --run_scheduler >> /var/log/erpnext-sch.log 2>&1
 ```
+1. go to erpnext folder and run `lib/wnf.py --domain localhost:8080`
 1. start your browser and go to http://localhost:8080
 1. login as user: Administrator and password: admin
 
