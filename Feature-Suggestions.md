@@ -293,3 +293,11 @@ The system should ask for a quality inspection, based on inspection criteria spe
 - To Dos should have a check to show that entry in the calendar
 - Support Ticket follow up on calendar
 - A Calendar view of Support Ticket - showing subject on the day it was received with a link to open it. (alternative to a list view)
+- Show these in calendar
+  - Tasks
+  - ToDos
+  - Support Ticket opened
+  - Support Ticket follow-up date
+  - Events (set within the Calendar)
+  - Project Milestones
+- 3-month, 6-month, 1-year views
