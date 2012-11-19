@@ -37,7 +37,6 @@ Features Suggestions and Comments.
 - Email backup link every monday.
 - IMAP instead of POP for incoming tickets.
 - CC / BCC Option
-- Need better integration between To Dos, Calendar, Tasks and Email like reminders prior to deadline, progress, etc.
 - FROM ID field to be read-only so user won't send email from personal or other than companies id. (Sonal Ramnathkar)
 - We requires signature availability of the user while sending a quotation from the system in the selling module. We can add this in the profile and fetch it from there. One more thing required is cc: and bcc: options at the section of entering the e-mail address.
 - Integration with google business apps for logins and email sending.
@@ -137,8 +136,7 @@ Pull bank / cash account based on option the select in "mode of payment" field. 
 
 - System should tell me how much of my SO order has been ordered... just like it updated for %delivered and %billed..
 - Discount management based on party type, geographic location, order quantity, order grand total, product category etc. It can be implemented by setting up some rules for each discount scheme.
--Ability to search customers based on City, State from address tables.
-- Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
+- Ability to search customers based on City, State from address tables.
 - While creating Quotation from Opportunity, prices of price list should be fetched across corresponding items.
 - In SALES ORDER ITEM table, i can click on edit row and get a popup and use the keyboard to make entries. If this same popup would at the end allow for options like "UPDATE & NEXT ROW" , "UPDATE & PREVIOUS ROW" .... insert , delete etc. it will make entries into the item table a charm. 
 
@@ -287,3 +285,11 @@ The system should ask for a quality inspection, based on inspection criteria spe
 - Restrict fieldnames from being python, js keywords.
 - i18n
 - Merge renaming and bulk renaming tools.
+
+## To Dos and Calendar
+
+- Need better integration between To Dos, Calendar, Tasks and Email like reminders prior to deadline, progress, etc.
+- Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
+- To Dos should have a check to show that entry in the calendar
+- Support Ticket follow up on calendar
+- A Calendar view of Support Ticket - showing subject on the day it was received with a link to open it. (alternative to a list view)
