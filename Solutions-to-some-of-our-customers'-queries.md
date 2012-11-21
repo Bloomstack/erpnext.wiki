@@ -1,0 +1,1 @@
+- [Improve Precision of Stock Valuation](https://github.com/webnotes/erpnext/wiki/Improve-Precision-of-Stock-Valuation)
