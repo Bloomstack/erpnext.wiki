@@ -7,6 +7,7 @@ Pages:
 - [Getting Started on ERPNext Development](wiki/ERPNext-Development-Getting-Started)
 - [Feature Suggestions](wiki/Feature-Suggestions)
 - [New Manufacturing Module: Aug-2012 discussion](wiki/Manufacturing-Module)
+- [Solutions to some of our customers' queries](wiki/Solutions-to-some-of-our-customers'-queries)
 
 How Tos:
 
