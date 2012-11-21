@@ -1,8 +1,14 @@
 Perform the following steps to increase the precision of your stock's valuation:
 
-1. Go to Setup > Customize Form > Select "Stock Entry Detail"
-1. Go to the field labelled "Incoming Rate" and change its field type to Float
-1. Click on "Update" at the top
-1. Go to Tools > Clear Cache & Refresh
+- Go to Setup > Customize Form > Select "Stock Entry Detail"
 
-<iframe class="imgur-album" width="100%" height="550" frameborder="0" src="http://imgur.com/a/vsqNb/embed"></iframe>
+![Customize Form](http://i.imgur.com/74xBRh.png "Customize Form > Stock Entry Detail")
+
+- Go to the field labelled "Incoming Rate" and change its field type to Float
+
+![Incoming Rate](http://i.imgur.com/b1akoh.png "change Incoming Rate to Float")
+
+- Click on "Update" at the top
+- Go to Tools > Clear Cache & Refresh
+
+![Test](http://i.imgur.com/eOjo8.png "Test if it works")
