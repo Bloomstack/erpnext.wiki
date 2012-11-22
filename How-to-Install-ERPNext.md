@@ -41,6 +41,8 @@ Note:
 1. start your browser and go to http://localhost:8080
 1. login as user: Administrator and password: admin
 
+> If you are installing on your server for deployment, remember to change Administrator's password!
+
 ### What to write in apache configuration file? 
 
 ```
