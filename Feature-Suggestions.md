@@ -7,12 +7,10 @@ Features Suggestions and Comments.
 - User wise default. On login, user will select company and fiscal in which wish to make entries. Data of companies other than selected one will be hidden.
 - User should have an option to set an alignment (left, right, center) for fields.
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
-- Show all connected records that form a part of the workflow in the document, like Quotation -> SO -> Deivery Note -> Invoice -> Payment and same for purchase
 - Unified search box that searches across tables
 - I think adding a drop-down to the Print Preview screen of various transactions to see the print preview in different formats would be a good addition.
 - Support Ticket to Lead / Opportunity
 - Validation error to bring to relevant field.
-- Remember Password does not work.
 - Option to save filters in records list and report builder.
 - No auto-suggest in new filters for link field.
 - Option for multiple selection in item table of transactions.
@@ -32,13 +30,8 @@ Features Suggestions and Comments.
 
 #### EMail Suggestions
 
-- Auto-notification emails from user id.
-- From email address needs to be sent with name: "John Doe &lt;johndoe@example.com&gt;"
 - Email backup link every monday.
-- IMAP instead of POP for incoming tickets.
-- CC / BCC Option
 - FROM ID field to be read-only so user won't send email from personal or other than companies id. (Sonal Ramnathkar)
-- We requires signature availability of the user while sending a quotation from the system in the selling module. We can add this in the profile and fetch it from there. One more thing required is cc: and bcc: options at the section of entering the e-mail address.
 - Integration with google business apps for logins and email sending.
 - Auto-email to notify party in case of amended document to disregard earlier document. (Giorgio, WN-SUP02079)
 
@@ -49,11 +42,7 @@ Request is that more than two decimals can be used!!
 
 #### Ability to make some Filters as default via Customize Form View
 
-With the latest release of ERPNext there is now advanced searching possible through the filters. I think this is a great addition to an already robust system. The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
-
-#### Editing Record Names within Records
-
-We try to edit Cheque to Check by clicking on the Cheque record on the above URL. While we see "Save" as a choice, no field is displayed in edit mode that we can edit. Per a support session online today, they above field may be a key field and renaming may be the only way to "edit" it. Request that this field be made editable and that key fields not be used as data fields in the future.
+The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
 
 #### Workflow Rules
 
@@ -74,8 +63,6 @@ I recently was working on the great ability to add tags and the vast uses of it 
 
 Now if I am creating this tag for the first time then it is not reflected in the auto search which is quite obvious. But after the creation of this tag, if a person wants to tag another DN with the same tag then the tag should get searched which is not happening.
 
-Another small point I want to add here is that if a tag is created and then deleted then it should not come in the search for the tag as that would have been deleted.
-
 #### Restrictions on Reports
 
 This is a major query as we are not able to control as to which reports a User can access and which reports a user cannot access.
@@ -87,11 +74,8 @@ Let me give a scenario:
 
 ## Accounts
 
-- Closing balance of ledger on daily / weekly / monthly basis.
 - There should be an option in payment entry which will calculate different between invoice and payment value caused due to currency rate fluctuation. Same difference will be booked in pre-defined account head. Same thing is done manually at the moment.
-- Make a generic tool to upload General Ledger entries (GL) via Journal Voucher directly from CSV files. Could be used for uploading bank entries.
 - Automated depreciation entries.
-- When making JV against JV, filter based on selected party / supplier / customer.
 - Export Financial Statements to Excel.
 - Multiple Currency Balances.
 - Print Format for Debit / Credit Notes.
@@ -275,8 +259,6 @@ The system should ask for a quality inspection, based on inspection criteria spe
 - Directly enter hours (rather than start and end times) in the timesheet table
 - Cost center should be auto-created on creating Project.
 
-
-
 ## Code / Model Optimization
 
 - There is no need to save Amount in words. Wherever required, we should call amount in words function.
@@ -289,7 +271,6 @@ The system should ask for a quality inspection, based on inspection criteria spe
 ## To Dos and Calendar
 
 - Need better integration between To Dos, Calendar, Tasks and Email like reminders prior to deadline, progress, etc.
-- Communication History should have NEXT STEPS which should create a TASK or REMINDER or a CALENDAR entry in the system for the user to whom the next step is assigned.
 - To Dos should have a check to show that entry in the calendar
 - Support Ticket follow up on calendar
 - A Calendar view of Support Ticket - showing subject on the day it was received with a link to open it. (alternative to a list view)
