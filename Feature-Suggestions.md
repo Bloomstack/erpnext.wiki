@@ -197,6 +197,7 @@ Also, you may want to consider a cost roll-up feature that allows users to do ma
 - System manager should be able to run the report to see users activities on any given date.
 - Fetch reports directly into Excel
 - A break-even analysis system - [See Wikipedia article](http://en.wikipedia.org/wiki/Break-even_(economics))
+- Option to Delete Reports, but the right to delete a report should only with either Report Manager or System Manager.
 
 #### Debtor / Creditor Report
 
