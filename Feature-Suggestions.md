@@ -109,6 +109,9 @@ Now if we click on the against JV button then ideally the list of only pending J
 
 The problem was highlighted earlier but was told to be not viable due to some technical issues by Mr Anand, but I would like to bring this point up again as this is a major problem in implementing Accounts with ERP as it compares much lower to the Tally which has the same functionality.
 
+Notification to Account Manager when Invoice exceed due date and still not paid:
+Can we have triggers for certain events within ERPNEXT especially for aging receivables. I will for example like to be notified by email once an invoice crosses 30 days overdue. 60 days and 90 days. (Dimeji)
+
 -- Aditya Duggal
 
 #### Payment mode linked to POS
