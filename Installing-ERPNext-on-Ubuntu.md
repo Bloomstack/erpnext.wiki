@@ -2,6 +2,8 @@ Following instructions are Ubuntu distribution specific, tested on Ubuntu 10.04 
 
 Following instructions are tested on freshly installed systems without any additional software such as web server, mail server etc.
 
+On Production environment users are requested to use strong password for MySQL Server and Database, We strongly suggest to use strong password.
+
 Note:
 
 * user input is indicated using (-->)
@@ -43,7 +45,7 @@ sudo python install_erpnext.py
 --> New ERPNext Database's Password: erpnext
 
 cd /var/www
-sudo chown -R www-data:www-data erpnext
+sudo chown -R www-data:www-data *
 
 # to enable rewrite engine for apache
 sudo a2enmod rewrite
