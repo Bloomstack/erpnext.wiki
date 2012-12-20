@@ -1,1 +1,1 @@
-2012-12-20: Changes in Manufacturing Module
+2012-12-20: [Changes in Manufacturing Module](Changes-in-Manufacturing-Module)
