@@ -7,6 +7,7 @@ Pages:
 - [Feature Suggestions](wiki/Feature-Suggestions)
 - [New Manufacturing Module: Aug-2012 discussion](wiki/Manufacturing-Module)
 - [Solutions to some of our customers' queries](wiki/Solutions-to-some-of-our-customers'-queries)
+- [Change log](wiki/Change-Log)
 
 How Tos:
 
