@@ -61,7 +61,7 @@
 	* "Other" purpose is deprecated. BOM No. visible for all purposes except
 		"Sales/Purchase Return"
 	* Purpose in existing records patched as per new purposes
-	* India related fields converted to Custom Fields for existing customers
+	* Fields related to Indian taxation converted to Custom Fields for existing customers
 	  (only if data exists for those fields):
 		* Is Excisable Goods
 		* Excisable Goods
