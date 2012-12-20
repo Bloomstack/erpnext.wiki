@@ -58,6 +58,7 @@
 		* When issuing raw materials, purpose will be "Material Transfer"
 		* When updating finished goods, purpose will be "Manufacture/Repack"
 		* Production Order field mandatory (autofilled if created from Production Order)
+		* "Get Item" is executed automatically when created from Production Order
 	* "Other" purpose is deprecated. BOM No. visible for all purposes except
 		"Sales/Purchase Return"
 	* Purpose in existing records patched as per new purposes
