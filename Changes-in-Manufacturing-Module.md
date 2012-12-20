@@ -8,9 +8,9 @@
 
 ### Bill of Operations & Materials
 
-<table style="width: 100%"><tr>
-<td style="width: 50%"><a href="http://imgur.com/X4nD6"><img src="http://i.imgur.com/X4nD6.png" title="Old" target="_blank" style="max-width: 435px" /></a></td>
-<td style="width: 50%"><a href="http://imgur.com/1zCGD"><img src="http://i.imgur.com/1zCGD.png" title="New" target="_blank" style="max-width: 435px" /></a></td>
+<table><tr>
+<td style="width: 50%"><a href="http://imgur.com/X4nD6"><img src="http://i.imgur.com/X4nD6.png" title="Old" target="_blank" width="435px" /></a></td>
+<td style="width: 50%"><a href="http://imgur.com/1zCGD"><img src="http://i.imgur.com/1zCGD.png" title="New" target="_blank" width="435px" /></a></td>
 </tr></table>
 
 	* Operations are not mandatory anymore. Check "With Operations" to use Operations)
@@ -23,9 +23,9 @@
 
 ### Production Order
 
-<table style="width: 100%"><tr>
-<td style="width: 50%"><a href="http://imgur.com/mVLhb"><img src="http://i.imgur.com/mVLhb.png" title="Old" target="_blank" style="max-width: 435px" /></a></td>
-<td style="width: 50%"><a href="http://imgur.com/DIJ2j"><img src="http://i.imgur.com/DIJ2j.png" title="New" target="_blank" style="max-width: 435px" /></a></td>
+<table><tr>
+<td style="width: 50%"><a href="http://imgur.com/mVLhb"><img src="http://i.imgur.com/mVLhb.png" title="Old" target="_blank" width="435px" /></a></td>
+<td style="width: 50%"><a href="http://imgur.com/DIJ2j"><img src="http://i.imgur.com/DIJ2j.png" title="New" target="_blank" width="435px" /></a></td>
 </tr></table>
 
 	* "FG Warehouse" label changed to "For Warehouse"
@@ -41,9 +41,9 @@
 
 ### Stock Entry
 
-<table style="width: 100%"><tr>
-<td style="width: 50%"><a href="http://imgur.com/HbZNv"><img src="http://i.imgur.com/HbZNv.png" title="Old" target="_blank" style="max-width: 435px" /></a></td>
-<td style="width: 50%"><a href="http://imgur.com/203CR"><img src="http://i.imgur.com/203CR.png" title="New" target="_blank" style="max-width: 435px" /></a></td>
+<table><tr>
+<td style="width: 50%"><a href="http://imgur.com/HbZNv"><img src="http://i.imgur.com/HbZNv.png" title="Old" target="_blank" width="435px" /></a></td>
+<td style="width: 50%"><a href="http://imgur.com/203CR"><img src="http://i.imgur.com/203CR.png" title="New" target="_blank" width="435px" /></a></td>
 </tr></table>
 
 	* Purpose list changed to:
