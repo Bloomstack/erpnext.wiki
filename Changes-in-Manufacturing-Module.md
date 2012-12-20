@@ -9,8 +9,8 @@
 ### Bill of Operations & Materials
 
 <table style="width: 100%"><tr>
-<td style="width: 50%"><a href="http://imgur.com/X4nD6"><img src="http://i.imgur.com/X4nD6.png" title="Old" target="_blank" /></a></td>
-<td style="width: 50%"><a href="http://imgur.com/1zCGD"><img src="http://i.imgur.com/1zCGD.png" title="New" target="_blank" /></a></td>
+<td style="width: 50%"><a href="http://imgur.com/X4nD6"><img src="http://i.imgur.com/X4nD6.png" title="Old" target="_blank" style="max-width: 100%" /></a></td>
+<td style="width: 50%"><a href="http://imgur.com/1zCGD"><img src="http://i.imgur.com/1zCGD.png" title="New" target="_blank" style="max-width: 100%"/></a></td>
 </tr></table>
 
 	* Operations are not mandatory anymore. Check "With Operations" to use Operations)
