@@ -83,49 +83,10 @@ Note:
 
 **Settings for Mac:** [apache.conf settings for Mac OS](Apache-HTTP-Settings-for-Mac-OS)
 
-## Upgrade
+## Upgrade / run latest patches
 
 1. Backup your database!
-1. rename your existing erpnext install folder. (If it was installed at `/var/www/erpnext`, rename it using `mv /var/www/erpnext /var/www/erpnext-old`)
-1. create a new erpnext install folder with the same name as the old one. (`mkdir /var/www/erpnext`)
-1. go to this folder i.e. `cd /var/www/erpnext`
-1. `git clone git://github.com/webnotes/wnframework.git lib`
-1. `git clone git://github.com/webnotes/erpnext.git app`
-1. `mkdir public`
-1. `mkdir public/files`
-1. `mkdir public/backups`
-1. copy the following files from the old folder to the new one:
-    * conf.py -- `mv /var/www/erpnext-old/conf.py /var/www/erpnext/conf.py`
-    * all files in the files folder to public/files/ in the new folder -- `mv /var/www/erpnext-old/public/files/* /var/www/erpnext/public/files/*`
-    * all files in the backups folder to public/backups/ in the new folder -- `mv /var/www/erpnext-old/public/backups/* /var/www/erpnext/public/backups/*`
-1. edit the conf.py file, make the following modifications and save it:
-    * `files_path = 'public/files'`
-    * `backup_path = 'public/backups'`
-    * `log_file_name = 'logs/error_log.txt'`
-1. make sure that the apache config file matches with the one in the example above
-1. change owner of all files to apache user and group
-1. restart apache
-1. go to erpnext folder i.e. `/var/www/erpnext`
+1. go your erpnext folder i.e. `cd /var/www/erpnext`
 1. run `lib/wnf.py --update origin master`
-1. `lib/wnf.py --build_web_cache`
-1. install memcached -- `sudo apt-get install memcached` or `sudo yum install memcached`
-1. `sudo pip install python-memcached`
-
-#### An explanation of these roundabout upgrade steps
-
-1. The original structure folder structures was:
-    * folder -- erpnext git repository
-        * erpnext
-            * modules like accounts, selling, buying etc.
-        * lib -- wnframework git repository
-        * public
-1. The new folder structure is:
-    * folder -- not a part of erpnext git repository
-        * app -- erpnext git repository
-            * modules like accounts, selling, buying etc.
-        * lib -- wnframework git repository
-        * public
-
-Instead of shifting these folders back and forth, it is more convenient to setup a new erpnext install and just move the data and conf file to the new installation folder. Hence, the roundabout upgrade instructions.
 
 > Looking for a one click installer? Help us build one.
