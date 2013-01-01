@@ -27,7 +27,7 @@ Note:
 1. ensure mysql service is running
 1. create a folder where you want to install erpnext
 1. go to the new folder
-1. `wget https://raw.github.com/gist/3817923/94eb18db9f8f882ffefe4e0aefca0b8c28e9aca0/install_erpnext.py`
+1. `wget https://gist.github.com/raw/3817923/e2fef47457e4ff904ca451331a28d79a9b6aced5/install_erpnext.py`
 1. `python install_erpnext.py`
 1. check your apache/httpd user and group. Most often it is either `apache` or `_www`. This can be found in its conf file.
 1. run `chown -R apache:apache *` or `chown -R _www:_www *`. This will make the erpnext folder accessible to apache webserver.
