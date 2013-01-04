@@ -8,22 +8,16 @@ Features Suggestions and Comments.
 - User should have an option to set an alignment (left, right, center) for fields.
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
 - Unified search box that searches across tables
-- I think adding a drop-down to the Print Preview screen of various transactions to see the print preview in different formats would be a good addition.
 - Support Ticket to Lead / Opportunity
 - Validation error to bring to relevant field.
 - Option to save filters in records list and report builder.
-- No auto-suggest in new filters for link field.
 - Option for multiple selection in item table of transactions.
 - Renaming of address and contact master with customer and supplier name.
 - Deprecate Deleting instead make something like "MAKE INACTIVE", this would be very useful and would not create errors due to validation or in calculations.
 - There should be a file manager in the system since attaching 1 file in 2 transactions make the system have 2 copies of the file which unnecessarily creates duplicate files. Also the deletion of attachment should not be so easy since some attachments are very important but are easy to delete by any user even by mistake.
-- Permission defined on master is not applicable on masters maintained in tree structure. It becomes difficult for company to add multiple companies in one erpnext account.
 - Search Box in item search of forms like "Sales Order" needs to be replaced with search boxes with multiple filters
 - Searching for items should be intuitive with multiple filters like in EXCEL AUTO-FILTERS. Like if for Filter A there are 3 options X,Y & Z then on selecting option X the values of other filters should be updated accordingly with only available options and not with other options like in Filter B for X there is only 1,2,3 whereas for Y there are could be 4,5,7 etc.
 - Customer/Supplier should fetch automatically when create new transaction from customer/ supplier master.
- (Prakash Hodage)
-- Restriction set for employees in permission manager should be effective at the time of creating new record also.
-- There should be an Auditor role, with read only access to accounting entries.
 - Audit Trail system using filterable "Feed" / "Activity" page.
 - Ability to add restriction on a role on the basis of assigned to field. Like if I want the support team to  access a customer details only when the task is assigned to them regarding the customer then how could I do that in the current system but if I had a way of restricting the access of a customer via the ASSIGNED to field in the permissions manager then I think it could be possible.
 - Multi-level authorization on signup, like my pin sent to user in SMS etc.
@@ -43,25 +37,6 @@ Request is that more than two decimals can be used!!
 #### Ability to make some Filters as default via Customize Form View
 
 The system would become even more user friendly if the system manager could have the ability to add some default filters so that the normal users who are not very proficient with the system are able to easily enter searches.
-
-#### Workflow Rules
-
-I have been doing some searching on the old projects that were there in the ERP and I came across a very special form "Work Flow Rules". I don't know what it was intended for but it created an idea in my mind which could probably replace the need for custom script. Basically we already have the Amount Based Authorization Rule so I think we could use this as a replacement for Custom Scripts.
-
-Basically this form can be used to create rules for Automatic checking for various rules, like some rules that I can think of in my organisation, but are not there in the ERP since I am not good at writing scripts and they are not supposed to be part of the stock product, are:
-Rules for Invoice: If the Other Charges = CST2+ED then the Series = RB1112 or
-Rule for Invoice: If other charges = CST2+ED then C-Form Required = YES
-Like this there are so many rules which I think can be implemented by users at their own end and hence get the work done in a more efficient manner without worrying for errors.
-
-I know though this thing would not remove the need for custom scripts but would definitely reduce the requirement of custom scripts and would also give the users the much needed customisation power.
-
--- Aditya Duggal
-
-#### Improvement in Tagging
-
-I recently was working on the great ability to add tags and the vast uses of it but in the process I came across a situation. Now suppose I want to create a new tag in DNs, apart from the existing automatic tags of "Fully billed", "Partly Billed" & "Billed", like "Don't Submit".
-
-Now if I am creating this tag for the first time then it is not reflected in the auto search which is quite obvious. But after the creation of this tag, if a person wants to tag another DN with the same tag then the tag should get searched which is not happening.
 
 #### Restrictions on Reports
 
@@ -102,21 +77,10 @@ overgenerous)
 The inclusion of one (1) more field namely, the "standard price" (or the calculated cost price) in "Itemwise Sales Register" would allow the user to easily generate and item wise and custom wise profit reports in Excel, pending availability of such functionality in ERPNext., rgds robert
 
 
-#### Payment Entries against Purchase Invoice
-
-We are trying to make a payment voucher for a Journal Voucher.
-Now if we click on the against JV button then ideally the list of only pending JVs for that particular vendor or customer should be listed but in this case we are getting a list of all the JV which becomes almost impossible to select which JV is needed till the time we know the exact JV number.
-
-The problem was highlighted earlier but was told to be not viable due to some technical issues by Mr Anand, but I would like to bring this point up again as this is a major problem in implementing Accounts with ERP as it compares much lower to the Tally which has the same functionality.
-
 Notification to Account Manager when Invoice exceed due date and still not paid:
 Can we have triggers for certain events within ERPNEXT especially for aging receivables. I will for example like to be notified by email once an invoice crosses 30 days overdue. 60 days and 90 days. (Dimeji)
 
 -- Aditya Duggal
-
-#### Payment mode linked to POS
-
-Pull bank / cash account based on option the select in "mode of payment" field. Firstly, we can have preset record of "mode of payment", like cash, bank, wire transfer etc. Then, this master should have an option to select account head, which will be fetched when select in sales invoice.
 
 
 ## Sales
@@ -134,9 +98,7 @@ Pull bank / cash account based on option the select in "mode of payment" field. 
 3. A small + and – sign in the quantity box would make entering small quantities much faster, as compared to the present backspace, backspace, enter the number. Clicking the plus would increase quantity by one (1).
 4. Quantity, price: if numerical is entered the content should be removed automatically>> so no need to clean the field first, using backspace.
 5. If one knows the code by heart (as I do for frequent items) it would be quick if I cld type the code with quantity in one go. Allow the use of a special character (user defined eg #) to allow to add quantity to code. Our most sold article has code dami1. So 5 packs of dami1 wld be entered as damai1#5.
-6. Old request: if “mode of payment” = bank than the “bank account field under payment” should be automatically filled with a user defined account.
 
-(via Robert Becht)
 
 #### Customer Sales Prediction, Triggers
 
