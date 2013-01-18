@@ -24,6 +24,8 @@ yum install memcached -y
 memcached -d -l 127.0.0.1 -p 11211 -m 64 -u apache
 ```
 
+> ```memcached -d -l 127.0.0.1 -p 11211 -m [64 or more mb of ram] -u apache ```
+
 #### Other useful programs
 
 ```
