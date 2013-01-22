@@ -1,3 +1,6 @@
+#### If not root user
+`sudo su`
+
 #### Installing Pre-Requisites
 
 ```
