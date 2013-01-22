@@ -17,7 +17,7 @@ pip install termcolor
 pip install python-memcached
 pip install requests
 apt-get install apache2 -y
-service httpd start
+service apache2 start
 apt-get install mysql -y
 apt-get install mysql-server -y
 apt-get install mysql-devel -y
