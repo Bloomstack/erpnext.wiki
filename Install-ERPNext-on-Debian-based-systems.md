@@ -8,7 +8,7 @@ cd ~
 apt-get install python -y
 apt-get install python-setuptools -y
 easy_install pip
-apt-get install MySQL-python -y
+apt-get install python-mysqldb -y
 pip install pytz
 pip install python-dateutil
 pip install jinja2
