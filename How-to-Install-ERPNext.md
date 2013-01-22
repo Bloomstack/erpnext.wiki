@@ -18,7 +18,12 @@ Note:
     * dateutil
     * termcolor
     * python-memcached
+    * requests
 * memcached
+
+> [Install ERPNext Pre-requisites on RedHad based systems](Install-ERPNext-on-RedHat-based-systems)
+
+> [Install ERPNext Pre-requisites on Debian based systems](Install-ERPNext-on-Debian-based-systems)
 
 ## Fresh Installation
 
