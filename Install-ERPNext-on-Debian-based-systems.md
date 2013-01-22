@@ -18,7 +18,6 @@ pip install python-memcached
 pip install requests
 apt-get install apache2 -y
 service apache2 start
-apt-get install mysql -y
 apt-get install mysql-server -y
 apt-get install mysql-devel -y
 service mysqld start
