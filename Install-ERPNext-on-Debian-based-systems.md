@@ -17,13 +17,14 @@ pip install termcolor
 pip install python-memcached
 pip install requests
 apt-get install apache2 -y
+a2enmod rewrite
 service apache2 start
 apt-get install mysql-server -y
-apt-get install mysql-devel -y
-service mysqld start
+apt-get install libmysqlclient-dev -y
+service mysql start
 apt-get install git -y
 apt-get install memcached -y
-memcached -d -l 127.0.0.1 -p 11211 -m 64 -u apache
+memcached -d -l 127.0.0.1 -p 11211 -m 64 -u www-data 
 ```
 
 > ```memcached -d -l 127.0.0.1 -p 11211 -m [64 or more mb of ram] -u apache ```
