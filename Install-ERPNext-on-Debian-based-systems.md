@@ -16,7 +16,7 @@ pip install markdown2
 pip install termcolor
 pip install python-memcached
 pip install requests
-apt-get install httpd -y
+apt-get install apache -y
 service httpd start
 apt-get install mysql -y
 apt-get install mysql-server -y
