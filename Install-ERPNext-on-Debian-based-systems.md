@@ -5,7 +5,7 @@
 
 ```
 cd ~
-apt-get update python -y
+apt-get install python -y
 apt-get install python-setuptools -y
 easy_install pip
 apt-get install MySQL-python -y
