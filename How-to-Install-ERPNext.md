@@ -48,6 +48,11 @@ Note:
 0 */6 * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --backup >> /var/log/erpnext-backup.log 2>&1
 ```
 1. go to erpnext folder and run `lib/wnf.py --domain localhost:8080`
+1. if firewall exists, run
+```
+iptables -I INPUT 1 -p tcp --dport 8080 -j ACCEPT
+service iptables save
+```
 1. start your browser and go to http://localhost:8080
 1. login as user: Administrator and password: admin
 
