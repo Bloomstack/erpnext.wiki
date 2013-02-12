@@ -1,3 +1,5 @@
+### Add these to your .bashrc file (or .profile for MacOSX users)
+
 ```
 # mysql alias
 alias msq='mysql -u root -pPASSWORD'
