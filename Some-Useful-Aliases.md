@@ -1,4 +1,4 @@
-### Add these to your .bashrc file (or .profile for MacOSX users)
+#### Add these to your ~/.bashrc file (or ~/.profile for MacOSX users)
 
 ```
 # mysql alias
