@@ -27,6 +27,8 @@ Note:
 
 > [MySQL configuration file - my.cnf](MySQL-configuration-file)
 
+> [Some Useful Aliases](Some-Useful-Aliases)
+
 ## Fresh Installation
 
 ### Steps: [using terminal]
