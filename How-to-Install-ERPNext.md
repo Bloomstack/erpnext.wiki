@@ -45,6 +45,7 @@ Note:
 1. setup cron using `crontab -e` and enter the following and then save it:
 ```
 */3 * * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --run_scheduler >> /var/log/erpnext-sch.log 2>&1
+0 */6 * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --backup >> /var/log/erpnext-backup.log 2>&1
 ```
 1. go to erpnext folder and run `lib/wnf.py --domain localhost:8080`
 1. start your browser and go to http://localhost:8080
