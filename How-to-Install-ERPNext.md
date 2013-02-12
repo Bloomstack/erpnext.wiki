@@ -25,6 +25,8 @@ Note:
 
 > [Install ERPNext Pre-requisites on Debian based systems](Install-ERPNext-on-Debian-based-systems)
 
+> [MySQL configuration file - my.cnf](MySQL-configuration-file)
+
 ## Fresh Installation
 
 ### Steps: [using terminal]
