@@ -104,4 +104,7 @@ service iptables save
 1. go your erpnext folder i.e. `cd /var/www/erpnext`
 1. run `lib/wnf.py --update origin master`
 
+> [Restoring from ERPNext backup](Restoring-From-ERPNext-Backup)
+
+--
 > Looking for a one click installer? Help us build one.
