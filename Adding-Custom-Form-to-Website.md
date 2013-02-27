@@ -56,18 +56,18 @@ In the Content, click on HTML to compose a form:
 	        return;
 	    }
 
-            // compose the message
-            var message = "Company: " + args.company_name + "\n"
-                + "Name: " + args.sender_name + "\n"
-                + "Email: " + args.email + "\n"
-                + "Phone: " + args.phone + "\n"
-                + "Product: " + args.product
+	    // compose the message
+	    var message = "Company: " + args.company_name + "\n"
+	        + "Name: " + args.sender_name + "\n"
+	        + "Email: " + args.email + "\n"
+	        + "Phone: " + args.phone + "\n"
+	        + "Product: " + args.product
 
 	    erpnext.send_message({
 	      subject:'New Website Query',
 	      sender: $('[name="email"]').val(),
 	      status: 'Open',
-	      message: args,
+	      message: message,
 	      callback: function(r) {
                 // print return message
 	        msgprint(r.message);
