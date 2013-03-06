@@ -109,4 +109,6 @@ service iptables save
 > [Restoring from ERPNext backup](Restoring-From-ERPNext-Backup)
 
 --
+[Server Setup Tips](http://plusbryan.com/my-first-5-minutes-on-a-server-or-essential-security-for-linux-servers)
+--
 > Looking for a one click installer? Help us build one.
