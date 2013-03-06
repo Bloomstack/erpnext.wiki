@@ -40,7 +40,9 @@ Note:
 1. `python install_erpnext.py`
 1. check your apache/httpd user and group. Most often it is either `apache` or `_www`. This can be found in its conf file.
 1. run `chown -R apache:apache *` or `chown -R _www:_www *`. This will make the erpnext folder accessible to apache webserver.
-1. edit apache configuration file (or create an erpnext.conf file and include it in apache conf. see example below)
+1. create erpnext.conf file in erpnext folder and paste a modified version of apache configuration file as shown in the example below. (You will need to change the values in square brackets)
+    * For debian systems, `sudo ln -s [PATH TO ERPNEXT INSTALLATION]/erpnext.conf /etc/apache2/sites-enabled/erpnext.conf`
+    * For redhat systems, `sudo ln -s [PATH TO ERPNEXT INSTALLATION]/erpnext.conf /etc/httpd/conf.d/erpnext.conf`
 1. restart apache service
 1. setup cron using `crontab -e` and enter the following and then save it:
 ```
