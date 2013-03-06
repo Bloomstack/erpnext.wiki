@@ -104,3 +104,5 @@ NameVirtualHost *:8080
 then restart apache by this `sudo service apache2 restart`
 
 then go back to `/var/www` and issue this command `sudo lib/wnf.py --domain localhost:8080` and now i think that's what i did to run the erpnext if you have any issue i will be very glad to help you out 
+
+And you can go to localhost:8080 to access your erpnext using Administrator and admin as the login and password 
