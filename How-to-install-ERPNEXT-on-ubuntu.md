@@ -44,8 +44,8 @@ git----`sudo apt-get install git`
 then use this command to untar this `sudo tar -xzf termcolor-1.1.0.tar.gz`
 then cd termcolor/  and run these commands `sudo python setup.py install` it will install the termcolor
 
-*now memcache `sudo apt-get install python-memcache`
-*requests `sudo apt-get install python-requests`
+* now memcache `sudo apt-get install python-memcache`
+* requests `sudo apt-get install python-requests`
 now again memcached `sudo apt-get install memcached`
 
 now i suggest you to go to `cd/var/www/`
@@ -58,8 +58,8 @@ this will make your data accessible and writable by erpnext `sudo chown -R www-d
 
 now some crontab `crontab -e`
 
-and then copy this in crontab file `*/3 * * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --run_scheduler >> /var/log/erpnext-sch.log 2>&1
-0 */6 * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --backup >> /var/log/erpnext-backup.log 2>&1`
+and then copy this in crontab file `*/3 * * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --run_scheduler >> /var/log/erpnext-sch.log 2>&1`
+`0 */6 * * * cd [PATH TO ERPNEXT INSTALLATION] && python lib/wnf.py --backup >> /var/log/erpnext-backup.log 2>&1`
 
 now go `cd /etc/apache2/sites-available/`
 
