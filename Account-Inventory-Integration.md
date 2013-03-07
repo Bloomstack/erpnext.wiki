@@ -132,10 +132,10 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 <table>
   <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
   <tbody>
-  <tr><td>Jane Doe</td><td>375 + 80 + 50 = 505</td><td>0</td></tr>
+  <tr><td>Jane Doe</td><td>500 + 80 + 50 = 630</td><td>0</td></tr>
   <tr><td>VAT</td><td>0</td><td>80</td></tr>
   <tr><td>Service Tax</td><td>0</td><td>50</td></tr>
-  <tr><td>Sales Account</td><td>0</td><td>375</td></tr>
+  <tr><td>Sales Account</td><td>0</td><td>500</td></tr>
   <tr><td>Cost Of Goods Sold</td><td>75 * 5 = 375</td><td>0</td></tr>
   <tr><td>Stock Delivered But Not Billed</td><td>0</td><td>375</td></tr>
   </tbody>
