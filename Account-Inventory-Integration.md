@@ -180,7 +180,73 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
   </tbody>
 </table>
 
----
+--
+
+### Stock Entry
+**Transfer Type:** Sales Return (Sales Invoice not booked)
+
+**Customer:** Jane Doe
+
+**Items:**
+
+- Item = Home Desktop 100 ; Qty = 2 ; Rate = 75 ; Amount = 150
+
+**GL Entry**
+
+<table>
+  <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
+  <tbody>
+  <tr><td>Stock In Hand</td><td>75 * 2 = 150</td><td>0</td></tr>
+  <tr><td>Stock Delivered But Not Billed</td><td>0</td><td>150</td></tr>
+  </tbody>
+</table>
+
+--
+
+### Stock Entry
+**Transfer Type:** Sales Return (Sales Invoice booked)
+
+**Customer:** Jane Doe
+
+**Items:**
+
+- Item = Home Desktop 100 ; Qty = 2 ; Rate = 75 ; Amount = 150
+
+**GL Entry**
+
+<table>
+  <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
+  <tbody>
+  <tr><td>Stock In Hand</td><td>75 * 2 = 150</td><td>0</td></tr>
+  <tr><td>Cost of Goods Sold</td><td>0</td><td>150</td></tr>
+  </tbody>
+</table>
+
+--
+
+### Stock Entry
+**Transfer Type:** Purchase Return
+
+**Supplier:** East Wind Inc.
+
+**Items:**
+
+- Item = Home Desktop 100 ; Qty = 4 ; Rate = 50 ; Amount = 200
+
+**GL Entry**
+
+Item Valuation Rate for this transaction = 750 / 10 = 75
+
+
+<table>
+  <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
+  <tbody>
+  <tr><td>Stock In Hand</td><td>0</td><td>75*4=300</td></tr>
+  <tr><td>Stock Received But Not Billed</td><td>300</td><td>0</td></tr>
+  </tbody>
+</table>
+
+--
 
 ### Notes
 
