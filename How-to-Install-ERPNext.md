@@ -19,6 +19,7 @@ Note:
     * termcolor
     * python-memcached
     * requests
+    * chardet
 * memcached
 
 > [Install ERPNext Pre-requisites on RedHat based systems](Install-ERPNext-on-RedHat-based-systems)
