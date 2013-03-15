@@ -5,25 +5,12 @@
 
 ```
 cd ~
-apt-get install python -y
-apt-get install python-setuptools -y
+apt-get install python python-setuptools python-mysqldb apache2 mysql-server libmysqlclient-dev git memcached -y
 easy_install pip
-apt-get install python-mysqldb -y
-pip install pytz
-pip install python-dateutil
-pip install jinja2
-pip install markdown2
-pip install termcolor
-pip install python-memcached
-pip install requests
-apt-get install apache2 -y
+pip install pytz python-dateutil jinja2 markdown2 termcolor python-memcached requests chardet
 a2enmod rewrite
 service apache2 start
-apt-get install mysql-server -y
-apt-get install libmysqlclient-dev -y
 service mysql start
-apt-get install git -y
-apt-get install memcached -y
 memcached -d -l 127.0.0.1 -p 11211 -m 64 -u www-data 
 ```
 
@@ -32,9 +19,6 @@ memcached -d -l 127.0.0.1 -p 11211 -m 64 -u www-data
 #### Other useful programs
 
 ```
-apt-get install ntp -y
+apt-get install ntp vim screen htop -y
 service ntpd start
-apt-get install vim -y
-apt-get install screen -y
-apt-get install htop -y
 ```
