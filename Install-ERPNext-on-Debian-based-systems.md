@@ -7,7 +7,7 @@
 cd ~
 apt-get install python python-setuptools python-mysqldb apache2 mysql-server libmysqlclient-dev git memcached -y
 easy_install pip
-pip install pytz python-dateutil jinja2 markdown2 termcolor python-memcached requests chardet
+pip install pytz python-dateutil jinja2 markdown2 termcolor python-memcached requests chardet dropbox google-api-python-client
 a2enmod rewrite
 service apache2 start
 service mysql start
