@@ -80,18 +80,10 @@ service iptables save
 
 			# rewrite rule
 			RewriteEngine on
-		
-			# condition 1:
-			# ignore login-page.html, app.html, blank.html, unsupported.html
-			RewriteCond %{REQUEST_URI} ^((?!app\.html|blank\.html|unsupported\.html).)*$
-		
-			# condition 2: if there are no slashes
-			# and file is .html or does not containt a .
-			RewriteCond %{REQUEST_URI} ^(?!.+/)((.+\.html)|([^.]+))$
-
-			# rewrite if both of the above conditions are true
-			RewriteRule ^(.+)$ web.py?page=$1 [NC,L]
-		
+			RewriteCond %{REQUEST_FILENAME} !-f
+			RewriteCond %{REQUEST_FILENAME} !-d
+			RewriteRule ^(.*)/([^/]+)$ $1/web.py?page=$2 [QSA,L]		
+			
 			AllowOverride all
 			Order Allow,Deny
 			Allow from all
