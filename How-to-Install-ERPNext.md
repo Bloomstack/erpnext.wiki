@@ -82,7 +82,8 @@ service iptables save
 			RewriteEngine on
 			RewriteCond %{REQUEST_FILENAME} !-f
 			RewriteCond %{REQUEST_FILENAME} !-d
-			RewriteRule ^(.*)/([^/]+)$ $1/web.py?page=$2 [QSA,L]		
+			RewriteCond %{REQUEST_FILENAME} !-l
+			RewriteRule ^(.*)/([^/]+)$ /web.py?page=$2 [QSA,L]		
 			
 			AllowOverride all
 			Order Allow,Deny
