@@ -8,7 +8,7 @@ cd ~
 yum update python -y
 yum install python-setuptools MySQL-python httpd mysql mysql-server mysql-devel git memcached -y
 easy_install pip
-pip install pytz python-dateutil jinja2 markdown2 termcolor python-memcached requests chardet
+pip install pytz python-dateutil jinja2 markdown2 termcolor python-memcached requests chardet dropbox google-api-python-client
 service httpd start
 service mysqld start
 memcached -d -l 127.0.0.1 -p 11211 -m 64 -u apache
