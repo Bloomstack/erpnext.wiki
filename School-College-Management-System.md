@@ -1,4 +1,4 @@
-Masters -
+# Masters -
 
 1. Student Master(Batchwise),
 
@@ -6,7 +6,7 @@ Masters -
 
 3. Library Master.
 
-Other Features -
+# Other Features -
 
 1. Admission Forms,
 
@@ -25,7 +25,7 @@ Other Features -
 8. Parents-Teachers Meeting,
 
 
-Human Resource -
+# Human Resource -
 
 1. Leave Application,
 
