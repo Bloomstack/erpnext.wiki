@@ -26,7 +26,9 @@
 
 9. Donations,
 
-10. Setup Question Paper.
+10. Setup Question Paper,
+
+11. Marksheet Creation,
 
 **Human Resource -**
 
@@ -46,6 +48,4 @@
 
 1. Sports,
 
-2. Marksheet,
-
-3. 
+2. Annual Day.
