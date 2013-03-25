@@ -4,7 +4,7 @@
 
 2. Staff Master(Teaching & Non-Teaching Staff),
 
-3. Library Master.
+3. Library Master,
 
 **Other Features -**
 
@@ -24,9 +24,28 @@
 
 8. Parents-Teachers Meeting,
 
+9. Donations,
+
+10. Setup Question Paper.
 
 **Human Resource -**
 
 1. Leave Application,
 
-2. 
+2. Pay-Slip,
+
+**Reports -**
+
+1. Attendance Reports,
+
+2. Students Reports,
+
+3. Staff Reports,
+
+**Certifications -**
+
+1. Sports,
+
+2. Marksheet,
+
+3. 
