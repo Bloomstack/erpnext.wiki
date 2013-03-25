@@ -30,6 +30,8 @@
 
 11. Marksheet Creation,
 
+12. Holiday Lists,
+
 **Human Resource -**
 
 1. Leave Application,
