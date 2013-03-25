@@ -77,17 +77,17 @@ service iptables save
 		
 			# directory's index file
 			DirectoryIndex web.py
+			
+			AllowOverride all
+			Order Allow,Deny
+			Allow from all
 
 			# rewrite rule
 			RewriteEngine on
 			RewriteCond %{REQUEST_FILENAME} !-f
 			RewriteCond %{REQUEST_FILENAME} !-d
 			RewriteCond %{REQUEST_FILENAME} !-l
-			RewriteRule ^(.*)/([^/]+)$ /web.py?page=$2 [QSA,L]		
-			
-			AllowOverride all
-			Order Allow,Deny
-			Allow from all
+			RewriteRule ^([^/]+)$ /web.py?page=$1 [QSA,L]		
 		</Directory>
 	</VirtualHost>
 ```
