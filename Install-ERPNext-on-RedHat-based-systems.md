@@ -12,6 +12,7 @@ pip install pytz python-dateutil jinja2 markdown2 termcolor python-memcached req
 service httpd start
 service mysqld start
 memcached -d -l 127.0.0.1 -p 11211 -m 64 -u apache
+mysqladmin -u root password [NEW PASSWORD]
 ```
 
 > ```memcached -d -l 127.0.0.1 -p 11211 -m [64 or more mb of ram] -u apache ```
