@@ -97,8 +97,16 @@ service iptables save
 ## Upgrade / run latest patches
 
 1. Backup your database!
+1. go to Setup > Update This Application [under Update Manager]
+1. click on 'Get Latest Updates'
+
+
+#### If you cannot see this option (Update This Application), you will need to run a manual update once
+
 1. go your erpnext folder i.e. `cd /var/www/erpnext`
 1. run `lib/wnf.py --update origin master`
+1. run `chown -R apache:apache *` or `chown -R _www:_www *`. This will make the erpnext folder accessible to apache webserver.
+1. once done, you can use Setup > Update This Application, henceforth.
 
 > [Restoring from ERPNext backup](Restoring-From-ERPNext-Backup)
 
