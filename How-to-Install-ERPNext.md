@@ -20,6 +20,9 @@ Note:
     * python-memcached
     * requests
     * chardet
+    * pygeoip
+    * dropbox
+    * google-api-python-client
 * memcached
 
 > [Install ERPNext Pre-requisites on RedHat based systems](Install-ERPNext-on-RedHat-based-systems)
