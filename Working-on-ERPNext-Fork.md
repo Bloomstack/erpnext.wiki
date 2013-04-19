@@ -14,8 +14,8 @@ You will need to have setup git for either ssh or https access, so that you can 
     * go to lib folder and run: `git remote set-url origin [YOUR WNFRAMEWORK FORK'S SSH GIT URL]`
         * Example: `git remote set-url origin git@github.com:anandpdoshi/wnframework.git`
 * Setup upstream to pull updates from `webnotes` repositories
-    * go to app folder and run: `git remote set-url origin git://github.com/webnotes/erpnext.git`
-    * go to lib folder and run: `git remote set-url origin git://github.com/webnotes/wnframework.git`
+    * go to app folder and run: `git remote set-url upstream git://github.com/webnotes/erpnext.git`
+    * go to lib folder and run: `git remote set-url upstream git://github.com/webnotes/wnframework.git`
 * To pull updates to `webnotes` fork, run `lib/wnf.py --update upstream master`
     * In case of any merge conflicts, you will have to resolve them and run this step again. 
 * To push updates to YOUR FORK, run `lib/wnf.py --push origin master`
