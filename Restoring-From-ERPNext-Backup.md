@@ -1,3 +1,10 @@
+* Download backup files
+```
+cd /tmp
+wget [DATABASE BACKUP FILE URL]
+wget [FILES BACKUP FILE URL]
+```
+
 * Suppose your backup files are downloaded at /tmp
 ```
 gunzip [DATABASE BACKUP FILE.sql.gz]
