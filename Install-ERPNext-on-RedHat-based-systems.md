@@ -45,3 +45,10 @@ If you are using CPanel, you are likely to face perl dependency issues when inst
 1. `vim /etc/yum.conf`, add perl* back to exclude list and save the file
 
 > source: [http://forums.cpanel.net/f5/upcp-errors-due-dependeny-problems-centos-6-3-not-upgraded-centos-6-4-a-332102.html](http://forums.cpanel.net/f5/upcp-errors-due-dependeny-problems-centos-6-3-not-upgraded-centos-6-4-a-332102.html)
+
+**CPanel users should follow these steps to set the apache configuration for ERPNext:**
+
+1. `vim /etc/httpd/conf/includes/post_virtualhost_global.conf`
+1. add the line `Include [PATH TO ERPNEXT CONF FILE]` (example: /var/www/erpnext.conf) and save the file
+1. `vim [PATH TO ERPNEXT CONF FILE]`, set the apache configuration for ERPNext and save it
+1. `service httpd restart`
