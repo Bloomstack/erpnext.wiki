@@ -52,3 +52,5 @@ If you are using CPanel, you are likely to face perl dependency issues when inst
 1. add the line `Include [PATH TO ERPNEXT CONF FILE]` (example: /var/www/erpnext.conf) and save the file
 1. `vim [PATH TO ERPNEXT CONF FILE]`, set the apache configuration for ERPNext and save it
 1. `service httpd restart`
+
+*The mysql root password may be found at* `/root/.my.cnf`
