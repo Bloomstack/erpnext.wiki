@@ -48,7 +48,7 @@ If you are using CPanel, you are likely to face perl dependency issues when inst
 
 **CPanel users should follow these steps to set the apache configuration for ERPNext:**
 
-1. `vim /etc/httpd/conf/includes/post_virtualhost_global.conf`
+1. `vim /etc/httpd/conf/includes/post_virtualhost_2.conf`
 1. add the line `Include [PATH TO ERPNEXT CONF FILE]` (example: /var/www/erpnext.conf) and save the file
 1. `vim [PATH TO ERPNEXT CONF FILE]`, set the apache configuration for ERPNext and save it
 1. `service httpd restart`
