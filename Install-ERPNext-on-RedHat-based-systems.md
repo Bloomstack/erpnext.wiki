@@ -6,29 +6,36 @@
 ```
 cd ~
 yum update python -y
-yum install python-setuptools MySQL-python httpd mysql mysql-server mysql-devel git memcached -y
+yum install python-setuptools MySQL-python httpd mysql mysql-server mysql-devel git memcached ntp vim -y
 easy_install pip
 pip install pytz python-dateutil jinja2 markdown2 termcolor python-memcached requests chardet dropbox google-api-python-client pygeoip
 service httpd start
 service mysqld start
-memcached -d -l 127.0.0.1 -p 11211 -m 64 -u apache
+service ntpd start
 mysqladmin -u root password [NEW PASSWORD]
 ```
 
-> ```memcached -d -l 127.0.0.1 -p 11211 -m [64 or more mb of ram] -u apache ```
+#### memcached
+1. `vim /etc/sysconfig/memcached`
+1. change user to the apache user, change the cache size if desired (depending on available memory), save the file
+1. `service memcached start`
+
+#### set services to run when machine starts
+```
+chkconfig --level 2345 mysql on
+chkconfig --level 2345 httpd on
+chkconfig --level 2345 memcached on
+chkconfig --level 2345 ntpd on
+```
 
 #### Other useful programs
-
 ```
-yum install ntp vim screen -y
-service ntpd start
 wget http://packages.sw.be/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm
 rpm -i http://packages.sw.be/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm
-yum install htop -y
+yum install htop screen -y
 ```
 
 --
-
 #### Complications faced by CPanel users
 
 If you are using CPanel, you are likely to face perl dependency issues when installing git. To install git in this case, follow this procedure:
