@@ -72,7 +72,12 @@ service iptables save
 	<VirtualHost *:8080>
 		ServerName localhost
 		DocumentRoot [PATH TO ERPNEXT INSTALLATION]/public/
+		
 		AddHandler cgi-script .cgi .xml .py
+		AddType application/vnd.ms-fontobject .eot
+		AddType font/ttf .ttf
+		AddType font/otf .otf
+		AddType application/x-font-woff .woff
 
 		<Directory [PATH TO ERPNEXT INSTALLATION]/public/>
 			# directory specific options
