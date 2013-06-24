@@ -8,7 +8,7 @@ Note:
 * any unix based os
 * python 2.6+ (python 3+ not supported)
 * apache
-* mysql 5+
+* mysql 5+ or percona 5+ or mariadb 5+
 * git
 * python libraries:
     * python MySQLdb
