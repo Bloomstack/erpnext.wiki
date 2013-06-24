@@ -22,7 +22,7 @@ mysqladmin -u root password [NEW PASSWORD]
 
 #### set services to run when machine starts
 ```
-chkconfig --level 2345 mysql on
+chkconfig --level 2345 mysqld on
 chkconfig --level 2345 httpd on
 chkconfig --level 2345 memcached on
 chkconfig --level 2345 ntpd on
