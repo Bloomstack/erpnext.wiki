@@ -29,7 +29,7 @@ Install ERPNext in one command!
 > [Restoring from ERPNext backup](Restoring-From-ERPNext-Backup)
 
 ---
-### Step by step instructions
+### Old instructions
 
 Note:
 
