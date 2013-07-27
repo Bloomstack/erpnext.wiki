@@ -4,6 +4,7 @@ Features Suggestions and Comments.
 
 ## General
 
+- In the new July 2013 user interface, have a *condensed* theme option that makes fields closer to one another. Similar to how the current (2013-07-27) Gmail interface has settings for *comfortable*, *cozy* and *compact*.
 - User wise default. On login, user will select company and fiscal in which wish to make entries. Data of companies other than selected one will be hidden.
 - User should have an option to set an alignment (left, right, center) for fields.
 - Ability to add new fields from Customize Form, instead of Custom Field, as it seems more intuitive.
