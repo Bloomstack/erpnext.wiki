@@ -242,10 +242,3 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
   <tr><td>Stock Received But Not Billed</td><td>300</td><td>0</td></tr>
   </tbody>
 </table>
-
---
-
-### Notes
-
-- In case of new back-dated stock transactions or cancellation/amendment of an existing one, all the future Stock Ledger Entries and GL Entries will recalculated for all related items. The same is applicable if any cost is added to Purchase Receipt through Landed Cost Wizard.
-- Account Inventory Integration requires correct Valuation Rate for each item.
