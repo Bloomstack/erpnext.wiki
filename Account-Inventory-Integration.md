@@ -79,7 +79,8 @@
 
 **Items:**
 
-- Item = Home Desktop 100 ; Qty = 10 ; Rate = 50 ; Amount = 500
+- Item = RAM ; Warehouse = Stores ; Qty = 10 ; Rate = 200 ; Amount = 2000
+- Item = Chair ; Warehouse = Fixed Asset Warehouse ; Qty = 5 ; Rate = 100 ; Amount = 500
 
 **Taxes:**
 
@@ -92,8 +93,8 @@
 <table>
   <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
   <tbody>
-  <tr><td>East Wind Inc.</td><td>0</td><td>500 + 100 + 120 = 720</td></tr>
-  <tr><td>Stock Received But Not Billed</td><td>500 + 100 + 150 = 750</td><td>0</td></tr>
+  <tr><td>East Wind Inc.</td><td>0</td><td>2500 + 100 + 120 = 2720</td></tr>
+  <tr><td>Stock Received But Not Billed</td><td>2500 + 100 + 150 = 2750</td><td>0</td></tr>
   <tr><td>Shipping Charges</td><td>100</td><td>0</td></tr>
   <tr><td>VAT</td><td>120</td><td>0</td></tr>
   <tr><td>Expenses Included In Valuation</td><td>0</td><td>100 + 150 = 250</td></tr>
@@ -107,7 +108,7 @@
 
 **Items:**
 
-- Item = Home Desktop 100 ; Qty = 5 ; Rate = 100 ; Amount = 500
+- Item = RAM ; Qty = 5 ; Rate = 100 ; Amount = 500
 
 **Taxes:**
 
@@ -133,7 +134,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = Home Desktop 100 ; Qty = 5 ; Rate = 100 ; Amount = 500
+- Item = RAM ; Qty = 5 ; Rate = 100 ; Amount = 500
 
 **Taxes:**
 
@@ -202,7 +203,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = Home Desktop 100 ; Qty = 2 ; Rate = 75 ; Amount = 150
+- Item = RAM ; Qty = 2 ; Rate = 75 ; Amount = 150
 
 **GL Entry**
 
@@ -223,7 +224,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = Home Desktop 100 ; Qty = 2 ; Rate = 75 ; Amount = 150
+- Item = RAM ; Qty = 2 ; Rate = 75 ; Amount = 150
 
 **GL Entry**
 
@@ -244,7 +245,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = Home Desktop 100 ; Qty = 4 ; Rate = 50 ; Amount = 200
+- Item = RAM ; Qty = 4 ; Rate = 50 ; Amount = 200
 
 **GL Entry**
 
