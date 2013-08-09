@@ -1,5 +1,4 @@
 ### Chart of Accounts
---
 
 - Assets (Dr)
   - Current Assets
