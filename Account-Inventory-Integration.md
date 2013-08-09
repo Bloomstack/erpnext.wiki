@@ -1,4 +1,5 @@
 ### Chart of Accounts
+--
 
 - Assets (Dr)
   - Current Assets
@@ -27,6 +28,17 @@
       - Stock Adjustment
       - Shipping Charges
       - Customs Duty
+
+--
+### Warehouses
+- Store
+  - Raw Materials
+- Work In Progress
+  - Raw Material
+- Finished Goods
+  - Finished Goods
+- Fixed Asset Warehouse
+  - Office Equipments
 
 --
 ### Transaction-wise Accounting Entries
