@@ -5,9 +5,12 @@
     - Accounts Receivable
       - Jane Doe
     - Stock Assets
-      - Stock In Hand
+      - Raw Materials
+	  - Finished Goods
     - Tax Assets
       - VAT
+  - Fixed Assets
+    - Office Equipments
 - Liabilities (Cr)
   - Current Liabilities
     - Accounts Payable
@@ -30,10 +33,10 @@
 
 --
 ### Warehouses
-- Store
+- Stores
   - Raw Materials
 - Work In Progress
-  - Raw Material
+  - Raw Materials
 - Finished Goods
   - Finished Goods
 - Fixed Asset Warehouse
@@ -48,7 +51,8 @@
 
 **Items:**
 
-- Item = Home Desktop 100 ; Qty = 10 ; Rate = 50 ; Amount = 500
+- Item = RAM ; Warehouse = Stores ; Qty = 10 ; Rate = 200 ; Amount = 2000 ; Valuation Amount = 2200
+- Item = Chair ; Warehouse = Fixed Asset Warehouse ; Qty = 5 ; Rate = 100 ; Amount = 500 ; Valuation Amount = 550
 
 **Taxes:**
 
@@ -61,8 +65,9 @@
 <table>
   <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
   <tbody>
-  <tr><td>Stock In Hand</td><td>500 + 100 + 150 = 750</td><td>0</td></tr>
-  <tr><td>Stock Received But Not Billed</td><td>0</td><td>750</td></tr>
+  <tr><td>Raw Materials</td><td>2000 + 80 + 120 = 2200</td><td>0</td></tr>
+  <tr><td>Office Equipments</td><td>500 + 20 + 30 = 550</td><td>0</td></tr>
+  <tr><td>Stock Received But Not Billed</td><td>0</td><td>550</td></tr>
   </tbody>
 </table>
 
