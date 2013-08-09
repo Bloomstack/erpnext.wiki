@@ -34,13 +34,13 @@
 --
 ### Warehouses
 - Stores
-  - Raw Materials
+  - Account - Raw Materials
 - Work In Progress
-  - Raw Materials
+  - Account - Raw Materials
 - Finished Goods
-  - Finished Goods
+  - Account - Finished Goods
 - Fixed Asset Warehouse
-  - Office Equipments
+  - Account - Office Equipments
 
 --
 ### Transaction-wise Accounting Entries
@@ -67,7 +67,7 @@
   <tbody>
   <tr><td>Raw Materials</td><td>2000 + 80 + 120 = 2200</td><td>0</td></tr>
   <tr><td>Office Equipments</td><td>500 + 20 + 30 = 550</td><td>0</td></tr>
-  <tr><td>Stock Received But Not Billed</td><td>0</td><td>550</td></tr>
+  <tr><td>Stock Received But Not Billed</td><td>0</td><td>2750</td></tr>
   </tbody>
 </table>
 
