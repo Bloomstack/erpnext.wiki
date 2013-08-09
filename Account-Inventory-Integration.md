@@ -5,12 +5,9 @@
     - Accounts Receivable
       - Jane Doe
     - Stock Assets
-      - Raw Materials
-	  - Finished Goods
+      - Stock In Hand
     - Tax Assets
       - VAT
-  - Fixed Assets
-    - Office Equipments
 - Liabilities (Cr)
   - Current Liabilities
     - Accounts Payable
@@ -32,17 +29,6 @@
       - Customs Duty
 
 --
-### Warehouses
-- Stores
-  - Account - Raw Materials
-- Work In Progress
-  - Account - Raw Materials
-- Finished Goods
-  - Account - Finished Goods
-- Fixed Asset Warehouse
-  - Account - Office Equipments
-
---
 ### Transaction-wise Accounting Entries
 --
 
@@ -51,8 +37,7 @@
 
 **Items:**
 
-- Item = RAM ; Warehouse = Stores ; Qty = 10 ; Rate = 200 ; Amount = 2000 ; Valuation Amount = 2200
-- Item = Chair ; Warehouse = Fixed Asset Warehouse ; Qty = 5 ; Rate = 100 ; Amount = 500 ; Valuation Amount = 550
+- Item = Home Desktop 100 ; Qty = 10 ; Rate = 50 ; Amount = 500
 
 **Taxes:**
 
@@ -65,9 +50,8 @@
 <table>
   <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
   <tbody>
-  <tr><td>Raw Materials</td><td>2000 + 80 + 120 = 2200</td><td>0</td></tr>
-  <tr><td>Office Equipments</td><td>500 + 20 + 30 = 550</td><td>0</td></tr>
-  <tr><td>Stock Received But Not Billed</td><td>0</td><td>2750</td></tr>
+  <tr><td>Stock In Hand</td><td>500 + 100 + 150 = 750</td><td>0</td></tr>
+  <tr><td>Stock Received But Not Billed</td><td>0</td><td>750</td></tr>
   </tbody>
 </table>
 
@@ -79,8 +63,7 @@
 
 **Items:**
 
-- Item = RAM ; Warehouse = Stores ; Qty = 10 ; Rate = 200 ; Amount = 2000
-- Item = Chair ; Warehouse = Fixed Asset Warehouse ; Qty = 5 ; Rate = 100 ; Amount = 500
+- Item = Home Desktop 100 ; Qty = 10 ; Rate = 50 ; Amount = 500
 
 **Taxes:**
 
@@ -93,8 +76,8 @@
 <table>
   <thead><tr><th>Account</th><th>Debit</th><th>Credit</th></tr></thead>
   <tbody>
-  <tr><td>East Wind Inc.</td><td>0</td><td>2500 + 100 + 120 = 2720</td></tr>
-  <tr><td>Stock Received But Not Billed</td><td>2500 + 100 + 150 = 2750</td><td>0</td></tr>
+  <tr><td>East Wind Inc.</td><td>0</td><td>500 + 100 + 120 = 720</td></tr>
+  <tr><td>Stock Received But Not Billed</td><td>500 + 100 + 150 = 750</td><td>0</td></tr>
   <tr><td>Shipping Charges</td><td>100</td><td>0</td></tr>
   <tr><td>VAT</td><td>120</td><td>0</td></tr>
   <tr><td>Expenses Included In Valuation</td><td>0</td><td>100 + 150 = 250</td></tr>
@@ -108,7 +91,7 @@
 
 **Items:**
 
-- Item = RAM ; Qty = 5 ; Rate = 100 ; Amount = 500
+- Item = Home Desktop 100 ; Qty = 5 ; Rate = 100 ; Amount = 500
 
 **Taxes:**
 
@@ -134,7 +117,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = RAM ; Qty = 5 ; Rate = 100 ; Amount = 500
+- Item = Home Desktop 100 ; Qty = 5 ; Rate = 100 ; Amount = 500
 
 **Taxes:**
 
@@ -203,7 +186,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = RAM ; Qty = 2 ; Rate = 75 ; Amount = 150
+- Item = Home Desktop 100 ; Qty = 2 ; Rate = 75 ; Amount = 150
 
 **GL Entry**
 
@@ -224,7 +207,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = RAM ; Qty = 2 ; Rate = 75 ; Amount = 150
+- Item = Home Desktop 100 ; Qty = 2 ; Rate = 75 ; Amount = 150
 
 **GL Entry**
 
@@ -245,7 +228,7 @@ Item Valuation Rate for this transaction = 750 / 10 = 75
 
 **Items:**
 
-- Item = RAM ; Qty = 4 ; Rate = 50 ; Amount = 200
+- Item = Home Desktop 100 ; Qty = 4 ; Rate = 50 ; Amount = 200
 
 **GL Entry**
 
