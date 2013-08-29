@@ -24,7 +24,7 @@ Features Suggestions and Comments.
 - Ability to add restriction on a role on the basis of assigned to field. Like if I want the support team to  access a customer details only when the task is assigned to them regarding the customer then how could I do that in the current system but if I had a way of restricting the access of a customer via the ASSIGNED to field in the permissions manager then I think it could be possible.
 - Multi-level authorization on signup, like my pin sent to user in SMS etc.
 - Every http, https text convert to link, ex on comment section.
-- Phone number convert clickable phone number, like click-to-call: http://tools.ietf.org/html/rfc5341
+- Phone number convert clickable phone number, like click-to-call. (ex: on contact page): http://tools.ietf.org/html/rfc5341
 
 #### EMail Suggestions
 
