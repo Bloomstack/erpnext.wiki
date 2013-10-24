@@ -85,13 +85,13 @@ http {
 
 ###Updating
 
-	```
-	cd /path/to/erpnext
-	./lib/wnf.py --pull origin master 
-	./lib/wnf.py --latest
-	./lib/wnf.py --build
-	sudo supervisorctl restart gunicorn
-	```
+```
+cd /path/to/erpnext
+./lib/wnf.py --pull origin master 
+./lib/wnf.py --latest
+./lib/wnf.py --build
+sudo supervisorctl restart gunicorn
+```
 
 Optionally, you can also use Apache to reverse proxy to gunicorn/uwsgi. However,
 it is not possible to serve static files directly via Apache.
