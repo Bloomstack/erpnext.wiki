@@ -99,5 +99,3 @@ it is not possible to serve static files directly via Apache.
 https://help.ubuntu.com/community/ApacheReverseProxy
 http://stackoverflow.com/questions/1997001/setting-up-a-basic-web-proxy-in-apache#answer-1997047
 
-We will update install_erpnext.py soon.
-
