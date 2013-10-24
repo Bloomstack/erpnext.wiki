@@ -6,8 +6,7 @@ static files.
 	
 * Install gunicorn, `pip install gunicorn`
 
-Supervisor
-----------
+###Supervisor
 
 * Everytime the code is updated, the wsgi server has to restart to load the
   changes. As the wsgi server is a long running process, you should use
