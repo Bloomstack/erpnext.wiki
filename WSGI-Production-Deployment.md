@@ -2,8 +2,7 @@ For production use, we recommend a production ready wsgi server (eg gunicorn)
 and reverse proxied via nginx. Also, in production you should use nginx to serve
 static files.
 
-WSGI Server
-----------
+###WSGI Server
 	
 * Install gunicorn, `pip install gunicorn`
 
@@ -33,8 +32,7 @@ Supervisor
 
 * `sudo supervisorctl reload`
 
-NGINX
------
+###NGINX
 
 * Install
 	Installing nginx on CentOS: http://www.rackspace.com/knowledge_center/article/centos-installing-nginx-via-yum
@@ -86,8 +84,7 @@ http {
 }
  ```
 
-Updating
--------
+###Updating
 
 	```
 	cd /path/to/erpnext
