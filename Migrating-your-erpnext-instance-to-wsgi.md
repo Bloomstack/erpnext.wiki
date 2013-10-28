@@ -11,6 +11,7 @@
 	```
 	cd app && git pull origin master && cd ..
 	cd lib && git pull origin master && cd ..
+	sudo pip install -r app/requirements.txt
 	./lib/wnf.py --latest
 	./lib/wnf.py --build
 	```
