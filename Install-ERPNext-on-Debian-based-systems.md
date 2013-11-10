@@ -20,5 +20,5 @@ memcached -d -l 127.0.0.1 -p 11211 -m 64 -u www-data
 
 ```
 apt-get install ntp vim screen htop -y
-service ntpd start
+service ntp start
 ```
