@@ -13,6 +13,7 @@ $ which python2.7
 If your python version is less than 2.7, then follow,
 	* For CentOS, you can refer to http://toomuchdata.com/2012/06/25/how-to-install-python-2-7-3-on-centos-6-2/
 	* For Ubuntu, refer to http://askubuntu.com/questions/101591/how-do-i-install-python-2-7-2-on-ubuntu/101595#101595
+1. Make sure the 'passwd' command exists. Install passwd if necessary (e.g. on CentOS, run `yum install passwd`)
 1. Switch to root user using `sudo su`
 1. `wget https://raw.github.com/webnotes/erpnext/master/install_erpnext.py`
 1. `python2.7 install_erpnext.py --create_user`
