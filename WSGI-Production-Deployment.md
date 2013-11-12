@@ -20,7 +20,7 @@ static files.
 * Configuration: Add a file gunicorn.conf to /etc/supervisor/conf.d/
 	```
 	[program:gunicorn]
-	command=gunicorn -b 127.0.0.1:8000 -w 2 lib.webnotes.app:application
+	command=gunicorn -b 127.0.0.1:8000 -w 2 -t 120 lib.webnotes.app:application
 	directory=/path/to/erpnext
 	user=erpnext
 	process_name=%(program_name)s
@@ -77,6 +77,7 @@ http {
 		location @magic {
 		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 		proxy_set_header Host $http_host;
+		proxy_read_timeout 120;
 		proxy_redirect off;
 			proxy_pass  http://erpnext;
 		}
