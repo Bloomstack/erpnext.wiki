@@ -3,7 +3,7 @@ Features Suggestions and Comments.
 **Note:** Please update feature request in the correct section so that its easier to link requests to one another.
 
 ## General
-
+- Make a provision to add lines to the head section of the main page and the generated pages as eg used by Google to verify websites
 - Keyboard shortcuts!!! ;-)
 - In the new July 2013 user interface, have a *condensed* theme option that makes fields closer to one another. Similar to how the current (2013-07-27) Gmail interface has settings for *comfortable*, *cozy* and *compact*.
 - User wise default. On login, user will select company and fiscal in which wish to make entries. Data of companies other than selected one will be hidden.
