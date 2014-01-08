@@ -44,8 +44,5 @@ cd /home/erpnext/erpnext
 ---
 ### Upgrade / run latest patches
 
-1. Backup your database!
-1. go to Setup > Update This Application [under Update Manager]
-1. click on 'Get Latest Updates'
-
+[Updating-ERPNext-Instance](https://github.com/webnotes/erpnext/wiki/Updating-ERPNext-Instance)
 > [Restoring from ERPNext backup](Restoring-From-ERPNext-Backup)
