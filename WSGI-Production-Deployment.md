@@ -68,17 +68,24 @@ http {
 		client_max_body_size 4G;
 		server_name localhost;
 		keepalive_timeout 5;
-		root /path/to/erpnext/public;
+		sendfile on;
+		root /path/to/erpnext;
 
-		location / {
-			try_files $uri @magic;
+		location /private/ {
+			internal;
+			try_files /$uri =424;
 		}
-
+		
+		location / {
+			try_files /public/$uri @magic;
+		}
+		
 		location @magic {
-		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-		proxy_set_header Host $http_host;
-		proxy_read_timeout 120;
-		proxy_redirect off;
+			proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+			proxy_set_header X-Use-X-Accel-Redirect True;
+			proxy_set_header Host $http_host;
+			proxy_read_timeout 120;
+			proxy_redirect off;
 			proxy_pass  http://erpnext;
 		}
 	}
