@@ -39,7 +39,8 @@ static files.
 	  Installing nginx on Ubuntu: https://www.digitalocean.com/community/articles/how-to-install-the-latest-version-of-nginx-on-ubuntu-12-10
 
 * configure, /etc/nginx/nginx.conf
- ```
+
+```
 worker_processes 1;
 
 user www-data www-data;
@@ -50,6 +51,7 @@ events {
 	worker_connections 1024;
 	accept_mutex off;
 }
+
 
 http {
 	include mime.types;
