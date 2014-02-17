@@ -20,7 +20,7 @@ cd erpnext-bench
 
 #### Migrating from ERPNext version 3
 
-Make sure that you have updated your site for the latest version of 3.x.x
+Make sure that you have updated your site for the latest version of 3.x.x and take a database backup.
 ```
 git clone https://github.com/frappe/erpnext-bench
 cd erpnext-bench
