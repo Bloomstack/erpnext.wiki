@@ -2,7 +2,7 @@
 
 ##### For Debian based system
 ```
-sudo apt-get install python-dev build-essential python-mysqldb git memcached ntp vim screen htop mysql-server libmysqlclient-dev libxslt1.1 libxslt1-dev
+sudo apt-get install python-dev build-essential git memcached vim screen mysql-server libmysqlclient-dev libxslt1.1 libxslt1-dev
 ```
 
 #### Setup erpnext-bench
