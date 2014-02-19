@@ -17,6 +17,7 @@ cd erpnext-bench
 cd erpnext-bench
 ./env/bin/frappe --sites_path sites --serve sitename
 ```
+The administrator username is "Administrator" and password is "admin"
 
 #### Migrating from ERPNext version 3
 
