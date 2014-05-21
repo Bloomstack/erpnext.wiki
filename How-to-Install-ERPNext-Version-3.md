@@ -1,4 +1,10 @@
-### ERPNext Installer (Beta)
+### Version 4: Use Frappe Bench
+
+https://github.com/frappe/frappe-bench
+
+---
+
+### Version 3
 
 0. Make sure that you have Python 2.7+
 ```
