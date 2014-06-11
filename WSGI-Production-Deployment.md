@@ -1,3 +1,9 @@
+## Version 4
+
+Use [Frappe Bench](https://github.com/frappe/frappe-bench)
+
+## Version 3
+
 For production use, we recommend a production ready wsgi server (eg gunicorn)
 and reverse proxied via nginx. Also, in production you should use nginx to serve
 static files.
