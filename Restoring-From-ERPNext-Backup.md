@@ -1,3 +1,5 @@
+### Downloading Backups
+
 * Download backup files
 ```
 cd /tmp
@@ -5,11 +7,24 @@ wget [DATABASE BACKUP FILE URL]
 wget [FILES BACKUP FILE URL]
 ```
 
-* Suppose your backup files are downloaded at /tmp
+* Unzip files
 ```
 gunzip [DATABASE BACKUP FILE.sql.gz]
 tar xvf [FILES BACKUP.tar]
 ```
+
+### Version 4 (Frappe Bench)
+
+* Go to the `sites` folder
+* Start virtualenv (if reqd)
+
+```
+frappe SITENAME --restore DBNAME SQLFILE
+```
+
+### Version 3
+
+
 * Go to your ERPNext installation folder
 * When restoring from database, the 'Administrator' user password gets reset to 'admin'. To set a better password when restoring, set admin_password variable in conf.py to the desired 'Administrator' user password.
 * Restore database using:
