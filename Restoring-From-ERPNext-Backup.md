@@ -17,10 +17,11 @@ tar xvf [FILES BACKUP.tar]
 
 * Go to the `sites` folder
 * Start virtualenv (if reqd)
-
+* Run the following `frappe` commands (to restore db and run latest)
+* Note: You can also restore using `mysql`
 ```
-frappe SITENAME --restore DBNAME SQLFILE
-frappe SITENAME --latest
+frappe --restore DBNAME SQLFILE
+frappe [SITENAME] --latest
 ```
 
 ### Version 3
