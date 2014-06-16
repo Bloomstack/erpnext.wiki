@@ -20,6 +20,7 @@ tar xvf [FILES BACKUP.tar]
 
 ```
 frappe SITENAME --restore DBNAME SQLFILE
+frappe SITENAME --latest
 ```
 
 ### Version 3
