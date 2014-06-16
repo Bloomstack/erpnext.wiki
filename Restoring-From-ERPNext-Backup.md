@@ -24,6 +24,11 @@ frappe --restore DBNAME SQLFILE
 frappe [SITENAME] --latest
 ```
 
+* Restore Files
+```
+cp /tmp/[FILES BACKUP EXTRACTED FOLDER/---/public/files/*] [BENCH]/sites/[SITENAME]/public/files/
+```
+
 ### Version 3
 
 
