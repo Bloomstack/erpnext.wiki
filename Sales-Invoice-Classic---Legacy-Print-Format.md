@@ -1,5 +1,5 @@
 ```
-Module = Selling
+Module = Accounts
 DocType = Sales Invoice
 Standard = No
 Print Format Type = Client
