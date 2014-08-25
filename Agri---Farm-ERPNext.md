@@ -1,0 +1,80 @@
+### 1. Land Assets (Tree)
+
+- Estate
+- Division
+- Field
+
+### 2. Activity Reporting
+
+- Time Logs (extending existing functionality - work done etc)
+- Activity Master
+- Calculate Wages
+- All records tagged to a land asset
+- time logs for machines, task work. tagged to a land asset meaning?
+- labour report - attendance, work done for a certain period consolidated for full labour foce at estate level and also individual labour wise report.
+- we need to generate all reports with comparative data for the same period last year or for two years. if this is possible it would help a lot. for eg. on a daily basis we get the crop figures for the day, for the month, for the year. The same is compared with the current year last month and also for the last year. please give it a thought.
+
+### 3. Weather Reporting
+
+- Weather Reading (type of measure, value)
+Type of measure to be flexible. for eg. we measure rain in one place in cents and inches and in another place in mm.
+
+### 4. Inventory Management
+
+- Planning (fertlizer etc) - BOM? should be fine
+- Harvesting (Stock Entry) some crops are harvested and sold immediately. eg. tea leaves, fruits etc. how do we handle the same?
+- All records tagged to a land asset so that reports can be made
+
+### 5. Checklists
+
+- Checklists for various activities like Nursery etc.
+- Checklist Template
+- Checklist
+- Tagged to Land Asset good idea. we can expand the scope to other activities too like spraying, fertilizer application etc.. can be kept optional so users can decide if they want to use it or not.
+
+### HR
+
+let the hr data be estate/ farm wise from which we can generate a company wise consolidated report if required. all employees can be tagged to a particular estate/ division
+
+### Fleet Management
+
+details of vehicle usage - kms run / day, fuel consumption, service records, major repairs etcc. something similar for machinery too like sprayers, weeding machines, pruning machines, chain saws etcc. 
+
+### Setup:
+
+- Estate or Farm Master: For a Company having more than one estate or farm and in multiple localities
+
+- Division Master: Estate is may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
+ 
+- Field Master: Divisions are further divided into fields like field 1, 2 etc.. This is for work allocation. Work is always allotted based on field nos..
+
+- Crop Master: All the crops that are cultivated. It may range from perennial, medium term like 2-3 years, annual and short term like 90-120 days.
+
+- Work Master: All the various activities that are involved like plucking, weeding, spraying etc..
+
+- Labour Master: All labour data and class of employee – permanent, temperory, casual etc.. The labour is estate specific and hence the master has to be estate specific. We cannot have a labour master for the company as a whole. (part of HR Module)
+
+- Staff Master: Similar to labour master
+
+- Asset Master: All fixed assets and their follow up through out the life cycle
+
+- Allowances Master: Wages and salaries include various components of allowances which need to be flexible as they change from time to time, season to season etc..
+
+### Other
+
+- Field Operation Diary: More of a report complied with all the above data recorded. Gives an idea what is happening for a day. This should have details for all the fields, divisions etc.. The farming operation in totality.
+
+- Post Harvest Management/ Production: In case value addition is done at the farm itself. I think the current software can handle this part.
+
+- Planning of season and daily work for each crop: Like a calendar/ scheduler which helps managers plan the work.
+
+- Work scheduling: Allotment of work based on the planner
+
+- Calculators: labour required for a particular task, spraying calculators, fertiliser calculators
+
+#### Reports:
+- Irrigation report
+- Work report: separate report for each work activity like plucking, spraying etc..
+- Rainfall and other weather data report
+- Labour attendance report
+- Harvesting Report
