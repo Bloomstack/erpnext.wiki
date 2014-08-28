@@ -115,6 +115,33 @@
 - time logs for machines, task work. tagged to a land asset meaning?
 - labour report - attendance, work done for a certain period consolidated for full labour foce at estate level and also individual labour wise report.
 - we need to generate all reports with comparative data for the same period last year or for two years. if this is possible it would help a lot. for eg. on a daily basis we get the crop figures for the day, for the month, for the year. The same is compared with the current year last month and also for the last year. please give it a thought.
+- Field
+  - Name of field.
+  - Location
+  - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)
+  - Coordinates (upload a set of coordinates)
+  - Crop history (Child table related to previous crop on that field)
+    - Date planted, date harvested, Crops name, crops variety, Yield per UoM
+ - Soil analyses history (child table)
+    - date, N, P, K, Ca, S, Fe, Mg, Cu, Zn, Mn, B, Mo, 
+
+- Crops Nutrient program (analytics)
+  - Absolute values of fertilisers added Vs time 
+  - Drop down to select Crop, to select date, to select field
+  - check box on: 
+    - type of application (drench, foliar, overhead)
+    - type of nutrient (N, P, K, S, Ca, etc.)
+    - Cumulative values of fertilisers added Vs time 
+  - Drop down to select Crop, to select date, to select field
+  - Calendar (with summary of all agrochem applied) - Gant style
+    - check box to select any kind of products (Fertilizers, fungicide, insecticide, adjuvants, Biological products) + different color for each type of product.
+
+- Crops expenses (analytics)
+  - Absolute values of Direct Costs Vs time (bar chart with different color for type of costs such as tasks, fertilizers, fungicide, adjuvants, Biological, etc.)
+  - Drop down to select Crop, to select date, to select field
+  - Cumulative values of Direct Costs Vs time (bar chart with different color for type of costs such as tasks, fertilizers, fungicide, adjuvants, Biological, etc.)
+  - Drop down to select Crop, to select date, to select field
+
 
 ### 4. Weather Reporting
 
@@ -124,6 +151,7 @@ Type of measure to be flexible. for eg. we measure rain in one place in cents an
 ### 5. Inventory Management
 
 - Planning (fertlizer etc) - BOM? should be fine
+  - BOM should have a date on each item added.
 - Harvesting (Stock Entry) some crops are harvested and sold immediately. eg. tea leaves, fruits etc. how do we handle the same?
 - All records tagged to a land asset so that reports can be made
 
