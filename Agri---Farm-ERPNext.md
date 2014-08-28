@@ -99,7 +99,7 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
       - Product (lookup to agricultural products)
       - Quantity (in term of UoM of item)
     - Supervisor(s)
-    - Worker(s) (lookup to Employee(s) can be more than 1 person) [or relation to task)
+    - Worker(s) (lookup to Employee(s) can be more than 1 person) (or relation to task)
 Comments
     - can automatically create a time log for that crop task or for that application of products
     - each of this application should create a costs for the product used, like for manufacturing
