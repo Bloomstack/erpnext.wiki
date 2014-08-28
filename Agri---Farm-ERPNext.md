@@ -3,6 +3,21 @@
 - Estate
 - Division
 - Field
+  - Name (text)
+  - Location
+  - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)
+  - Coordinates (upload a set of coordinates)
+  - Type of soil (ie. sandy, loamy, sandy-loam, etc.)
+  - Color
+  - Soil analyses (child table)
+    - date, 
+    - pH
+    - ECEEC
+    - clay % 
+    - UoM (for the results)
+    - N, P, K, Ca, S, Fe, Mg, Cu, Zn, Mn, B, Mo, 
+- Blocks (sometimes big field have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
+
 
 ### 2. Activity Reporting
 
