@@ -69,7 +69,7 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
   - Variety (text)
   - Field (lookup to field/name)
   - Date planted (Date)
-  - Comments [text]
+  - Comments (text)
 
 - Agricultural products [just another kind of item of type “raw material”]
   - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
@@ -101,9 +101,9 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
     - Supervisor(s)
     - Worker(s) (lookup to Employee(s) can be more than 1 person) [or relation to task)
 Comments
-    - [can automatically create a time log for that crop task or for that application of products]
-    - [each of this application should create a costs for the product used, like for manufacturing]
-    - [each of these application should create an inventory change with the amount of product used]
+    - can automatically create a time log for that crop task or for that application of products
+    - each of this application should create a costs for the product used, like for manufacturing
+    - each of these application should create an inventory change with the amount of product used
 
   - Crop related Task (employee should be related to time log & task).  This is really to help calculate the costs involved in growing that crop
     - Name
@@ -132,7 +132,7 @@ Comments
       - Quantity
       - UoM
       - Comments (on the quality of the product harvested)
-    - [each harvest record will create inventory changes, from the "field" warehouse to the "storage warehouse".
+    - Each harvest record will create inventory changes, from the "field" warehouse to the "storage warehouse".
 
 
 
