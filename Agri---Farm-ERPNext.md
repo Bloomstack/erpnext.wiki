@@ -105,7 +105,7 @@ Comments
     - [each of this application should create a costs for the product used, like for manufacturing]
     - [each of these application should create an inventory change with the amount of product used]
 
-  -Crop related Task (employee should be related to time log & task).  This is really to help calculate the costs involved in growing that crop
+  - Crop related Task (employee should be related to time log & task).  This is really to help calculate the costs involved in growing that crop
     - Name
     - Crop (lookup to Crop/name)
     - Date
@@ -116,6 +116,24 @@ Comments
     - Description
     - [each of these tasks should create a costs for that crop]
     - [all tasks should related to employee not to users.  Most labor is not erp users.]
+
+  - Harvest.  [the finish product].  This is when the final products go from “crop” warehouse to a storage “warehouse” waiting to be sold.
+    - Name (text)
+    - Date (date)
+    - Crop (lookup to crop).   
+    - Note that the harvest of a crop can be done over multiple days.  So it should be possible to have multiple “harvest record” for a specific crop.
+    - Start time
+    - End time
+    - Supervisor(s)
+    - Employee(s)
+    - Harvested products (child table)
+      - Name (lookup item)
+      - one harvest can lead to several type of products.  Example, we harvest oranges, and we get oranges Large, oranges Medium and oranges Small (each one are a different  item)
+      - Quantity
+      - UoM
+      - Comments (on the quality of the product harvested)
+    - [each harvest record will create inventory changes, from the "field" warehouse to the "storage warehouse".
+
 
 
 - Labour Master: All labour data and class of employee – permanent, temperory, casual etc.. The labour is estate specific and hence the master has to be estate specific. We cannot have a labour master for the company as a whole. (part of HR Module)
