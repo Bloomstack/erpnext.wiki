@@ -86,6 +86,37 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
 
 
 - Work Master: All the various activities that are involved like plucking, weeding, spraying etc..
+  - Agrochem application [it should be instead of the item {products} in manufacturing]
+    - Name (auto)
+    - Crop (lookup to crop/name)
+    - Date, (date)
+    - start time (hh:mm)
+    - end time (hh:mm)
+    - Type of application: foliar, drench, overhead irrigation (foliar + drench)
+    - Amount of water (Quantity + UoM)
+    - Products (table)
+      - drop-down menu: fertilisers, fungicide, insecticide, adjuvants, Biological products
+      - Product (lookup to agricultural products)
+      - Quantity (in term of UoM of item)
+    - Supervisor(s)
+    - Worker(s) (lookup to Employee(s) can be more than 1 person) [or relation to task)
+Comments
+    - [can automatically create a time log for that crop task or for that application of products]
+    - [each of this application should create a costs for the product used, like for manufacturing]
+    - [each of these application should create an inventory change with the amount of product used]
+
+  -Crop related Task (employee should be related to time log & task).  This is really to help calculate the costs involved in growing that crop
+    - Name
+    - Crop (lookup to Crop/name)
+    - Date
+    - Start time (hh:mm)
+    - End time (hh:mm)
+    - Supervisor (lookup to Employee)
+    - Worker(s) (lookup to Employee) can be more than one
+    - Description
+    - [each of these tasks should create a costs for that crop]
+    - [all tasks should related to employee not to users.  Most labor is not erp users.]
+
 
 - Labour Master: All labour data and class of employee – permanent, temperory, casual etc.. The labour is estate specific and hence the master has to be estate specific. We cannot have a labour master for the company as a whole. (part of HR Module)
 
