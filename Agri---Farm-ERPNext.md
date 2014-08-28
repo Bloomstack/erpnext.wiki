@@ -3,19 +3,6 @@
 - Estate
 - Division
 - Field
-  - Name (text)
-  - Location
-  - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)
-  - Coordinates (upload a set of coordinates)
-  - Type of soil (ie. sandy, loamy, sandy-loam, etc.)
-  - Color
-  - Soil analyses (child table)
-    - date, 
-    - pH
-    - ECEEC
-    - clay % 
-    - UoM (for the results)
-    - N, P, K, Ca, S, Fe, Mg, Cu, Zn, Mn, B, Mo, 
 - Blocks (sometimes big field have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
 
 
@@ -62,8 +49,41 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
 - Division Master: Estate is may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
  
 - Field Master: Divisions are further divided into fields like field 1, 2 etc.. This is for work allocation. Work is always allotted based on field nos..
+  - Name (text)
+  - Location
+  - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)
+  - Coordinates (upload a set of coordinates)
+  - Type of soil (ie. sandy, loamy, sandy-loam, etc.)
+  - Color
+  - Soil analyses (child table)
+    - date, 
+    - pH
+    - ECEEC
+    - clay % 
+    - UoM (for the results)
+    - N, P, K, Ca, S, Fe, Mg, Cu, Zn, Mn, B, Mo, 
 
 - Crop Master: All the crops that are cultivated. It may range from perennial, medium term like 2-3 years, annual and short term like 90-120 days.
+  - Questions: would this be equivalent to the manufacturing process. So each crop would create a "work in progress" warehouse that is just for that specific crop?
+  - Name (text)
+  - Variety (text)
+  - Field (lookup to field/name)
+  - Date planted (Date)
+  - Comments [text]
+
+- Agricultural products [just another kind of item of type “raw material”]
+  - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
+    - if fertilizer needs % composition for each nutrients
+    - if fungicide, insecticide, adjuvant need the name of the active ingredients with UoM per UoM
+  - Name
+  - MoA group
+  - Packaging type (dropdown menu with possibility to add more)
+  - Quantity in package  (number)
+  - UoM (lookup for UoM)
+  - Labelled application rate (UoM per UoM)
+  - Link to label  (website link, link to a file)  
+  - Link to safety sheet
+
 
 - Work Master: All the various activities that are involved like plucking, weeding, spraying etc..
 
