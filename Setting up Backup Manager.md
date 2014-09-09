@@ -1,4 +1,4 @@
-Setup of automated backups via Setup >> Backup Manager using Dropbox and Google Drive
+Setup of automated backups via Setup >> Backup Manager using Dropbox
 
 ### 1. Create an App in Dropbox
 
