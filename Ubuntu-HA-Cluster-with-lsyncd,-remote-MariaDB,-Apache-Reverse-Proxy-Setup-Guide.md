@@ -47,28 +47,35 @@ I recommend installing low latency kernel (at the time of writing the guide the 
     update-grub2
     reboot
 
-Install required software:
-
-    su -i
-    apt-get update
-    apt-get upgrade
-    apt-get purge apparmor
-    apt-get install -y python-software-properties
-    apt-get install mc htop git socat sysv-rc-conf lsyncd apache2 apache2-bin apache2-data apache2-utils
-    a2dismod mpm_prefork mpm_event
-    apt-get install apache2-mpm-worker
-    a2enmod mpm-worker
-
-
-Create system user for ERPNext:
-
-    useradd erpnext -U -m -r -b /var/www -s /bin/bash
-
 
 If you have /var/www mounted as separate partition, make sure /etc/fstab entry for it looks similar to this:
 
     # /var/www was on /dev/sda4 during installation
     UUID=d1bb10a1-0f00-4595-b8e2-13a53c8aa534 /var/www        ext4    noatime,nodiratime,relatime 0       2
+
+
+Install required software to begin with:
+
+    su -i
+    apt-get update
+    apt-get upgrade
+    apt-get purge apparmor
+    apt-get install python-software-properties
+    apt-get install apache2 apache2-bin apache2-data apache2-utils
+    a2dismod mpm_prefork mpm_event
+    apt-get install apache2-mpm-worker
+    a2enmod mpm-worker
+    apt-get install mc htop git socat ufw sysv-rc-conf lsyncd python-dev python-setuptools build-essential python-mysqldb git ntp screen mariadb-common libmariadbclient-dev libxslt1.1 libxslt1-dev redis-server libssl-dev libcrypto++-dev postfix supervisor python-pip python-setproctitle python-concurrent.futures python-eventlet python-greenlet python-celery
+    pip install gunicorn
+    cd /tmp && wget http://downloads.sourceforge.net/project/wkhtmltopdf/0.12.1/wkhtmltox-0.12.1_linux-trusty-amd64.deb
+    dpkg -i wkhtmltox-0.12.1_linux-trusty-amd64.deb
+
+Create system user for ERPNext:
+
+    useradd erpnext -U -m -r -b /var/www -s /bin/bash
+    chmod o+x /var/www/erpnext
+    chmod o+r /var/www/erpnext
+
 
 
 
