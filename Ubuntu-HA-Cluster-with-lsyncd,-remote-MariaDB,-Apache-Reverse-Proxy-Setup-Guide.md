@@ -368,7 +368,9 @@ Tuning frappe-bench:
     bench config dns_multitenant on
     bench config serve_default_site on
     bench config restart_supervisor_on_update on
+    bench config http_timeout 300
     bench setup procfile
+    bench setup backups
     bench setup auto-update
     bench update
     
