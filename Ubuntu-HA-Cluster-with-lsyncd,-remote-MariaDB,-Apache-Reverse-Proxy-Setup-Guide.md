@@ -367,9 +367,112 @@ Tuning frappe-bench:
 
 
 
-Setting up supervisor application to run ERPNext unattended in our fancy-dancy ERPNext High Availability / Failover Cluster:
+Setting up supervisor application to run ERPNext unattended in our fancy-dancy ERPNext High Availability / Failover Cluster...
 
-    WILL ADD INFO HERE
+In /var/www/erpnext/frappe-bench/config create two files:
+
+    su -l erpnext
+    cd frappe-bench/config
+    touch supervisor-gateway1.conf
+    touch supervisor-gateway2.conf
+
+
+Add the following code to supervisor-gateway1.conf
+
+    [program:frappe-web]
+    environment=SITES_PATH='/var/www/erpnext/frappe-bench/sites'
+    command=/var/www/erpnext/frappe-bench/env/bin/gunicorn -b 0.0.0.0:8000 --proxy-allow-from 127.0.0.1,192.168.2.1,192.168.2.2 --forwarded-allow-ips 127.0.0.1,192.168.2.1,192.168.2.2 -w 25 -t 120 --keep-alive 5 -n erpnext-gateway1 --proxy-protocol --access-logfile /var/www/erpnext/frappe-bench/logs/gateway1-web-gunicorn-access.log --error-logfile /var/www/erpnext/frappe-bench/logs/gateway1-web-gunicorn-error.log --log-level info frappe.app:application
+    autostart=true
+    autorestart=true
+    stopsignal=QUIT
+    stdout_logfile=/var/www/erpnext/frappe-bench/logs/gateway1-web.log
+    stderr_logfile=/var/www/erpnext/frappe-bench/logs/gateway1-web.error.log
+    user=erpnext
+    directory=/var/www/erpnext/frappe-bench/sites
+
+    [program:frappe-worker]
+    command=/var/www/erpnext/frappe-bench/env/bin/python -m frappe.celery_app worker -n erpnext-gateway1
+    autostart=true
+    autorestart=true
+    stopsignal=QUIT
+    stdout_logfile=/var/www/erpnext/frappe-bench/logs/gateway1-worker.log
+    stderr_logfile=/var/www/erpnext/frappe-bench/logs/gateway1-worker.error.log
+    user=erpnext
+    directory=/var/www/erpnext/frappe-bench/sites
+
+    [program:frappe-workerbeat]
+    command=/var/www/erpnext/frappe-bench/env/bin/python -m frappe.celery_app beat -s scheduler-gateway1.schedule --pidfile celerybeat-gateway1.pid
+    autostart=true
+    autorestart=true
+    stopsignal=QUIT
+    stdout_logfile=/var/www/erpnext/frappe-bench/logs/gateway1-workerbeat.log
+    stderr_logfile=/var/www/erpnext/frappe-bench/logs/gateway1-workerbeat.error.log
+    user=erpnext
+    directory=/var/www/erpnext/frappe-bench/sites
+
+    [group:frappe]
+    programs=frappe-web,frappe-worker,frappe-workerbeat
+
+
+Add same code to supervisor-gateway2.conf, but with "gateway1" changed to "gateway2":
+
+    [program:frappe-web]
+    environment=SITES_PATH='/var/www/erpnext/frappe-bench/sites'
+    command=/var/www/erpnext/frappe-bench/env/bin/gunicorn -b 0.0.0.0:8000 --proxy-allow-from 127.0.0.1,192.168.2.1,192.168.2.2 --forwarded-allow-ips 127.0.0.1,192.168.2.1,192.168.2.2 -w 25 -t 120 --keep-alive 5 -n erpnext-gateway2 --proxy-protocol --access-logfile /var/www/erpnext/frappe-bench/logs/gateway2-web-gunicorn-access.log --error-logfile /var/www/erpnext/frappe-bench/logs/gateway2-web-gunicorn-error.log --log-level info frappe.app:application
+    autostart=true
+    autorestart=true
+    stopsignal=QUIT
+    stdout_logfile=/var/www/erpnext/frappe-bench/logs/gateway2-web.log
+    stderr_logfile=/var/www/erpnext/frappe-bench/logs/gateway2-web.error.log
+    user=erpnext
+    directory=/var/www/erpnext/frappe-bench/sites
+
+    [program:frappe-worker]
+    command=/var/www/erpnext/frappe-bench/env/bin/python -m frappe.celery_app worker -n erpnext-gateway2
+    autostart=true
+    autorestart=true
+    stopsignal=QUIT
+    stdout_logfile=/var/www/erpnext/frappe-bench/logs/gateway2-worker.log
+    stderr_logfile=/var/www/erpnext/frappe-bench/logs/gateway2-worker.error.log
+    user=erpnext
+    directory=/var/www/erpnext/frappe-bench/sites
+
+    [program:frappe-workerbeat]
+    command=/var/www/erpnext/frappe-bench/env/bin/python -m frappe.celery_app beat -s scheduler-gateway2.schedule --pidfile celerybeat-gateway2.pid
+    autostart=true
+    autorestart=true
+    stopsignal=QUIT
+    stdout_logfile=/var/www/erpnext/frappe-bench/logs/gateway2-workerbeat.log
+    stderr_logfile=/var/www/erpnext/frappe-bench/logs/gateway2-workerbeat.error.log
+    user=erpnext
+    directory=/var/www/erpnext/frappe-bench/sites
+
+    [group:frappe]
+    programs=frappe-web,frappe-worker,frappe-workerbeat
+
+
+Now symlink /var/www/erpnext/frappe-bench/config/supervisor-gateway1.conf to /etc/supervisor/conf.d/frappe.conf on GATEWAY:
+
+    sudo ln -s /var/www/erpnext/frappe-bench/config/supervisor-gateway1.conf /etc/supervisor/conf.d/frappe.conf
+
+
+... and on GATEWAY2:
+
+    sudo ln -s /var/www/erpnext/frappe-bench/config/supervisor-gateway2.conf /etc/supervisor/conf.d/frappe.conf
+
+
+The above supervisor-gatewayX.conf configuration is tuned for large powerful Dell PowerEdge G11 servers with lots of processing power and RAM, but you might need to fine tune (at lest lover workers count) this line according to your environment:
+
+    command=/var/www/erpnext/frappe-bench/env/bin/gunicorn -b 0.0.0.0:8000 --proxy-allow-from 127.0.0.1,192.168.2.1,192.168.2.2 --forwarded-allow-ips 127.0.0.1,192.168.2.1,192.168.2.2 -w 25 -t 120 --keep-alive 5 -n erpnext-gatewayX --proxy-protocol --access-logfile /var/www/erpnext/frappe-bench/logs/gatewayX-web-gunicorn-access.log --error-logfile /var/www/erpnext/frappe-bench/logs/gatewayX-web-gunicorn-error.log --log-level info frappe.app:application 
+
+
+Restart supervisor on both servers, and check if EPRNext (gunicorn) server is running:
+
+    service supervisor restart
+    htop -u erpnext
+
+
+
 
 
 ## Last Steps...
@@ -386,6 +489,11 @@ Editing the /etc/apache2 configuration ...
     WILL ADD INFO HERE
 
 
+Check if all needed services are set up to be run on server reboot/startup:
+
+    WILL ADD INFO HERE
+
+
 ### The End
 
-*If you notice any errors of suggest anything to be added, please email directly at "victor at devdesco.com"*
+*If you notice any errors and omissions, or want to suggest anything to be added, please email directly at "victor at devdesco.com"*
