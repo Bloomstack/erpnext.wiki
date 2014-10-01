@@ -62,7 +62,7 @@ Optimize Linux kernel for better security, performance, and proper lsyncd syncin
     # See sysctl.conf (5) for information.
     #
 
-    kernel.domainname = devdesco.com
+    kernel.domainname = MY-FQDN-REPACE-THIS-FILED.com
 
     # Uncomment the following to stop low-level messages on console
     #kernel.printk = 3 4 1 3
