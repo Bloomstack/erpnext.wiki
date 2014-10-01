@@ -257,7 +257,7 @@ Now execute this /etc/rc.local file and then run:
     Press "F4"
     Start typing "socat"
     Now you should see two "socat" processes running.
-    Exit "htop" by pressing ESC feq types and then "q"
+    Exit "htop" by pressing ESC several types and then "q" and ENTER
 
    
 Check socat relaying remote memcached with telnet, to see if it is connecting:
@@ -282,7 +282,7 @@ Good stuff. So far, we are more then half way away! Now lets setup lsyncd synchr
     cd /etc/lsyncd
     nano lsyncd.conf.lua
 
-If the file is empty, then add these lines, where "gatewayXYZ" is the local name (you set it up previously in /etc/hosts) of "the other" Application Server where you want to synch the data to. You need to perform these edits on each Application Servers to make the data sync to and fro.
+If the file is empty, then add these lines, where "gatewayXYZ" is the local name (you set it up previously in /etc/hosts) of "the other" Application Server where you want to synch the data to. You need to perform these edits on each Application Server to make the data sync to and fro.
 
 Best way to sync data is the **STAR** pattern where you have ""master** lsyncd instance, and **slaves**, allowing you to do all maintenance and further setups on **master** server with automatic syncing to the **slaves** i.e.:
 
@@ -296,8 +296,8 @@ Here is the code to add to /etc/lsyncd/lsyncd.conf.lua:
     settings{
         logfile = "/var/log/lsyncd.log",
         statusFile = "/var/log/lsyncd.status",
-        statusInterval=1,
-        delay=1,
+        statusInterval=2,
+        delay=2,
         maxDelays = 1,
         insist = 1,
         maxProcesses = 3
@@ -342,6 +342,9 @@ You may check the lsyncd log files to make sure everything is working smoothly. 
 
 And now is the interesting, but tricky part - setting up ERPNext sites with remote MariaDB MySQL server:   
 
+    # run as root
+    bench setup sudoers erpnext
+    
     WILL ADD INFO HERE
 
 
@@ -357,15 +360,18 @@ If everything is OK, then just kill the processes, executing the command a few t
     killall -9 python
 
 
-
-
-
 Tuning frappe-bench:
 
-    WILL ADD INFO HERE
-
-
-
+    su -l erpnext
+    cd frappe-bench/
+    bench config auto_update off
+    bench config dns_multitenant on
+    bench config serve_default_site on
+    bench config restart_supervisor_on_update on
+    bench setup procfile
+    bench setup auto-update
+    bench update
+    
 
 Setting up supervisor application to run ERPNext unattended in our fancy-dancy ERPNext High Availability / Failover Cluster...
 
