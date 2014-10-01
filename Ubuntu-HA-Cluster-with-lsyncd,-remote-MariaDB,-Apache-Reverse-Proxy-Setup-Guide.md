@@ -54,7 +54,7 @@ If you have /var/www mounted as separate partition, make sure /etc/fstab entry f
     UUID=d1bb10a1-0f00-4595-b8e2-13a53c8aa534 /var/www        ext4    noatime,nodiratime,relatime 0       2
 
 
-Optimize Linux kernel for better security, performance, and proper lsyncd syncing. Edit (modify) /etc/sysctl.conf file if you wish. Two last lines are very important and are present cause of default kernel inotify limits:
+Optimize Linux kernel for better security, performance, and proper lsyncd syncing. Edit (modify) /etc/sysctl.conf file if you wish (and replace "kernel.domainname" value with your own public FQDN). Two last lines are very important and are present cause of default kernel inotify limits:
 
     #
     # /etc/sysctl.conf - Configuration file for setting system variables
