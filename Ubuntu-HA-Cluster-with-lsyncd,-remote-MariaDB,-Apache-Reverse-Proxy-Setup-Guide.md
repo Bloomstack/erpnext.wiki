@@ -185,6 +185,10 @@ Optimize Linux kernel for better security, performance, and proper lsyncd syncin
     fs.inotify.max_queued_events = 1000000
 
 
+Apply sysctl.conf changes. The output should show no errors, just applied tunings:
+
+    sudo sysctl -p
+
 Install required software to begin with:
 
     su -i
@@ -341,7 +345,7 @@ And now is the interesting, but tricky part - setting up ERPNext sites with remo
     WILL ADD INFO HERE
 
 
-Test-Driving the frappe-bench. There should be no errors excreted, just nice :
+Test-Driving the frappe-bench. There should be no errors excreted, just nice output:
 
     su -l erpnext
     cd frappe-bench/
