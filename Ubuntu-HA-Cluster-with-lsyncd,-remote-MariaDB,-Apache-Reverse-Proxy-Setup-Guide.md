@@ -54,6 +54,137 @@ If you have /var/www mounted as separate partition, make sure /etc/fstab entry f
     UUID=d1bb10a1-0f00-4595-b8e2-13a53c8aa534 /var/www        ext4    noatime,nodiratime,relatime 0       2
 
 
+Optimize Linux kernel for better security, performance, and proper lsyncd syncing. Edit (modify) /etc/sysctl.conf file if you wish. Two last lines are very important and are present cause of default kernel inotify limits:
+
+    #
+    # /etc/sysctl.conf - Configuration file for setting system variables
+    # See /etc/sysctl.d/ for additional system variables.
+    # See sysctl.conf (5) for information.
+    #
+
+    kernel.domainname = devdesco.com
+
+    # Uncomment the following to stop low-level messages on console
+    #kernel.printk = 3 4 1 3
+
+    # Number of times SYNACKs for passive TCP connection.
+    net.ipv4.tcp_synack_retries = 2
+
+    # Allowed local port range
+    net.ipv4.ip_local_port_range = 1024 65535
+
+    #Protect ICMP attacks
+    net.ipv4.icmp_echo_ignore_broadcasts = 1
+
+    # Turn on protection for bad icmp error messages
+    net.ipv4.icmp_ignore_bogus_error_responses = 1
+
+    # Protect Against TCP Time-Wait
+    net.ipv4.tcp_rfc1337 = 1
+
+    # Decrease the time default value for tcp_fin_timeout connection
+    net.ipv4.tcp_fin_timeout = 15
+
+    # Decrease the time default value for connections to keep alive
+    net.ipv4.tcp_keepalive_time = 300
+    net.ipv4.tcp_keepalive_probes = 5
+    net.ipv4.tcp_keepalive_intvl = 15
+
+    # reduce TIME_WAIT from the 120s default
+    net.netfilter.nf_conntrack_tcp_timeout_time_wait = 30
+
+    # Enable Spoof protection (reverse-path filter)
+    #net.ipv4.conf.default.rp_filter=1
+    #net.ipv4.conf.all.rp_filter=1
+
+    # Enable TCP/IP SYN cookies
+    net.ipv4.tcp_syncookies=1
+
+    # Make sure no one can alter the routing tables
+    net.ipv4.conf.all.accept_redirects = 0
+    net.ipv4.conf.default.accept_redirects = 0
+    net.ipv4.conf.all.secure_redirects = 0
+    net.ipv4.conf.default.secure_redirects = 0
+
+    # Uncomment the next line to enable packet forwarding for IPv4
+    net.ipv4.ip_forward=1
+
+    # Do not send ICMP redirects (we are not a router)
+    net.ipv4.conf.all.send_redirects = 1
+    net.ipv4.conf.default.send_redirects = 1
+
+    # Turn on execshild
+    #kernel.exec-shield = 1
+    kernel.randomize_va_space = 1
+
+    # Log Martian Packets
+    net.ipv4.conf.all.log_martians = 1
+
+    # Disable IPv6
+    net.ipv6.conf.all.disable_ipv6 = 1
+    net.ipv6.conf.default.disable_ipv6 = 1
+    net.ipv6.conf.lo.disable_ipv6 = 1
+
+    # Default Socket Receive Buffer
+    net.core.rmem_default = 31457280
+
+    # Maximum Socket Receive Buffer
+    net.core.rmem_max = 12582912
+
+    # Default Socket Send Buffer
+    net.core.wmem_default = 31457280
+
+    # Maximum Socket Send Buffer
+    net.core.wmem_max = 12582912
+
+    # Increase number of incoming connections
+    net.core.somaxconn = 65535
+
+    # Increase number of incoming connections backlog
+    net.core.netdev_max_backlog = 65536
+
+    # Increase the maximum amount of option memory buffers
+    net.core.optmem_max = 25165824
+
+    # Increase the maximum total buffer-space allocatable
+    # This is measured in units of pages (4096 bytes)
+    net.ipv4.tcp_mem = 65536 131072 262144
+    net.ipv4.udp_mem = 65536 131072 262144
+
+    # Increase the read-buffer space allocatable
+    net.ipv4.tcp_rmem = 8192 87380 16777216
+    net.ipv4.udp_rmem_min = 16384
+
+    # Increase the write-buffer-space allocatable
+    net.ipv4.tcp_wmem = 8192 65536 16777216
+    net.ipv4.udp_wmem_min = 16384
+
+    # Increase the tcp-time-wait buckets pool size to prevent simple DOS attacks
+    net.ipv4.tcp_max_tw_buckets = 1440000
+    net.ipv4.tcp_tw_recycle = 1
+    net.ipv4.tcp_tw_reuse = 1
+
+    # Increase size of file handles and inode cache
+    fs.file-max = 2097152
+
+    vm.overcommit_memory = 1
+
+    # Do less swapping
+    vm.swappiness = 0
+    vm.dirty_ratio = 60
+    vm.dirty_background_ratio = 2
+    vm.vfs_cache_pressure=50
+
+    # Fix network WAN failover kernel cache problems
+    # Just be careful to not make this too long – you can run out of memory. On a large site, use with care...
+    net.ipv4.ipfrag_secret_interval=14400
+    net.ipv4.route.gc_elasticity=80
+
+    #fs.inotify.max_user_watches=16384
+    fs.inotify.max_user_watches =  1000000
+    fs.inotify.max_queued_events = 1000000
+
+
 Install required software to begin with:
 
     su -i
