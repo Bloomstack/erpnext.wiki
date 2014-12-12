@@ -15,13 +15,12 @@ tar xvf [FILES BACKUP.tar]
 
 ### Version 4 (Frappe Bench)
 
-* Go to the `sites` folder
-* Start virtualenv (if reqd)
+* Go to the `frappe-bench` folder
 * Run the following `frappe` commands (to restore db and run latest)
 * Note: You can also restore using `mysql`
 ```
-frappe --restore DBNAME SQLFILE
-frappe [SITENAME] --latest
+bench frappe --restore DBNAME SQLFILE
+bench frappe [SITENAME] --latest
 ```
 
 * Restore Files
