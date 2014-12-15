@@ -4,7 +4,41 @@ After getting the tree, the major hurdle was to assign different properties (lik
 
 Hence, we decided to hand-over the task to the communities. Actually we realized that it is the perfect way of working for such cases. You have better knowledge for your country-specific charts and proficiency in your native language.
 
-Guidelines for contribution:
+# Guidelines for contribution:
+
+## JSON File Structure
+
+`{`
+    `"country_code": "in",`
+    `"name": "Indian Chart of Accounts",`
+	`"is_active": "Yes",`
+    `"tree": {`
+        `"Assets": {`
+            `"Current Assets": {`
+                `"Accounts Receivable": {`
+                    `"Debtors": {`
+                        `"account_type": "Receivable"`
+                    `}`
+                `},`
+                `"Inventories": {`
+	                `"account_type": "Stock",`
+					`"group_or_ledger": "Group"`
+                `}`
+            `},`
+			`"root_type": "Asset"`
+        `},`
+        `"Liabilities": {`
+			`"root_type": "Liability"`
+        `},`
+        `"Expense": {`
+			`"root_type": "Expense"`
+        `},`
+        `"Income": {`
+			`"root_type": "Income"`
+        `}`
+    `}`
+`}`
+
 
 
 
