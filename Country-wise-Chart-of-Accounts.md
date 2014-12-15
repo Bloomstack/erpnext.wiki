@@ -1,10 +1,10 @@
 The country-wise chart-of-accounts are bootstrapped from a popular open source erp `odoo` (formerly epenerp). In odoo, the charts were in xml or csv file format. But the major problem was, the charts were not visible in tree structure. We have converted them into json format, for better readability and to view them in tree structure.
 
-## File Location
+### File Location
 
 https://github.com/frappe/erpnext/tree/v5.0/erpnext/accounts/doctype/account/chart_of_accounts/
 
-## JSON File Structure
+### JSON File Structure
 
 	{
 	    "country_code": "in",
@@ -56,7 +56,7 @@ After getting the tree, the major hurdle was to assign different properties (lik
 
 Hence, we decided to hand-over the task to the communities. Actually we realized that it is the perfect way of working for such cases. You have better knowledge for your country-specific charts and proficiency in your native language.
 
-# Guidelines for contribution:
+## Guidelines for contribution:
 
 Please go to the above link and find the file for your country's chart of accounts. You can help us to assign diffrent kind of properties for the accounts. 
 1. If you are a developer, you can directly make the changes in json and send pull request.
@@ -66,7 +66,7 @@ Please go to the above link and find the file for your country's chart of accoun
 		"property_2": "value2"
 	}
 
-## Properties
+### Properties
 
 + **root_type:** Asset, Liability, Expense, Income, Equity
 	
