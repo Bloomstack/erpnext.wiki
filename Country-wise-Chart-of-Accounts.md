@@ -1,4 +1,4 @@
-The country-wise chart-of-accounts has been bootstrapped from a popular open source erp `odoo` (formerly epenerp). In odoo, the charts were in xml or csv file format. But the major problem was, the charts were not visible in tree structure. We have converted them into json format, for better readability and to view them in tree structure.
+The country-wise chart-of-accounts has been bootstrapped from a popular open source erp `odoo` (formerly openerp). In odoo, the charts were in xml or csv file format. But the major problem was, the charts were not visible in tree structure. We have converted them into json format, for better readability and to view them in tree structure.
 
 ### File Location
 
@@ -58,12 +58,12 @@ Hence, we decided to hand-over the task to the communities. Actually we realized
 
 ## Guidelines for contribution:
 
-Please go to the above link and find the file for your country's chart of accounts. You can help us to assign diffrent kind of properties for the accounts. 
+Please go to the above link and find the file for your country's chart of accounts. You can help us to assign different kind of properties for the accounts. 
 
 1. If you are a developer, you can directly make the changes in json and send pull request.
 2. If you are non-developer, you can mail us the changes at developers@erpnext.com in below format:
 
-	"account_name": {
+>	"account_name": {
 		"property_1": "value1",
 		"property_2": "value2"
 	}
@@ -75,8 +75,8 @@ Please go to the above link and find the file for your country's chart of accoun
 	It is applicable only for root account groups and is mandatory for all roots.
 + **account_type:**: Receivable, Payable, Cost of Goods Sold, Stock, Bank, Cash
 
-	It is used to identify the type of a account. For example, the group under which warehouse account will be created, should be assgned as "Stock"
+	It is used to identify the type of a account. For example, the group under which warehouse account will be created, should be assigned as "Stock"
 + **group_or_ledger:** Group, Ledger
 
-	Used to identify a ccount is a group or ledger (leaf node). Assign `Group` if there are no child for a account but it's a group. For example, "Bank Accounts" in the above chart.
+	Used to identify account is a group or ledger (leaf node). Assign `Group` if there are no child for a account but it's a group. For example, "Bank Accounts" in the above chart.
 
