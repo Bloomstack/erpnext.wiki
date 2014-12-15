@@ -6,9 +6,9 @@ Hence, we decided to hand-over the task to the communities. Actually we realized
 
 # Guidelines for contribution:
 
-## File Path
+## File Location
 
->https://github.com/frappe/erpnext/tree/v5.0/erpnext/accounts/doctype/account/chart_of_accounts
+https://github.com/frappe/erpnext/tree/v5.0/erpnext/accounts/doctype/account/chart_of_accounts/
 
 ## JSON File Structure
 
@@ -43,8 +43,11 @@ Hence, we decided to hand-over the task to the communities. Actually we realized
 	    }
 	}
 
+## Properties
 
-
+1. **root_type:** `Asset, Liability, Expense, Income, Equity`
+2. **account_type:**: `Bank, Cash, Tax, Chargeable, Warehouse, Receivable, Payable, Equity, Fixed Asset, Cost of Goods Sold, Expense Account, Income Account, Stock Received But Not Billed, Expenses Included In Valuation, Stock Adjustment, Stock`
+3. **group_or_ledger:** `Group, Ledger`
 
 
 
