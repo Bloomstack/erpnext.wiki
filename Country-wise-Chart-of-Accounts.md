@@ -6,6 +6,10 @@ Hence, we decided to hand-over the task to the communities. Actually we realized
 
 # Guidelines for contribution:
 
+## File Path
+
+>https://github.com/frappe/erpnext/tree/v5.0/erpnext/accounts/doctype/account/chart_of_accounts
+
 ## JSON File Structure
 
 	{
@@ -43,5 +47,5 @@ Hence, we decided to hand-over the task to the communities. Actually we realized
 
 
 
-`https://github.com/frappe/erpnext/tree/v5.0/erpnext/accounts/doctype/account/chart_of_accounts`
+
 
