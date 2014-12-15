@@ -61,7 +61,7 @@ Hence, we decided to hand-over the task to the communities. Actually we realized
 Please go to the above link and find the file for your country's chart of accounts. You can help us to assign diffrent kind of properties for the accounts. 
 
 1. If you are a developer, you can directly make the changes in json and send pull request.
-2. If you are non-developer, you can mail us at developers@erpnext.com the changes in below format:
+2. If you are non-developer, you can mail us the changes at developers@erpnext.com in below format:
 	"account_name": {
 		"property_1": "value1",
 		"property_2": "value2"
