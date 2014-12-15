@@ -63,10 +63,7 @@ Please go to the above link and find the file for your country's chart of accoun
 1. If you are a developer, you can directly make the changes in json and send pull request.
 2. If you are non-developer, you can mail us the changes at developers@erpnext.com in below format:
 
->	"account_name": {
-		"property_1": "value1",
-		"property_2": "value2"
-	}
+	`"account_name": { "property_1": "value1", "property_2": "value2" }`
 
 ### Properties
 
