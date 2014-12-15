@@ -8,36 +8,36 @@ Hence, we decided to hand-over the task to the communities. Actually we realized
 
 ## JSON File Structure
 
-`{`
-    `"country_code": "in",`
-    `"name": "Indian Chart of Accounts",`
-	`"is_active": "Yes",`
-    `"tree": {`
-        `"Assets": {`
-            `"Current Assets": {`
-                `"Accounts Receivable": {`
-                    `"Debtors": {`
-                        `"account_type": "Receivable"`
-                    `}`
-                `},`
-                `"Inventories": {`
-	                `"account_type": "Stock",`
-					`"group_or_ledger": "Group"`
-                `}`
-            `},`
-			`"root_type": "Asset"`
-        `},`
-        `"Liabilities": {`
-			`"root_type": "Liability"`
-        `},`
-        `"Expense": {`
-			`"root_type": "Expense"`
-        `},`
-        `"Income": {`
-			`"root_type": "Income"`
-        `}`
-    `}`
-`}`
+	{
+	    "country_code": "in",
+	    "name": "Indian Chart of Accounts",
+		"is_active": "Yes",
+	    "tree": {
+	        "Assets": {
+	            "Current Assets": {
+	                "Accounts Receivable": {
+	                    "Debtors": {
+	                        "account_type": "Receivable"
+	                    }
+	                },
+	                "Inventories": {
+		                "account_type": "Stock",
+						"group_or_ledger": "Group"
+	                }
+	            },
+				"root_type": "Asset"
+	        },
+	        "Liabilities": {
+				"root_type": "Liability"
+	        },
+	        "Expense": {
+				"root_type": "Expense"
+	        },
+	        "Income": {
+				"root_type": "Income"
+	        }
+	    }
+	}
 
 
 
