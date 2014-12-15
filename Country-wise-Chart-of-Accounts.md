@@ -1,4 +1,4 @@
-The country-wise chart-of-accounts are bootstrapped from a popular open source erp `odoo` (formerly epenerp). In odoo, the charts were in xml or csv file format. But the major problem was, the charts were not visible in tree structure. We have converted them into json format, for better readability and to view them in tree structure.
+The country-wise chart-of-accounts has been bootstrapped from a popular open source erp `odoo` (formerly epenerp). In odoo, the charts were in xml or csv file format. But the major problem was, the charts were not visible in tree structure. We have converted them into json format, for better readability and to view them in tree structure.
 
 ### File Location
 
