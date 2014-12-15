@@ -69,6 +69,7 @@ Please go to the above link and find the file for your country's chart of accoun
 ## Properties
 
 1. **root_type:** `Asset, Liability, Expense, Income, Equity`
+
 	It is applicable only for root account groups and is mandatory for all roots.
 2. **account_type:**: `Receivable, Payable, Cost of Goods Sold, Stock, Bank, Cash`
 	It is used to identify the type of a account. For example, the group under which warehouse account will be created, should be assgned as "Stock"
