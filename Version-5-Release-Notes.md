@@ -74,3 +74,8 @@
 - Inclusive Tax
 - Discount amount
 - Discount amount on both net total and grand total
+
+### Stock Reconciliation
+
+- Item table
+- Direct upload and download in the table
