@@ -1,0 +1,70 @@
+## Version 5 Release Notes
+
+### Fresh New Look
+
+- Cleaner lines
+- Simpler Menus
+- Indicators
+
+### Item Variants
+
+- Templates and Variants
+- Item Attributes
+- Automatic updation of variants
+
+### Print Format Builder
+
+- Drag and Drop
+- Edit standard template
+- Embed custom HTML, Templating
+- Select grid columns
+
+### Multiple Root Chart of Accounts
+
+- Default Chart of accounts for different countries
+
+### Capacity Planning
+
+- Operations in Production Order
+- Workstation hours and holidays
+- Automatic Creation of Time Logs on Workstations
+- Simplified Stock Entry
+
+### Sharing
+
+- Share documents
+- Easy to set permission rules
+
+### Starring
+
+- Star documents
+
+### EMail Account
+
+- Multiple incoming and out going Email Accounts
+
+### Reply via email
+
+- Capture replies from customers, contacts in the timeline via (reply to)
+- EMail notifications for all participants
+
+### Document Timeline
+
+- Integrated view of document communication and history
+
+### Renaming and re-organizing
+
+- New Module CRM
+- Ticket to Issue
+- Customer Issue to Warranty Claim
+- Cleaner Stock Reconciliation
+- New Stock Entry
+- Renaming of child table fields
+
+### Multi-currency
+
+- Better calculations in multi currency
+
+### Improved Translations
+
+- Thanks to the community!
