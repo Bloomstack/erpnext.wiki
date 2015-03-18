@@ -79,3 +79,7 @@
 
 - Item table
 - Direct upload and download in the table
+
+### Party Model
+
+- No more individual accounting ledger for each customer and supplier
