@@ -8,15 +8,36 @@
 
 ### Item Variants
 
-Item Variants feature allows you to define multiple variants of a main item.
+Item Variants feature allows you to auto-generate unique item for the each variant of a main item.
 
 ####Scenario:
 
-A type of shirt is available in two sizes and three colours. Item Variants feature in ERPNext allows you to generate unique Item Code for each variant, i.e. Shirt-Size-Colour.
+A design of t-shirt is available in two sizes and two colours.
+
+<table>
+<tr>
+<td>Item Code of Template Item </td> 
+<td>T-Shirt-001</td>
+</tr>
+<tr>
+<td>Colours</td>
+<td>Blue (BL) and White (WT)<td>
+</tr>
+<tr>
+<td>Sizes : Small (SM), Medium (MD)</td>
+</tr>
+</table>
+
+Items generated for the Variant Items will be:
+
+T-Shirt-001-BL-SM
+T-Shirt-001-BL-MD
+T-Shirt-001-WT-SM
+T-Shirt-001-WT-MD
 
 - Templates and Variants
 
-To create variant items, you should first define a template Item. In the template item, all the possible variants will be listed. Based on the variants defined in the Template Item, unique Item Code will be generated for each item variant.
+To create variant items, you should first define a Template Item. In the template item, all possible variants will be listed. Based on the variants defined in the Template Item, unique Item Code will be generated for each item variant.
 
 <video>
 
