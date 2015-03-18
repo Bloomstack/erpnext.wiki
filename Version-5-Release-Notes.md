@@ -17,7 +17,7 @@ A design of t-shirt is available in two sizes and two colours.
 <table>
 <tr>
 <td>Template Item </td> 
-<td>T-Shirt/td>
+<td>T-Shirt</td>
 </tr>
 <tr>
 <td>Colours</td>
