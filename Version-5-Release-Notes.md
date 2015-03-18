@@ -33,7 +33,7 @@ A design of t-shirt is available in two sizes and two colours.
 
 To create variant items, you should first define a Template Item. In the template item, all possible variants will be listed. Based on the variants defined in the Template Item, unique Item will be generated for each item variant.
 
-<video>
+![Item Variants Licecap]()
 
 - Item Attributes
 
@@ -43,11 +43,9 @@ Stock > Setup > Item Attributes
 
 Item Attribute master for Size and Colour will be auto-created. Let's take an example of Size to learn how Item Attribute function.
 
-In the attribute master, you can define various variants, different sizes in that case. You should also define abbreviation for each variant. It will be used for defining an Item Code for a Variant Item.
-
 ![Item Attribute Variant]()
 
-Considering a scenario, Item Code generated for the variant will be as follows.
+Considering a scenario, Item Codes generated for the variant items will be:
 
 `T-Shirt-001-BL-SM
 T-Shirt-001-BL-MD
@@ -62,7 +60,7 @@ On updating template item, respective variants item will be auto-updated.
 
 ![Licecap]()
 
-For example, Item Price record create for the Template Item will be applicable for all the Variant Items.
+Item Price record created for the Template Item will be applicable for all the Variant Items.
 
 In the sales and purchase transactions, only variant items will be selectable. But on the website, only template item will be published. Customer will find option to define value for the attributes. Based on their selection, variant item will be updated in the sales transaction.
 
