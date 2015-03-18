@@ -21,7 +21,7 @@ A design of t-shirt is available in two sizes and two colours.
 </tr>
 <tr>
 <td>Colours</td>
-<td>Blue (BL) and White (WT)<td>
+<td>Blue (BL) and White (WT)</td>
 </tr>
 <tr>
 <td>Sizes</td> 
@@ -31,10 +31,10 @@ A design of t-shirt is available in two sizes and two colours.
 
 Items generated for the Variant Items will be:
 
-T-Shirt-001-BL-SM
-T-Shirt-001-BL-MD
-T-Shirt-001-WT-SM
-T-Shirt-001-WT-MD
+`T-Shirt-001-BL-SM<br>
+T-Shirt-001-BL-MD<br>
+T-Shirt-001-WT-SM<br>
+T-Shirt-001-WT-MD`
 
 - Templates and Variants
 
