@@ -47,10 +47,10 @@ Item Attribute master for Size and Colour will be auto-created. Let's take an ex
 
 Considering a scenario, Item Codes generated for the variant items will be:
 
-`T-Shirt-001-BL-SM  
-T-Shirt-001-BL-MD  
-T-Shirt-001-WT-SM  
-T-Shirt-001-WT-MD`
+   T-Shirt-001-BL-SM  
+   T-Shirt-001-BL-MD  
+   T-Shirt-001-WT-SM  
+   T-Shirt-001-WT-MD
 
 In the Attribute master, you can also set preference following which Item Code for the variant items will be generated.
 
