@@ -68,3 +68,9 @@
 ### Improved Translations
 
 - Thanks to the community!
+
+### Buying cycle enhancement
+
+- Inclusive Tax
+- Discount amount
+- Discount amount on both net total and grand total
