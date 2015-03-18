@@ -8,7 +8,7 @@
 
 ### Item Variants
 
-Item Variants feature allows you to auto-generate unique item for the each variant of a main item.
+Item Variants feature allows you to auto-generate unique item for the each variant of a template item.
 
 ####Scenario:
 
@@ -16,8 +16,8 @@ A design of t-shirt is available in two sizes and two colours.
 
 <table>
 <tr>
-<td>Item Code of Template Item </td> 
-<td>T-Shirt-001</td>
+<td>Template Item </td> 
+<td>T-Shirt/td>
 </tr>
 <tr>
 <td>Colours</td>
