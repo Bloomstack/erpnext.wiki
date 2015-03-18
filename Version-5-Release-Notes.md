@@ -24,7 +24,8 @@ A design of t-shirt is available in two sizes and two colours.
 <td>Blue (BL) and White (WT)<td>
 </tr>
 <tr>
-<td>Sizes : Small (SM), Medium (MD)</td>
+<td>Sizes</td> 
+<td>Small (SM), Medium (MD)</td>
 </tr>
 </table>
 
