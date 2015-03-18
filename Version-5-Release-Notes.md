@@ -16,11 +16,24 @@ A type of shirt is available in two sizes and three colours. Item Variants featu
 
 - Templates and Variants
 
-To be able o create Variant items, you should first create a template Item, and define all the possible varaints in it. Based on the variants defined in the Template Item, unique Item Code will be created for each variant.
+To create variant items, you should first define a template Item. In the template item, all the possible variants will be listed. Based on the variants defined in the Template Item, unique Item Code will be generated for each item variant.
 
 <video>
 
 - Item Attributes
+
+Item Attributes is the master where you can attributes based on which Item Variants will be generated. To setup Item Attributes master, go to:
+
+Stock > Setup > Item Attributes
+
+Item Attribute master for Size and Colour will be auto-created. Let's take an example of Size to learn how Item Attribute function.
+
+In the attribute master, you can define various variants, different sizes in that case, and define abbreviation for each variant. You should also define abbreviation for each variant. It will be required for defining an Item Code for a Variant Item.
+
+![Item Attribute Variant]()
+
+In the template item, you will select Attribute (Size) and value of Attribute (Small, Medium etc.). Based on the value
+
 - Automatic updation of variants
 
 ### Print Format Builder
