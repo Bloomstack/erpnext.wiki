@@ -25,7 +25,7 @@ A design of t-shirt is available in two sizes and two colours.
 </tr>
 <tr>
 <td>Sizes</td> 
-<td>Small (SM), Medium (MD)</td>
+<td>Small (SM) and Medium (MD)</td>
 </tr>
 </table>
 
