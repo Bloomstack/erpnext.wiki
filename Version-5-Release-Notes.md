@@ -33,7 +33,7 @@ A design of t-shirt is available in two sizes and two colours.
 
 To create variant items, you should first define a Template Item. In the template item, all possible variants will be listed. Based on the variants defined in the Template Item, unique Item will be generated for each item variant.
 
-![Item Variants Licecap](http://i.imgur.com/E9peS5G.gif)
+![Item Variants Licecap](http://i.imgur.com/TgzMASe.gif)
 
 - Item Attributes
 
