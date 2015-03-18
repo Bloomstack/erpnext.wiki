@@ -58,7 +58,7 @@ In the Attribute master, you can also set preference following which Item Code f
 
 On updating template item, respective variants item will be auto-updated. 
 
-![Licecap]()
+![Template to Variant Update](http://i.imgur.com/GmNhGII.gif)
 
 Item Price record created for the Template Item will be applicable for all the Variant Items.
 
