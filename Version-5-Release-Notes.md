@@ -44,6 +44,10 @@ In the Attribute master, you can also set preference following which Item Code f
 
 - Automatic updation of variants
 
+On updating template item, respective variants item will be auto-updated. For example, Item Price record create for the Template Item will be applicable for all the Variant Items. Same way, updating value in any field of template item like Default Income Account, Cost Center, Max Discount etc. will update same value in the Item master of variants as well.
+
+In the sales and purchase transactions, only variant items will be selectable. But on the website, only template item will be published. Customer will find option to define value for the attributes. Based on their selection, variant item will be updated in the sales transaction.
+
 ### Print Format Builder
 
 - Drag and Drop
