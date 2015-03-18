@@ -32,7 +32,15 @@ In the attribute master, you can define various variants, different sizes in tha
 
 ![Item Attribute Variant]()
 
-In the template item, you will select Attribute (Size) and value of Attribute (Small, Medium etc.). Based on the value
+In the template item, you will select Attribute (Size) and value of Attribute (Small, Medium etc.). Item Code for the variant item will be generated in combination of:
+
+`Item Code of Template item - Abbreviation of Size Variant - Abbreviation of Colour Variant`
+
+For Example:
+
+Shirt0001-SM-BL where "Shirt0001" is Item code of template Item. "SM" is the abbreviation for Small size. And BL is the abbreviation of Blue colour.
+
+In the Attribute master, you can also set preference following which Item Code for the variant items will be generated.
 
 - Automatic updation of variants
 
