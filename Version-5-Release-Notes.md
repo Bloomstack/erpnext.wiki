@@ -29,13 +29,6 @@ A design of t-shirt is available in two sizes and two colours.
 </tr>
 </table>
 
-Items generated for the Variant Items will be:
-
-`T-Shirt-001-BL-SM
-T-Shirt-001-BL-MD
-T-Shirt-001-WT-SM
-T-Shirt-001-WT-MD`
-
 - Templates and Variants
 
 To create variant items, you should first define a Template Item. In the template item, all possible variants will be listed. Based on the variants defined in the Template Item, unique Item will be generated for each item variant.
@@ -54,13 +47,12 @@ In the attribute master, you can define various variants, different sizes in tha
 
 ![Item Attribute Variant]()
 
-In the template item, you will select Attribute (Size) and value of Attribute (Small, Medium etc.). Item Code for the variant item will be generated in combination of:
+Considering a scenario, Item Code generated for the variant will be as follows.
 
-`Item Code of Template item - Abbreviation of Size Variant - Abbreviation of Colour Variant`
-
-For Example:
-
-Shirt0001-SM-BL where "Shirt0001" is Item code of template Item. "SM" is the abbreviation for Small size. And BL is the abbreviation of Blue colour.
+`T-Shirt-001-BL-SM
+T-Shirt-001-BL-MD
+T-Shirt-001-WT-SM
+T-Shirt-001-WT-MD`
 
 In the Attribute master, you can also set preference following which Item Code for the variant items will be generated.
 
