@@ -88,7 +88,15 @@ For documents which has child table, like Item table in the Sales Order, you sim
 
 ### Multiple Root Chart of Accounts
 
+Each country has unique accounting system, and a Chart of Account master to comply to it. ERPNext will be offering a preset Chart of Account based company's country.
+
+In the Chart of Account master, root account, sub-ledgers and ledgers will be as per countries standards. [You can welcome to contribute Chart of Account of your country more robust](https://discuss.frappe.io/t/help-needed-country-wise-chart-of-accounts/4154).
+
 - Default Chart of accounts for different countries
+
+Following is the Chart of Account for an American company. The listed root accounts were defined based on the country selection at the time of account setup.
+
+![Country wise COA](http://imgur.com/MmWMT8V)
 
 ### Capacity Planning
 
