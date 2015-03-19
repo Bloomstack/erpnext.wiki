@@ -66,10 +66,25 @@ In the sales and purchase transactions, only variant items will be selectable. B
 
 ### Print Format Builder
 
+Print Format builder is a tool to create custom print formats in ERPNext, with any coding required. You can add fields in the print format by just drag and drop. Also you can define section, and columns breaks under each section. To create new Print Format, go to:
+
+    `Setup >> Printing and Branding >> Print Format`
+
 - Drag and Drop
-- Edit standard template
+
+![Drag and Drop](http://i.imgur.com/hz8IRDS.gif)
+
 - Embed custom HTML, Templating
+
+You can also insert Custom HTML in the print format generated form Print Format Builder Tool.
+
+![Custom HTML]()
+
 - Select grid columns
+
+For documents which has child table, like Item table in the Sales Order, you simply need to check columns/fields of the item table which will be shown in the print format.
+
+![Print Format Item](https://imgur.com/KT1TPMg)
 
 ### Multiple Root Chart of Accounts
 
