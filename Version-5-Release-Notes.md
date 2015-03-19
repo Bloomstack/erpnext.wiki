@@ -84,7 +84,7 @@ You can also insert Custom HTML in the print format generated form Print Format 
 
 For documents which has child table, like Item table in the Sales Order, you simply need to check columns/fields of the item table which will be shown in the print format.
 
-![Print Format Item](https://imgur.com/KT1TPMg)
+![Print Format Item](http://i.imgur.com/KT1TPMg.gif)
 
 ### Multiple Root Chart of Accounts
 
