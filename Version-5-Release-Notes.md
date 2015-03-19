@@ -96,7 +96,7 @@ In the Chart of Account master, root account, sub-ledgers and ledgers will be as
 
 Following is the Chart of Account for an American company. The listed root accounts were defined based on the country selection at the time of account setup.
 
-![Country wise COA](http://imgur.com/MmWMT8V)
+![Country wise COA](http://i.imgur.com/MmWMT8V.png)
 
 ### Capacity Planning
 
