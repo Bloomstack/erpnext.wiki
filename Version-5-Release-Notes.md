@@ -158,3 +158,8 @@ Following is the Chart of Account for an American company. The listed root accou
 ### Party Model
 
 - No more individual accounting ledger for each customer and supplier
+
+### Updates to Project Module
+
+- Milestone is now task
+- East entry table for tasks in project
