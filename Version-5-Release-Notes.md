@@ -170,7 +170,7 @@ List view of documents will allow starring each document. You can also filter li
 
 ### Email Account
 
-Email Accounts feature allows you to pull emails from specific email is, and have it appended in the specific in the specific form in the ERPNext. In the earlier version, this feature was restricted only for the few documents, like Lead and Support Ticket. In this version, you can add as many incoming and outgoing email accounts as needed.
+Email Accounts feature allows you to pull emails from specific email id, and have it appended in the specific in the specific form in the ERPNext. In the earlier version, this feature was restricted only for the few documents, like Lead and Support Ticket. In this version, you can add as many incoming and outgoing email accounts as needed, and have it appended in the form you prefer.
 
 Let's consider an example to learn how Email Accounts work. I need all the emails received on john.smith@example.com to be pulled in ERPNext, and appended to Contact master. Following is how Email Account should be setup to achieved this.
 
@@ -185,14 +185,38 @@ For each Email Account, you can mention income and outgoing email gateway, Email
 
 ### Document Timeline
 
+Each document will have a Timeline. It will list events as it happened over a specific document. Timeline will capture events like creation, approval of document, to whom it was email, replies from the party, comments and lot more.
+
+![Timeline]()
+
 - Integrated view of document communication and history
 
 ### Renaming and re-organizing
 
+This upgrade includes lots of form renaming and re-organizing of fields within a form.
+
 - New Module CRM
+
+Considering a familiarity among the audience about customer relationship management application, we have introduced a new module called CRM. This module will cover all the master and few forms from the Selling module.
+
 - Ticket to Issue
+
+Support Ticket form in the Support module will now be called "Issue".
+
 - Customer Issue to Warranty Claim
+
+Earlier Customer Issue and Support Tickets functioned almost the same way. We have renamed Customer Issue to Warranty Claim form. We believe this title suits more with functionalities offered in the Warranty Claim/Customer Issue.
+
 - Cleaner Stock Reconciliation
+
+In the previous version, item's stock and valuation details could only be imported from spreadsheet file. In the upgraded version, you will be able to select item, and enter its Qty and Rate details in the New Stock Reconciliation Form itself.
+
+![Stock Reconciliation]
+
+Also, it will allow user to select all the items in the specific Warehouse in the New Stock Reconciliation, and update quantity and value details in the form itself.
+
+![Stock Reconciliation items]
+
 - New Stock Entry
 - Renaming of child table fields
 
