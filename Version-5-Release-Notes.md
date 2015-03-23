@@ -223,7 +223,13 @@ Also, it will allow user to select all the items in the specific Warehouse in th
 
 ### Multi-currency
 
+When creating transaction in the parties currency, you will have much better separation in terms of:
 
+1. Itemwise total in party currency and your currency
+2. Item Rate (inclusive tax and Discount amount), and Item Net Rate (exclusive tax and Discount Amount)
+3. Item Amount and Net Amount
+3. Total: Before Discount Amount and tax inclusive
+4. Net Total: After Discount Amount and tax exclusive
 
 - Better calculations in multi currency
 
