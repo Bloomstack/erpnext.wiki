@@ -164,7 +164,9 @@ When share document with any other users, you will be able to specify following 
 
 ### Starring
 
-- Star documents
+List view of documents will allow starring each document. You can also filter list view on starred documents.
+
+![Starring](http://i.imgur.com/7U8SmUP.gif)
 
 ### EMail Account
 
