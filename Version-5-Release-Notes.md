@@ -100,11 +100,11 @@ Following is the Chart of Account for a company in the USA. It has six root acco
 
 ### Capacity Planning
 
-Capacity Planning feature in the Manufacturing module allows you to track and allocate production job on each Work Station.
+Capacity Planning feature in the Manufacturing module allows you to track and allocate production job on each Workstation.
 
 - Operations in Production Order
 
-Bill of Material has Operations and Work Stations listed in it. When Production Order is created, Operations details will also be fetched from BOM of manufacturing Item.
+Bill of Material has Operations and Workstations listed in it. When Production Order is created, Operations details will also be fetched from BOM of manufacturing Item.
 
 ![Operations in Production Order]()
 
@@ -112,7 +112,7 @@ Operations details in the Production Order will allow you to:
 
 ####Work Station Allocation:
 
-Define specific Work Stations for each Operation at which production will take place. With this, system will be able to queue production jobs for each Work Station.
+Define specific Workstations for each Operation at which production will take place. With this, system will be able to queue production jobs for each Workstation.
 
 ![Workstations in Operations]()
 
@@ -124,7 +124,7 @@ To drive actual operations cost, user will be able to update actual time spent. 
 
 - Workstation hours and holidays
 
-You will be able to define working hours and holiday for each Work Stations. This will be taken into account while allocating production job at the Work Station.
+You will be able to define working hours and holiday for each Workstations. This will be taken into account while allocating production job at the Work Station.
 
 ![Workstation working hours]()
 
