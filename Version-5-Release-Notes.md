@@ -129,7 +129,20 @@ You will be able to define working hours and holiday for each Work Stations. Thi
 ![Workstation working hours]()
 
 - Automatic Creation of Time Logs on Workstations
+
+On Submission of Production Order, Time Logs will be automatically created for each operation. User will be able to update actual start and end time in that Time Log.
+
+![Time Log against Production Order]()
+
 - Simplified Stock Entry
+
+Stock Entry has new Purposes being introduce called "Material Transfer against Manufacturing". This will help user separate normal Material Transfer entry from Material Transfer against Manufacturing.
+
+![Stock Entry Purpose]()
+
+BOM details section has been moved about the Item table. Earlier this section was located below item table which disturbed the sequence of field, and needed extra scrolling. BOM Details section will be visible only when "From BOM" field is checked.
+
+![Stock Entry]()
 
 ### Sharing
 
