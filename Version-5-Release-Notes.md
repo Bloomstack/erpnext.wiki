@@ -94,7 +94,7 @@ In the Chart of Account master, root account, sub-ledgers and ledgers will be as
 
 - Default Chart of accounts for different countries
 
-Following is the Chart of Account for an American company. The listed root accounts were defined based on the country selection at the time of account setup.
+Following is the Chart of Account for a company in the USA. It has six root account, unlike other countries chart of Account where it only four.
 
 ![Country wise COA](http://i.imgur.com/MmWMT8V.png)
 
