@@ -136,18 +136,31 @@ On Submission of Production Order, Time Logs will be automatically created for e
 
 - Simplified Stock Entry
 
-Stock Entry has new Purposes being introduce called "Material Transfer against Manufacturing". This will help user separate normal Material Transfer entry from Material Transfer against Manufacturing.
+Stock Entry has new Purposes being introduce called "Material Transfer against Manufacturing". This will help user separate normal Material Transfer entry and Material Transfer entry against Manufacturing.
 
 ![Stock Entry Purpose]()
 
-BOM details section has been moved about the Item table. Earlier this section was located below item table which disturbed the sequence of field, and needed extra scrolling. BOM Details section will be visible only when "From BOM" field is checked.
+BOM details section has been moved about the Item table. Earlier this section was located below item table which disturbed sequence in which data was entered in the manufacturing. This correction will offer fields in the better order, and require less scrolling.
 
 ![Stock Entry]()
 
 ### Sharing
 
+Share feature in ERPNext will allow one user to share specific document (any master or transaction) with another users. Once document is shared with any user, s(he) will be able to access it, even if doesn't have permission on that document.
+
 - Share documents
+
+![Share Documents]()
+
 - Easy to set permission rules
+
+When share document with any other users, you will be able to specify following permission on it.
+
+![share rules]()
+
+1. Read: This will only let user read that document, but not edit it.
+2. Write: This will allow user to edit values in the document.
+3. Share: This will allow user to share same document with other users as well.
 
 ### Starring
 
