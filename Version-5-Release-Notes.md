@@ -217,10 +217,13 @@ Also, it will allow user to select all the items in the specific Warehouse in th
 
 ![Stock Reconciliation items]
 
-- New Stock Entry
 - Renaming of child table fields
 
+(check with Nabin)
+
 ### Multi-currency
+
+
 
 - Better calculations in multi currency
 
