@@ -168,9 +168,15 @@ List view of documents will allow starring each document. You can also filter li
 
 ![Starring](http://i.imgur.com/7U8SmUP.gif)
 
-### EMail Account
+### Email Account
 
-- Multiple incoming and out going Email Accounts
+Email Accounts feature allows you to pull emails from specific email is, and have it appended in the specific in the specific form in the ERPNext. In the earlier version, this feature was restricted only for the few documents, like Lead and Support Ticket. In this version, you can add as many incoming and outgoing email accounts as needed.
+
+Let's consider an example to learn how Email Accounts work. I need all the emails received on john.smith@example.com to be pulled in ERPNext, and appended to Contact master. Following is how Email Account should be setup to achieved this.
+
+![Email Account]()
+
+For each Email Account, you can mention income and outgoing email gateway, Email Signature and Auto-reply.
 
 ### Reply via email
 
