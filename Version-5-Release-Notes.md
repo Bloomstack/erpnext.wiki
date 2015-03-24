@@ -8,7 +8,7 @@
 
 ### Item Variants
 
-Item Variants feature allows you to auto-generate unique item for the each variant of a template item.
+Item Variants feature allows you to auto-generate unique item code for the each variant of a template item.
 
 ####Scenario:
 
@@ -181,7 +181,14 @@ For each Email Account, you can mention income and outgoing email gateway, Email
 ### Reply via email
 
 - Capture replies from customers, contacts in the timeline via (reply to)
+
+Using Email Accounts feature, you can have messages received on an email appended into specific document of ERPNext. You will revert to that message from ERPNext itself. With this, you will have complete email thread managed in the ERPNext.
+
+![Sending email communication GIF]()
+
 - EMail notifications for all participants
+
+If email sender marked same emails to other people as well, your reply will also be sent to all the email id's in that thread.
 
 ### Document Timeline
 
