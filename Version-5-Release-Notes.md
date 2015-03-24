@@ -110,13 +110,13 @@ Bill of Material has Operations and Workstations listed in it. When Production O
 
 Operations details in the Production Order will allow you to:
 
-####Work Station Allocation:
+**Work Station Allocation:**
 
 Define specific Workstations for each Operation at which production will take place. With this, system will be able to queue production jobs for each Workstation.
 
 ![Workstations in Operations]()
 
-####Costing at each Operation:
+**Costing at each Operation:**
 
 To drive actual operations cost, user will be able to update actual time spent. Considering actual type spent and per hour rate for an operation, actual operating cost will be determined.
 
