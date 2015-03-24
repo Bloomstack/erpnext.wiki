@@ -100,33 +100,33 @@ Following is the Chart of Account for a company in the USA. It has six root acco
 
 ### Capacity Planning
 
-Capacity Planning feature in the Manufacturing module allows you to track and allocate production job on each Workstation.
+Capacity Planning feature will allow you to track and allocate production job on the specific Workstation. For a workstation, they will be able to see queue of production jobs which needs to be executed, and plan for the upcoming production jobs accordingly.
 
 - Operations in Production Order
 
-Bill of Material has Operations and Workstations listed in it. When Production Order is created, Operations details will also be fetched from BOM of manufacturing Item.
+Bill of Material has Operations and Workstations listed through which raw-material items are processed. When Production Order is created, Operations details will be fetched from BOM of the manufacturing Item.
 
-![Operations in Production Order]()
+![Operations in Production Order](http://i.imgur.com/0Q4pZOG.png)
 
 Operations details in the Production Order will allow you to:
 
 **Work Station Allocation:**
 
-Define specific Workstations for each Operation at which production will take place. With this, system will be able to queue production jobs for each Workstation.
+Define specific Workstation for each Operation. With this, system will be able to queue production jobs for that Workstation.
 
-![Workstations in Operations]()
+![Workstations in Operations](http://i.imgur.com/y9Q13L0.png)
 
 **Costing at each Operation:**
 
-To drive actual operations cost, user will be able to update actual time spent. Considering actual type spent and per hour rate for an operation, actual operating cost will be determined.
+To get actual operations cost, user should update actual time spent on each Workstation. To track actual time spent on the Workstation, user will be able to create Time Log against each operation.
 
 ![Operations Time Tracking]()
 
 - Workstation hours and holidays
 
-You will be able to define working hours and holiday for each Workstations. This will be taken into account while allocating production job at the Work Station.
+You will be able to define working hours and Holiday List for each Workstation. This will be taken into account while allocating production job at the Workstation.
 
-![Workstation working hours]()
+![Workstation working hours](http://i.imgur.com/huQhVKD.png)
 
 - Automatic Creation of Time Logs on Workstations
 
@@ -138,25 +138,21 @@ On Submission of Production Order, Time Logs will be automatically created for e
 
 Stock Entry has new Purposes being introduce called "Material Transfer against Manufacturing". This will help user separate normal Material Transfer entry and Material Transfer entry against Manufacturing.
 
-![Stock Entry Purpose]()
+![Stock Entry Purpose](http://i.imgur.com/xdYocfo.png)
 
-BOM details section has been moved about the Item table. Earlier this section was located below item table which disturbed sequence in which data was entered in the manufacturing. This correction will offer fields in the better order, and require less scrolling.
+BOM details section has been moved about the Item table for better navigation within Stock Entry form. This section's visibility will be based on Purpose selected in the Stock Entry.
 
-![Stock Entry]()
+![Stock Entry](http://i.imgur.com/N291MKe.gif)
 
 ### Sharing
 
 Share feature in ERPNext will allow one user to share specific document (any master or transaction) with another users. Once document is shared with any user, s(he) will be able to access it, even if doesn't have permission on that document.
 
-- Share documents
-
-![Share Documents]()
+![Share Documents](http://i.imgur.com/pMZ5DV6.png)
 
 - Easy to set permission rules
 
 When share document with any other users, you will be able to specify following permission on it.
-
-![share rules]()
 
 1. Read: This will only let user read that document, but not edit it.
 2. Write: This will allow user to edit values in the document.
@@ -174,9 +170,9 @@ Email Accounts feature allows you to pull emails from specific email id, and hav
 
 Let's consider an example to learn how Email Accounts work. I need all the emails received on john.smith@example.com to be pulled in ERPNext, and appended to Contact master. Following is how Email Account should be setup to achieved this.
 
-![Email Account]()
+![Email Account](http://i.imgur.com/nQvrDpL.png)
 
-For each Email Account, you can mention income and outgoing email gateway, Email Signature and Auto-reply.
+For each Email Account, you can mention incoming and outgoing email gateway, Email Signature and Auto-reply.
 
 ### Reply via email
 
