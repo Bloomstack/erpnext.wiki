@@ -201,7 +201,9 @@ Considering a familiarity among the audience about customer relationship managem
 
 ![CRM Module Home]()
 
-Earlier Selling module contained all the feature of CRM module, as well as core selling functionality. In this version, Lead and Opportunity forms has been taken out from Selling module, and placed under CRM module. Other masters like Customers, Address and Contact master will be share among both the modules.
+Earlier Selling module contained all the feature of CRM module as well. In this version, Lead and Opportunity forms has been taken out from Selling module, and placed under CRM module. Other masters like Customers, Address and Contact master will be share among both the modules.
+
+![CRM Module home page]()
 
 - Ticket to Issue
 
@@ -252,6 +254,8 @@ All of these totals (with and without tax and Discount) will be shown in the Cus
 - Thanks to the community!
 
 ### Buying cycle enhancement
+
+
 
 - Inclusive Tax
 - Discount amount
