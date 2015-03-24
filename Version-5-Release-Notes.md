@@ -272,6 +272,8 @@ Now you can apply Discount Amount on the Net Total as well as on Grand Total. Th
 
 ### Stock Reconciliation
 
+(covered under Renaming and Re-organizing)
+
 - Item table
 - Direct upload and download in the table
 
