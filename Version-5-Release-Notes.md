@@ -268,6 +268,8 @@ This will allow you to enter tax inclusive rate of an item, and have system back
 
 Now you can apply Discount Amount on the Net Total as well as on Grand Total. This feature too is available in the sales and purchase transactions.
 
+![Discount amount]()
+
 ### Stock Reconciliation
 
 - Item table
