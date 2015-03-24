@@ -281,13 +281,33 @@ Now you can apply Discount Amount on the Net Total as well as on Grand Total. Th
 
 The earlier version of ERPNext created unique accounting ledger for the each customer and supplier. This accounting ledger was used to maintain account balance, and track receivable from Customer, payable towards supplier, and advance payment entries to them. 
 
-In this version, as per the party model, separate accounting ledger will not be created for each Customer and Supplier. Instead a common accounting ledger will be used for all the customers. Same way, for the suppliers as well. After saving Customer or Supplier, you will find a table to specify default Receivable or Payable account.
+In this version, as per the party model, separate accounting ledger will not be created for each Customer and Supplier. Instead a common accounting ledger will be used for all the customers. Same way, for the suppliers as well. After saving Customer or Supplier, you will find a table to specify default Receivable or Payable account,  based on Company.
+
+![Customer Default Receivable]()
 
 Though there will be no separate accounting ledger, still you will continue to access all the reports which were earlier based on customer and supplier's account balance, like General Ledger, Account Receivable, Account Payable etc.
-
-- No more individual accounting ledger for each customer and supplier
 
 ### Updates to Project Module
 
 - Milestone is now task
-- East entry table for tasks in project
+
+In the earlier version, Project master was maintained in the following pattern.
+
+- Project 
+-- Milestones
+---- Task 1
+---- Task 2
+---- Task 3
+
+In this version, you will find that Projects will not have milestones. Milestones has been deprecated considering it was not utilised in project planning and reporting. Hence the current structure of the Projects will be:
+
+- Project
+--- Task 1
+--- Task 2
+--- Task 3
+
+- Easy entry table for tasks in project
+
+In the Project master, you will find Task table. This will allow you to add new Task for the Project, while still on the Project master. Also if will provide all the details about the Project, and its relative Tasks at one glance.
+
+![Project Task]() 
