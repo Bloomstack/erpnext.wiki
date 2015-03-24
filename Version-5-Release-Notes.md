@@ -197,11 +197,15 @@ This upgrade includes lots of form renaming and re-organizing of fields within a
 
 - New Module CRM
 
-Considering a familiarity among the audience about customer relationship management application, we have introduced a new module called CRM. This module will cover all the master and few forms from the Selling module.
+Considering a familiarity among the audience about customer relationship management application, we have added new CRM module. This module will have form and reports moved from the selling module only.
+
+![CRM Module Home]()
+
+Earlier Selling module contained all the feature of CRM module, as well as core selling functionality. In this version, Lead and Opportunity forms has been taken out from Selling module, and placed under CRM module. Other masters like Customers, Address and Contact master will be share among both the modules.
 
 - Ticket to Issue
 
-Support Ticket form in the Support module will now be called "Issue".
+Support Ticket form in the Support module will now be called Issue.
 
 - Customer Issue to Warranty Claim
 
