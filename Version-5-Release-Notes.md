@@ -10,7 +10,7 @@
 
 Item Variants feature allows you to auto-generate unique item code for the each variant of a template item.
 
-####Scenario:
+#### Scenario:
 
 A design of t-shirt is available in two sizes and two colours.
 
@@ -314,3 +314,7 @@ In this version, you will find that Projects will not have milestones. Milestone
 In the Project master, you will find Task table. This will allow you to add new Task for the Project, while still on the Project master. Also if will provide all the details about the Project, and its relative Tasks at one glance.
 
 ![Project Task]() 
+
+### Ability to Block Users from Modules
+
+Check in User, you can now check / uncheck modules you want to give access to. Standard permission rules on DocTypes will still apply
