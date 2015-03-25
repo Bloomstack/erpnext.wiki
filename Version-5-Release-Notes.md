@@ -302,18 +302,18 @@ Though there will be no separate accounting ledger, still you will continue to a
 
 In the earlier version, Project master was maintained in the following pattern.
 
-  - Project   
-  -- Milestones  
-  ---- Task 1  
-  ---- Task 2  
-  ---- Task 3  
+  -- Project   
+  ---- Milestones  
+  ------ Task 1  
+  ------ Task 2  
+  ------ Task 3  
 
 In this version, you will find that Projects will not have milestones. Milestones has been deprecated considering it was not utilised in project planning and reporting. Hence the current structure of the Projects will be:
 
-  - Project  
-  --- Task 1  
-  --- Task 2  
-  --- Task 3  
+  -- Project  
+  ---- Task 1  
+  ---- Task 2  
+  ---- Task 3  
 
 - Easy entry table for tasks in project
 
