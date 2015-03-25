@@ -220,11 +220,11 @@ Earlier Customer Issue and Support Tickets functioned almost the same way. We ha
 
 In the previous version, item's stock and valuation details could only be imported from spreadsheet file. Now you will be able to select item, and enter its Qty and Rate details in the New Stock Reconciliation Form itself.
 
-![Stock Reconciliation]()
+![Stock Reconciliation](http://i.imgur.com/RjpkjHT.gif)
 
 Also, it will allow user to select all the items in the specific Warehouse in the New Stock Reconciliation, and update quantity and value details in the form itself.
 
-![Stock Reconciliation items]()
+![Stock Reconciliation items](http://i.imgur.com/l93yEFB.gif)
 
 - Renaming of child table fields
 
