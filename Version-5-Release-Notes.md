@@ -180,7 +180,7 @@ For each Email Account, you can mention incoming and outgoing email gateway, Ema
 
 Using Email Accounts feature, you can have messages received on an email appended into specific document of ERPNext. You will revert to that message from ERPNext itself. With this, you will have complete email thread managed in the ERPNext.
 
-![Sending email communication GIF]()
+![Sending email communication GIF](http://i.imgur.com/nT28Etm.gif)
 
 - EMail notifications for all participants
 
@@ -190,23 +190,23 @@ If email sender marked same emails to other people as well, your reply will also
 
 Each document will have a Timeline. It will list events as it happened over a specific document. Timeline will capture events like creation, approval of document, to whom it was email, replies from the party, comments and lot more.
 
-![Timeline]()
+![Timeline](http://i.imgur.com/nujYgGE.png)
 
 - Integrated view of document communication and history
 
 ### Renaming and re-organizing
 
-This upgrade includes lots of form renaming and re-organizing of fields within a form.
+This upgrade includes lots of form renaming and re-organization of fields within a form.
 
 - New Module CRM
 
 Considering a familiarity among the audience about customer relationship management application, we have added new CRM module. This module will have form and reports moved from the selling module only.
 
-![CRM Module Home]()
+![CRM Module Home](http://i.imgur.com/2C3Tn5L.png)
 
 Earlier Selling module contained all the feature of CRM module as well. In this version, Lead and Opportunity forms has been taken out from Selling module, and placed under CRM module. Other masters like Customers, Address and Contact master will be share among both the modules.
 
-![CRM Module home page]()
+![CRM Module home page](http://i.imgur.com/LK6nI2Z.png)
 
 - Ticket to Issue
 
@@ -218,13 +218,13 @@ Earlier Customer Issue and Support Tickets functioned almost the same way. We ha
 
 - Cleaner Stock Reconciliation
 
-In the previous version, item's stock and valuation details could only be imported from spreadsheet file. In the upgraded version, you will be able to select item, and enter its Qty and Rate details in the New Stock Reconciliation Form itself.
+In the previous version, item's stock and valuation details could only be imported from spreadsheet file. Now you will be able to select item, and enter its Qty and Rate details in the New Stock Reconciliation Form itself.
 
-![Stock Reconciliation]
+![Stock Reconciliation]()
 
 Also, it will allow user to select all the items in the specific Warehouse in the New Stock Reconciliation, and update quantity and value details in the form itself.
 
-![Stock Reconciliation items]
+![Stock Reconciliation items]()
 
 - Renaming of child table fields
 
