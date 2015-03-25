@@ -277,14 +277,7 @@ This will allow you to enter tax inclusive rate of an item, and have system back
 
 Now you can apply Discount Amount on the Net Total as well as on Grand Total. This feature too is available in the sales and purchase transactions.
 
-![Discount amount]()
-
-### Stock Reconciliation
-
-(covered under Renaming and Re-organizing)
-
-- Item table
-- Direct upload and download in the table
+![Discount amount](http://imgur.com/FpmRDN3.png)
 
 ### Party Model
 
@@ -319,7 +312,7 @@ In this version, you will find that Projects will not have milestones. Milestone
 
 In the Project master, you will find Task table. This will allow you to add new Task for the Project, while still on the Project master. Also if will provide all the details about the Project, and its relative Tasks at one glance.
 
-![Project Task]() 
+![Project Task](http://i.imgur.com/F2eKDE8.gif) 
 
 ### Ability to Block Users from Modules
 
