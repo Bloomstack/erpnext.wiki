@@ -234,17 +234,17 @@ Also, it will allow user to select all the items in the specific Warehouse in th
 
 In the sales cycle, if tax was included in the basic rate of an item, or discount amount was applied, there were not fields which will indicate revised selling rate of an item. In this version, new fields has been added which will preview Item's Rate and Amount exclusive of taxes and Discount amount as well as exclusive of taxes and discount amount.
 
-1. Item Rate (inclusive tax and Discount amount), and Item Net Rate (exclusive tax and Discount Amount)
+1. Item Rate inclusive of Tax and Discount amount
 
-![Item Rate and Net Rate]()
+![Item Rate and Net Rate](http://i.imgur.com/VRPp3q0.png)
 
-2. Item Amount and Net Amount
+2. Item Rate Exclusive of Tax and Discount amount
 
-![Item Amount and Net Amount]()
+![Item Amount and Net Amount](http://i.imgur.com/Q92XUB6.png)
 
-3. Total (Before Discount Amount and tax inclusive) Net Total (After Discount Amount and tax exclusive)
+3. Net Total
 
-![Totals]()
+![Totals](http://i.imgur.com/r5Q77vK.png)
 
 - Better calculations in multi currency
 
