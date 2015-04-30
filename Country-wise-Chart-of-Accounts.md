@@ -52,7 +52,7 @@ https://github.com/frappe/erpnext/tree/v5.0/erpnext/accounts/doctype/account/cha
 	    }
 	}
 
-After getting the tree, the major hurdle was to assign different properties (like root_type, account_type, group_or_ledger etc) for those accounts. The file contents are in the local language of that country. We have tried our best to read those using translate.google.com and assign multiple properties. We have finalized charts for some countries, but still there are many pending charts to finalize.
+After getting the tree, the major hurdle was to assign different properties (like root_type, account_type, is_group etc) for those accounts. The file contents are in the local language of that country. We have tried our best to read those using translate.google.com and assign multiple properties. We have finalized charts for some countries, but still there are many pending charts to finalize.
 
 Hence, we decided to hand-over the task to the communities. Actually we realized that it is the perfect way of working for such cases. You have better knowledge for your country-specific charts and proficiency in your native language.
 
@@ -73,7 +73,7 @@ Please go to the above link and find the file for your country's chart of accoun
 + **account_type:**: Receivable, Payable, Cost of Goods Sold, Stock, Bank, Cash
 
 	It is used to identify the type of a account. For example, the group under which warehouse account will be created, should be assigned as "Stock"
-+ **group_or_ledger:** Group, Ledger
++ **is_group:** 1
 
-	Used to identify account is a group or ledger (leaf node). Assign `Group` if there are no child for a account but it's a group. For example, "Bank Accounts" in the above chart.
+	Used to identify account is a group or not. Assign 1 if there are child accounts on the node. For example, "Bank Accounts" in the above chart.
 
