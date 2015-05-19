@@ -33,7 +33,7 @@ git pull
 #### Step 2: Switch branch
 ```
 cd ~/frappe-bench
-bench switch-to-develop --upgrade
+bench update --upgrade
 ```
 This will take time.
 
