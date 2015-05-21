@@ -30,7 +30,7 @@ cd ~/bench-repo
 git pull
 ```
 
-#### Step 2: Switch branch
+#### Step 2: Upgrade
 ```
 cd ~/frappe-bench
 bench update --upgrade
