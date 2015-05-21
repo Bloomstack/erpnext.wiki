@@ -2,7 +2,7 @@ The country-wise chart-of-accounts has been bootstrapped from a popular open sou
 
 ### File Location
 
-https://github.com/frappe/erpnext/tree/v5.0/erpnext/accounts/doctype/account/chart_of_accounts/
+https://github.com/frappe/erpnext/tree/develop/erpnext/accounts/doctype/account/chart_of_accounts/
 
 ### JSON File Structure
 
