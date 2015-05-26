@@ -13,6 +13,16 @@ gunzip [DATABASE BACKUP FILE.sql.gz]
 tar xvf [FILES BACKUP.tar]
 ```
 
+### Version 5 (Frappe Bench)
+
+* Go to the `frappe-bench` folder
+* Run the following `frappe` commands (to restore db and run latest)
+* Note: You can also restore using `mysql`
+```
+bench --force restore /path/to/SQLFILE
+bench migrate
+```
+
 ### Version 4 (Frappe Bench)
 
 * Go to the `frappe-bench` folder
