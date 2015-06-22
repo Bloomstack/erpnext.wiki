@@ -23,6 +23,11 @@ bench --force restore /path/to/SQLFILE
 bench migrate
 ```
 
+* Restore Files
+```
+cp /tmp/[FILES BACKUP EXTRACTED FOLDER/---/public/files/*] [BENCH]/sites/[SITENAME]/public/files/
+```
+
 ### Version 4 (Frappe Bench)
 
 * Go to the `frappe-bench` folder
