@@ -8,4 +8,4 @@ To Install ERPNext, use [Frappe Bench](https://github.com/frappe/bench)
 
 ---
 
-- [Test Checklists](https://github.com/frappe/erpnext/wiki/Test Checklists)
+- [Test Checklists](https://github.com/frappe/erpnext/wiki/Test-Checklists)
