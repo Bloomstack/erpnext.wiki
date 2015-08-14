@@ -1,0 +1,1 @@
+If your code affects these DocTypes, go to the link and copy the checklist in your Pull Request
