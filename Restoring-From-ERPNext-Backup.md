@@ -13,7 +13,7 @@ gunzip [DATABASE BACKUP FILE.sql.gz]
 tar xvf [FILES BACKUP.tar]
 ```
 
-### Version 5 (Frappe Bench)
+### Version 5/6 (Frappe Bench)
 
 * Go to the `frappe-bench` folder
 * Run the following `frappe` commands (to restore db and run latest)
