@@ -19,8 +19,8 @@ tar xvf [FILES BACKUP.tar]
 * Run the following `frappe` commands (to restore db and run latest)
 * Note: You can also restore using `mysql`
 ```
-bench --force restore /path/to/SQLFILE
-bench migrate
+bench --site [sitename] --force restore /path/to/SQLFILE
+bench --site [sitename] migrate
 ```
 
 * Restore Files
