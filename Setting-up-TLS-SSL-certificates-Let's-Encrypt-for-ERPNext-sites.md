@@ -31,8 +31,8 @@ Output:
       e-mails sent to sammy@digitalocean.com
     - Congratulations! Your certificate and chain have been saved at
        /etc/letsencrypt/live/example.com/fullchain.pem. Your
-    cert will expire on 2016-03-15. To obtain a new version of the
-    certificate in the future, simply run Let's Encrypt again.
+    cert will expire on <cert_expiry_date>. To obtain a new version
+    of the certificate in the future, simply run Let's Encrypt again.
     - Your account credentials have been saved in your Let's Encrypt
     configuration directory at /etc/letsencrypt. You should make a
     secure backup of this folder now. This configuration directory will
@@ -47,14 +47,14 @@ Output:
 
 After obtaining the cert, you will have the following PEM-encoded files:
 
-* ****cert.pem: Your domain's certificate
-* ****chain.pem: The Let's Encrypt chain certificate
-* ****fullchain.pem: cert.pem and chain.pem combined
-* ****privkey.pem: Your certificate's private key
+* **cert.pem**: Your domain's certificate
+* **chain.pem**: The Let's Encrypt chain certificate
+* **fullchain.pem**: cert.pem and chain.pem combined
+* **privkey.pem**: Your certificate's private key
 
 These certificates are stored under `/etc/letsencrypt/live/example.com` folder
 
-### Configure the certificates with your site
+### Configure the certificates for your site(s)
 
 Go to your erpnext sites site_config.json
 
