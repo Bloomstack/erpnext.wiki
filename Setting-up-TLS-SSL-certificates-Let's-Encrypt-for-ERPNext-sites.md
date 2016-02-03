@@ -26,27 +26,6 @@ Then enter your domain name(s). Note that if you want a single cert to work with
 
 ![](https://assets.digitalocean.com/articles/letsencrypt/le-domain.png)
 
-If everything was successful, you should see an output message that looks something like this:
-
-Output:
-
-    IMPORTANT NOTES:
-    - If you lose your account credentials, you can recover through
-      e-mails sent to sammy@digitalocean.com
-    - Congratulations! Your certificate and chain have been saved at
-       /etc/letsencrypt/live/example.com/fullchain.pem. Your
-    cert will expire on <cert_expiry_date>. To obtain a new version
-    of the certificate in the future, simply run Let's Encrypt again.
-    - Your account credentials have been saved in your Let's Encrypt
-    configuration directory at /etc/letsencrypt. You should make a
-    secure backup of this folder now. This configuration directory will
-    also contain certificates and private keys obtained by Let's
-    Encrypt so making regular backups of this folder is ideal.
-    - If like Let's Encrypt, please consider supporting our work by:
-
-    Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
-    Donating to EFF:                    https://eff.org/donate-le
-
 ### Certificate Files
 
 After obtaining the cert, you will have the following PEM-encoded files:
