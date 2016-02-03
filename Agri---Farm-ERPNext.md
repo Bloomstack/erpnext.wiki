@@ -7,38 +7,49 @@ This document has the Blueprint or desired functions related to ERPNext and Agri
 - **Field.**  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos.
 - **Blocks** Further divisions of fields. Soil, water and plant analysis can be done in specific blocks of a field. Work happens at a field level, encompassing several blocks.  However progress can be assigned per block.
 
-## Example:
+### Example:
 
-1. Company: Future Farming Enterprises Inc.
-  1. Divisions: Atlantis Farm, Mulligan Farm
+1. **Company:** Future Farming Enterprises Inc.
+  1. **Divisions:** Atlantis Farm, Mulligan Farm
     1. Atlantis Farm (contains 2 fields)
-      1. Fields: A, B
+      1. **Fields:** A, B
         1. Field A (contains 7 blocks)
-          1. Blocks:  0101, 0102, 0103, 0104; 0201, 0202, 0203
+          1. **Blocks:**  0101, 0102, 0103, 0104; 0201, 0202, 0203
         1. Field B (contains 3 blocks)
-          1. Blocks: 0101, 0102; 0201
+          1. **Blocks:** 0101, 0102; 0201
     1. Mulligan Farm (contains 3 fields)
-      1. Fields: A, C, D
+      1. **Fields:** A, C, D
         1. Field A (contains 4 blocks)
-          1. Blocks:  lettuce, kale; spinach, spinach02
+          1. **Blocks:**  lettuce, kale; spinach, spinach02
         1. Field B (contains 9 blocks)
-          1. Blocks: 0101, 0102, 0103, 0104, 0107; 0201, 0203; 0301, 0304
+          1. **Blocks:** 0101, 0102, 0103, 0104, 0107; 0201, 0203; 0301, 0304
         1. Field B (contains 2 blocks)
-          1. Blocks: test-organic, test-regular
+          1. **Blocks:** test-organic, test-regular
 
 One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 
-### 2.  Setup (Documents)
+# 2.  Setup (Documents)
 
-- Estate or Farm Master.
+## Estate or Farm Master.
   - Show an aggregate of all fields and blocks created, displayed on a google map or similar, with a clickable layer that opens the related record, using these display options:
-    - **Option 1.** Show one entire polygon representing the entire farm, sourced from Geographical polygon data at field or block level.
-    - **Option 2.** Show the division polygons representing the divisions, sourced from geographical polygon data at field or block level.
-    - **Option 3.** Show the field polygons representing each field, sourced from geographical data at this level (field) or block level.
-    - **Option 4.** Show the block polygons representing each field, sourced from geographical data at block level. (This is the furthest drill down to be displayed in this document)
-- Division Master.
-  - Show aggregate of all fields and blocks created, displayed on a google map or similar, the options as above, except for entire farm.
-- Field Master. (Blocks created from the field master will inherit the most recent field master properties)
+  - **Option 1.** Show one entire polygon representing the entire farm, sourced from Geographical polygon data at field or block level.
+  - **Option 2.** Show the division polygons representing the divisions, sourced from geographical polygon data at field or block level.
+  - **Option 3.** Show the field polygons representing each field, sourced from geographical data at this level (field) or block level.
+  - **Option 4.** Show the block polygons representing each field, sourced from geographical data at block level. (This is the furthest drill down to be displayed in this document)
+
+## Division Master.
+- Name
+- Location
+- Coordinate options
+     - One placemark or coordinate
+     - Polygon defined in Google Earth or other GIS software (In such a way that the corners of the polygon can be aggregated with other field or block polygons to create a temporary, single, large polygon to represent field, division or farm.  This can be uploaded in .kml or other format, to be manipulated by JSON or similar in the ERPNext app. An option to download the data would be fantastic.
+  
+- Show aggregate of all fields and blocks created, displayed on a google map or similar, the options as above, except for entire farm.
+  
+
+
+## - Field Master.
+   - Allows the entryBlocks created from the field master will inherit the most recent field master properties such as soil analysis, soil texture, placemark generated from field loaded polygon)
   - Name (text)
   - Location
   - Coordinate options
@@ -59,8 +70,12 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
     - UoM (for the results)
     - N, P, K, Ca, Mg, S, Fe, Mg, Cu, Zn, Mn, B, Mo
 
-- Crop Cycle Master: A crop cycle is a combination of activities and inputs, happening in between two dates.
-  - **Activities:** beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop needs to have these activities:
+# Crop Cycle Master
+
+A crop cycle is a combination of activities and inputs, happening in between two dates.
+
+## Activities
+beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop needs to have these activities:
   1. Planting
   2. Irrigation
   3. Transplanting
