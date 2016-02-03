@@ -6,15 +6,23 @@
 - Blocks (sometimes big field have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
 
 Example:
-Company: Future Farming Enterprises Inc.
-Divisions: Atlantis Farm, Mulligan Farm
-For Atlantis Farm
-Field: A, B
-For field A  (contains 7 blocks)
-Block:  0101, 0102, 0103, 0104; 0201, 0202, 0203
 
-For field B (contains 3 blocks)
-Block: 0101, 0102; 0201
+1. Company: Future Farming Enterprises Inc.
+  1. Divisions: Atlantis Farm, Mulligan Farm
+    1. Atlantis Farm (contains 2 fields)
+      1. Fields: A, B
+        1. Field A (contains 7 blocks)
+          1. Blocks:  0101, 0102, 0103, 0104; 0201, 0202, 0203
+        1. Field B (contains 3 blocks)
+          1. Blocks: 0101, 0102; 0201
+    1. Mulligan Farm (contains 3 fields)
+      1. Fields: A, C, D
+        1. Field A (contains 4 blocks)
+          1. Blocks:  lettuce, kale; spinach, spinach02
+        1. Field B (contains 9 blocks)
+          1. Blocks: 0101, 0102, 0103, 0104, 0107; 0201, 0203; 0301, 0304
+        1. Field B (contains 2 blocks)
+          1. Blocks: test-organic, test-regular
 
 One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 
