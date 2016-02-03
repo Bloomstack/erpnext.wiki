@@ -52,7 +52,7 @@ After obtaining the cert, you will have the following PEM-encoded files:
 * fullchain.pem: cert.pem and chain.pem combined
 * privkey.pem: Your certificate's private key
 
-These certificates are stored under /etc/letsencrypt/live/example.com folder
+These certificates are stored under `/etc/letsencrypt/live/example.com` folder
 
 ### Configure the certificates with your site
 
