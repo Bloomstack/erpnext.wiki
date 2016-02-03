@@ -2,6 +2,10 @@
 
     $ sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt
 
+### Stop nginx service
+
+    $ sudo service nginx stop
+
 ### Run Let's Encrypt
 
     $ cd /opt/letsencrypt
