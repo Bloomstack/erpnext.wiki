@@ -2,10 +2,10 @@ This document has the Blueprint or desired functions related to ERPNext and Agri
 
 # 1. Land Assets (Tree# )
 
-- Estate (the physical Farm). For a Company having more than one estate or farm and in multiple localities
-- Division.  Estate may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
-- Field.  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos..
-- Blocks (sometimes big fields have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
+- **Estate (the physical Farm)**. For a Company having more than one estate or farm and in multiple localities
+- **Division.**  Estate may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
+- **Field.**  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos.
+- **Blocks** Further divisions of fields. Soil, water and plant analysis can be done in specific blocks of a field. Work happens at a field level, encompassing several blocks.  However progress can be assigned per block.
 
 ## Example:
 
