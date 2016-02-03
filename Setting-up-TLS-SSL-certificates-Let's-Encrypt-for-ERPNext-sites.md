@@ -47,10 +47,10 @@ Output:
 
 After obtaining the cert, you will have the following PEM-encoded files:
 
-* cert.pem: Your domain's certificate
-* chain.pem: The Let's Encrypt chain certificate
-* fullchain.pem: cert.pem and chain.pem combined
-* privkey.pem: Your certificate's private key
+* ****cert.pem: Your domain's certificate
+* ****chain.pem: The Let's Encrypt chain certificate
+* ****fullchain.pem: cert.pem and chain.pem combined
+* ****privkey.pem: Your certificate's private key
 
 These certificates are stored under `/etc/letsencrypt/live/example.com` folder
 
