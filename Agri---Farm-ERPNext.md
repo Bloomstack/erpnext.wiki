@@ -1,6 +1,6 @@
 ### 1. Land Assets (Tree)
 
-- Estate.  For a Company having more than one estate or farm and in multiple localities
+- Estate (the physical Farm). For a Company having more than one estate or farm and in multiple localities
 - Division.  Estate may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
 - Field.  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos..
 - Blocks (sometimes big fields have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
@@ -26,32 +26,64 @@ Example:
 
 One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 
-
 ### 2.  Setup (Documents)
 
 - Estate or Farm Master.
+  - Show an aggregate of all fields and blocks created, displayed on a google map or similar, with a clickable layer that opens the related record, using these display options:
+    - **Option 1.** Show one entire polygon representing the entire farm, sourced from Geographical polygon data at field or block level.
+    - **Option 2.** Show the division polygons representing the divisions, sourced from geographical polygon data at field or block level.
+    - **Option 3.** Show the field polygons representing each field, sourced from geographical data at this level (field) or block level.
+    - **Option 4.** Show the block polygons representing each field, sourced from geographical data at block level. (This is the furthest drill down to be displayed in this document)
 - Division Master.
-- Field Master.
+  - Show aggregate of all fields and blocks created, displayed on a google map or similar, the options as above, except for entire farm.
+- Field Master. (Blocks created from the field master will inherit the most recent field master properties)
   - Name (text)
   - Location
-  - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)
-  - Coordinates (upload a set of coordinates)
-  - Type of soil (ie. sandy, loamy, sandy-loam, etc.)
+  - Coordinate options
+     - One placemark or coordinate
+     - Polygon defined in Google Earth or other GIS software (In such a way that the corners of the polygon can be aggregated with other field or block polygons to create a temporary, single, large polygon to represent field, division or farm.  This can be uploaded in .kml or other format, to be manipulated by JSON or similar in the ERPNext app. An option to download the data would be fantastic. 
+     - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)  This is determined by 
+  - Soil Texture values for field as a number.  The resulting proportion will yield the textural classification as per
+[Soil Texture Map](https://en.wikipedia.org/wiki/Soil_texture#/media/File:SoilTextureTriangle.jpg).  A nifty addition would be the triangle graph displaying the soil texture classification with a marker on the graph, using the numbers below. The graph should automatically update as numbers are entered.  The graph should be exportable in a .jpg or .pdf or by using reports.
+    - date
+    - % Sand
+    - % Silt
+    - % Clay
   - Color
   - Soil analyses (child table)
-    - date, 
+    - date
     - pH
     - ECEEC
-    - clay % 
     - UoM (for the results)
-    - N, P, K, Ca, S, Fe, Mg, Cu, Zn, Mn, B, Mo, 
+    - N, P, K, Ca, Mg, S, Fe, Mg, Cu, Zn, Mn, B, Mo
 
-- Crop Master: All the crops that are cultivated. It may range from perennial, medium term like 2-3 years, annual and short term like 7-120 days. (Hydroponic production of microgreens, takes only 7 days from seed to harvest)
-  - Questions: would this be equivalent to the manufacturing process. So each crop would create a "work in progress" warehouse that is just for that specific crop?
+- Crop Master: A crop is a combination of activities and inputs, happening in between two dates.
+  - **Activities:** beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop needs to have these activities:
+  1. Planting
+  2. Irrigation
+  3. Transplanting
+  4. Agrochemical applications
+  5. Harvesting
+
+  Crops can be:
+    1. Perennial:  Planted once, harvested continuously (ex. Bananas, Rubber)
+    2. Period based:  Planted once, harvested once. They can be 
+      * Long term  (2-3 years)
+      * Short term (7 days)
+    This is considered a "work in progress"  Where the manufacturing process begins on one date, and ends on another. In   between, one can harvest several times, for those plants which are perennial,
+ or plants whose
+ harvested product  regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until 
+the stock is too old.
+
+is time sensitive. you add controllable inputs such as: irrigation water, fertilizers, other inputs.  You also have to estimate
   - Name (text)
   - Variety (text)
-  - Field (lookup to field/name)
-  - Date planted (Date)
+  - Field or block option (Select and lookup to field or block/name). If field is selected, all blocks associated with a field will be assigned this crop.
+  - Direct Seed or Transplant  (If direct seed, choose the warehouse where seeds and inputs are kept.  If transplanted, choose the originating block, field.)
+  - Date planted (Date) "Date_Px" (If being transplanted, select Planting date from the crop master record that originated the planting date.)
+  - Date Transplanted (Date) "Date_Tx" (Generates an inventory change from originating block warehouse to destination block warehouse)
+  - Date Harvested / Cut (date) "Date_Cx" (Generates an inventory change
+  
   - Comments (text)
 
 - Agricultural products [just another kind of item of type “raw material”]
@@ -99,7 +131,7 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
     - [each of these tasks should create a costs for that crop]
     - [all tasks should related to employee not to users.  Most labor is not erp users.]
 
-  - Harvest.  [the finish product].  This is when the final products go from “crop” warehouse to a storage “warehouse” waiting to be sold.
+  - Harvest.  [the finished product].  This is when the final products go from “crop” warehouse to a storage “warehouse” waiting to be sold.
     - Name (text)
     - Date (date)
     - Crop (lookup to crop).   
@@ -115,7 +147,6 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
       - UoM
       - Comments (on the quality of the product harvested)
     - Each harvest record will create inventory changes, from the "field" warehouse to the "storage warehouse".
-
 
 
 - Labour Master: All labour data and class of employee – permanent, temporary, casual etc.. The labour is estate specific and hence the master has to be estate specific. We cannot have a labour master for the company as a whole. (part of HR Module)
