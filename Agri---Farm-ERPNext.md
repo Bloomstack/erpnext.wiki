@@ -2,7 +2,7 @@
 
 - Estate.  For a Company having more than one estate or farm and in multiple localities
 - Division.  Estate may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
-- Field.  Divisions are further divided into fields like field 1, 2 etc.. This is for work allocation. Work is always allotted based on field nos..
+- Field.  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos..
 - Blocks (sometimes big fields have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
 
 Example:
