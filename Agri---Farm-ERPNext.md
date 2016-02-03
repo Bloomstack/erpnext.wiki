@@ -70,7 +70,7 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 
 # 3. Crop Cycle
 
-A crop cycle is a combination of activities and inputs, happening in between two dates.
+A crop cycle is a combination of activities and inputs, that occurs in between two dates. There can be many crop cycles on each block, but never overlapping on the same block. This can yield information on block availability for efficient use of agricultural real estate.
 
 ## Activities
 - Beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop cycle needs to have these activities preset:
@@ -86,17 +86,26 @@ A crop cycle is a combination of activities and inputs, happening in between two
     2. Period based:  Planted once, harvested once. They can be 
       * Long term  (2-3 years)
       * Short term (7 days)
-    This is considered a "work in progress"  Where the manufacturing process begins on one date, and ends on another. In   between, one can harvest several times, for those plants which are perennial,
+    Regardless of the class of crop, both perennial and period based crops are "work in progress"  Where the manufacturing process begins on one date, and ends on another. In between, one can harvest several times, for those plants which are perennial,
  or plants whose harvested product regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until the stock is too old and must be completely harvested, ending the particular crop cycle.
 
 ## Inputs: 
-A crop cycle will have labor and physical inputs given to it, controllable inputs such as: irrigation water, fertilizers, other inputs.  For every Activity, inputs must be given to help in estimating the cost of the crop.  As an example, each planting would involve at a minimum:
-  1. Seeds
-  2. Substrate
-  3. Water
-  4. Planting Trays
-  5. Expendables (gloves, masks, etc.)
-  6. **Labor**
+A crop cycle will have agricultural and labor inputs, and will use tools. For every Activity, inputs must be given to help in estimating the cost of the crop. As an example, one activity, planting, would involve at a minimum:
+  1. Agricultural Inputs  (to be selected from Ag warehouse, a warehouse whose items are
+     1. Substrate
+     2. Water
+     3. Planting Trays
+     4. Other Expendables (gloves, masks, etc.)
+  2. Tools
+  3. Labor
+
+Each Crop Cycle
+ - Location (Single or multiple blocks or fields)
+ - Date begin
+ - Crop (Select from a table of available crops, which has an average days to harvest constant)
+ - Estimated date end  (Depending on the crop, the amount of harvests crop has, 
+
+
 
 - Agricultural products [just another kind of item of type “raw material”]
   - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
@@ -110,6 +119,17 @@ A crop cycle will have labor and physical inputs given to it, controllable input
   - Labelled application rate (UoM per UoM)
   - Link to label  (website link, link to a file)  
   - Link to safety sheet
+
+- Crop table
+ - Name
+ - Scientific name
+ - Number of harvests (if only one harvest, this becomes the final harvest)
+ - Average Days to first, second, ... final harvest (For n number of harvests, each n has how many days from planting, the final harvest sets number of total days from start to finish of plant)
+ - Attached document (such as crop specifications, such as variety details)
+ - Image
+
+
+
 
 
 - Work Master: All the various activities that are involved like plucking, weeding, spraying etc..
