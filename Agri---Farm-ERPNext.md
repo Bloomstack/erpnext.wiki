@@ -1,11 +1,13 @@
-### 1. Land Assets (Tree)
+This document has the Blueprint or desired functions related to ERPNext and Agricultural operations.
+
+# 1. Land Assets (Tree# )
 
 - Estate (the physical Farm). For a Company having more than one estate or farm and in multiple localities
 - Division.  Estate may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
 - Field.  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos..
 - Blocks (sometimes big fields have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
 
-Example:
+## Example:
 
 1. Company: Future Farming Enterprises Inc.
   1. Divisions: Atlantis Farm, Mulligan Farm
@@ -57,7 +59,7 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
     - UoM (for the results)
     - N, P, K, Ca, Mg, S, Fe, Mg, Cu, Zn, Mn, B, Mo
 
-- Crop Master: A crop is a combination of activities and inputs, happening in between two dates.
+- Crop Cycle Master: A crop cycle is a combination of activities and inputs, happening in between two dates.
   - **Activities:** beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop needs to have these activities:
   1. Planting
   2. Irrigation
@@ -71,20 +73,21 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
       * Long term  (2-3 years)
       * Short term (7 days)
     This is considered a "work in progress"  Where the manufacturing process begins on one date, and ends on another. In   between, one can harvest several times, for those plants which are perennial,
- or plants whose
- harvested product  regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until 
-the stock is too old.
+ or plants whose harvested product regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until the stock is too old and must be completely harvested, ending the particular crop cycle.
 
-is time sensitive. you add controllable inputs such as: irrigation water, fertilizers, other inputs.  You also have to estimate
-  - Name (text)
-  - Variety (text)
-  - Field or block option (Select and lookup to field or block/name). If field is selected, all blocks associated with a field will be assigned this crop.
-  - Direct Seed or Transplant  (If direct seed, choose the warehouse where seeds and inputs are kept.  If transplanted, choose the originating block, field.)
-  - Date planted (Date) "Date_Px" (If being transplanted, select Planting date from the crop master record that originated the planting date.)
-  - Date Transplanted (Date) "Date_Tx" (Generates an inventory change from originating block warehouse to destination block warehouse)
-  - Date Harvested / Cut (date) "Date_Cx" (Generates an inventory change
-  
-  - Comments (text)
+  - **Inputs:** A crop cycle will have labor and physical inputs given to it, controllable inputs such as: irrigation water, fertilizers, other inputs.  For every Activity, inputs must be given to help in estimating the cost of the crop.  As an example, each planting would involve at a minimum:
+  1. Seeds
+  2. Substrate
+  3. Water
+  4. Planting Trays
+  5. Expendables (gloves, masks, etc.)
+  6. **Labor**
+
+Ideally
+
+Activities - on a gantt chart
+Labor - components of each activity
+Inputs - components of each activity
 
 - Agricultural products [just another kind of item of type “raw material”]
   - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
@@ -156,6 +159,17 @@ is time sensitive. you add controllable inputs such as: irrigation water, fertil
 - Asset Master: All fixed assets and their follow up through out the life cycle
 
 - Allowances Master: Wages and salaries include various components of allowances which need to be flexible as they change from time to time, season to season etc..
+
+
+- Name (text)
+  - Variety (text)
+  - Field or block option (Select and lookup to field or block/name). If field is selected, all blocks associated with a field will be assigned this crop.
+  - Direct Seed or Transplant  (If direct seed, choose the warehouse where seeds and inputs are kept.  If transplanted, choose the originating block, field.)
+  - Date planted (Date) "Date_Px" (If being transplanted, select Planting date from the crop master record that originated the planting date.)
+  - Date Transplanted (Date) "Date_Tx" (Generates an inventory change from originating block warehouse to destination block warehouse)
+  - Date Harvested / Cut (date) "Date_Cx" (Generates an inventory change
+  
+  - Comments (text)
 
 
 ### 3. Activity Reporting
