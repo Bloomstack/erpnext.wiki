@@ -5,6 +5,19 @@
 - Field.  Divisions are further divided into fields like field 1, 2 etc.. This is for work allocation. Work is always allotted based on field nos..
 - Blocks (sometimes big field have been sub-divided into blocks, useful when soil analysis has been done at several places on the field)
 
+Example:
+Company: Future Farming Enterprises Inc.
+Divisions: Atlantis Farm, Mulligan Farm
+For Atlantis Farm
+Field: A, B
+For field A  (contains 7 blocks)
+Block:  0101, 0102, 0103, 0104; 0201, 0202, 0203
+
+For field B (contains 3 blocks)
+Block: 0101, 0102; 0201
+
+One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
+
 
 ### 2.  Setup (Documents)
 
