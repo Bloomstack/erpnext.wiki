@@ -31,24 +31,22 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 # 2.  Setup (Documents)
 
 ## Estate or Farm Master.
-  - Show an aggregate of all fields and blocks created, displayed on a google map or similar, with a clickable layer that opens the related record, using these display options:
-  - **Option 1.** Show one entire polygon representing the entire farm, sourced from Geographical polygon data at field or block level.
-  - **Option 2.** Show the division polygons representing the divisions, sourced from geographical polygon data at field or block level.
-  - **Option 3.** Show the field polygons representing each field, sourced from geographical data at this level (field) or block level.
-  - **Option 4.** Show the block polygons representing each field, sourced from geographical data at block level. (This is the furthest drill down to be displayed in this document)
+  - Parent is an Asset account.
+  - Name of estate
+  - Attached documents (proof of ownership, etc.)
+  - Coordinate options
+     - One placemark or coordinate or,
+     - Polygon defined in Google Earth or other GIS software (In such a way that the corners of the polygon are either uploaded directly as a.kml of the _estate_, or, if present and an option selected, aggregated from individual block or field polygons to create a temporary, single, large polygon to represent the estate. To be manipulated by JSON or similar in the ERPNext app. An option to download the data would be fantastic.
 
 ## Division Master.
-- Name
-- Location
-- Coordinate options
-     - One placemark or coordinate
-     - Polygon defined in Google Earth or other GIS software (In such a way that the corners of the polygon can be aggregated with other field or block polygons to create a temporary, single, large polygon to represent field, division or farm.  This can be uploaded in .kml or other format, to be manipulated by JSON or similar in the ERPNext app. An option to download the data would be fantastic.
-  
-- Show aggregate of all fields and blocks created, displayed on a google map or similar, the options as above, except for entire farm.
-  
+  - Parent MUST BE an an Estate or Farm.
+  - Name of estate or farm
+  - Coordinate options
+     - One placemark or coordinate or,
+     - Polygon defined in Google Earth or other GIS software (In such a way that the corners of the polygon are either uploaded directly as a .kml of the _division_, or, if present and an option selected, aggregated from individual block or field polygons to create a temporary, single, large polygon to represent the estate. To be manipulated by JSON or similar in the ERPNext app. An option to download the data would be fantastic.
 
-
-## - Field Master.
+  
+## Field Master.
    - Allows the entryBlocks created from the field master will inherit the most recent field master properties such as soil analysis, soil texture, placemark generated from field loaded polygon)
   - Name (text)
   - Location
@@ -269,3 +267,11 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
 - Rainfall and other weather data report
 - Labour attendance report
 - Harvesting Report
+
+### Map reports  (incomplete requirements)
+
+  - Show an aggregate of all fields and blocks created, displayed on a google map or similar, with a clickable layer that opens the related record, using these display options:
+  - **Option 1.** Show one entire polygon representing the entire farm, sourced from Geographical polygon data at field or block level.
+  - **Option 2.** Show the division polygons representing the divisions, sourced from geographical polygon data at field or block level.
+  - **Option 3.** Show the field polygons representing each field, sourced from geographical data at this level (field) or block level.
+  - **Option 4.** Show the block polygons representing each field, sourced from geographical data at block level. (This is the furthest drill down to be displayed in this document)
