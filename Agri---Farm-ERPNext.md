@@ -68,17 +68,18 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
     - UoM (for the results)
     - N, P, K, Ca, Mg, S, Fe, Mg, Cu, Zn, Mn, B, Mo
 
-# Crop Cycle Master
+# 3. Crop Cycle
 
 A crop cycle is a combination of activities and inputs, happening in between two dates.
 
 ## Activities
-beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop needs to have these activities:
-  1. Planting
+- Beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop cycle needs to have these activities preset:
+  1. Planting  (obligatory, unless plants are transplanted, in which case, Transplanting is obligatory)
   2. Irrigation
   3. Transplanting
   4. Agrochemical applications
-  5. Harvesting
+  5. Harvesting (obligatory to end the crop cycle)
+  6. Crop failure (If not harvesting, crop failure will end the crop cycle and post a value to a specified account)
 
   Crops can be:
     1. Perennial:  Planted once, harvested continuously (ex. Bananas, Rubber)
@@ -88,19 +89,14 @@ beginning on a specific date, and ending on a future date. Each crop is comprise
     This is considered a "work in progress"  Where the manufacturing process begins on one date, and ends on another. In   between, one can harvest several times, for those plants which are perennial,
  or plants whose harvested product regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until the stock is too old and must be completely harvested, ending the particular crop cycle.
 
-  - **Inputs:** A crop cycle will have labor and physical inputs given to it, controllable inputs such as: irrigation water, fertilizers, other inputs.  For every Activity, inputs must be given to help in estimating the cost of the crop.  As an example, each planting would involve at a minimum:
+## Inputs: 
+A crop cycle will have labor and physical inputs given to it, controllable inputs such as: irrigation water, fertilizers, other inputs.  For every Activity, inputs must be given to help in estimating the cost of the crop.  As an example, each planting would involve at a minimum:
   1. Seeds
   2. Substrate
   3. Water
   4. Planting Trays
   5. Expendables (gloves, masks, etc.)
   6. **Labor**
-
-Ideally
-
-Activities - on a gantt chart
-Labor - components of each activity
-Inputs - components of each activity
 
 - Agricultural products [just another kind of item of type “raw material”]
   - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
@@ -262,6 +258,7 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
 - Calculators: labour required for a particular task, spraying calculators, fertiliser calculators
 
 #### Reports:
+- Crop report (shows activities, estimated harvest date calculated from selected crop, labor, inputs)
 - Irrigation report
 - Work report: separate report for each work activity like plucking, spraying etc..
 - Rainfall and other weather data report
