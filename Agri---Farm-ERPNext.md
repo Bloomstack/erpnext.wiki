@@ -25,7 +25,7 @@
     - UoM (for the results)
     - N, P, K, Ca, S, Fe, Mg, Cu, Zn, Mn, B, Mo, 
 
-- Crop Master: All the crops that are cultivated. It may range from perennial, medium term like 2-3 years, annual and short term like 90-120 days.
+- Crop Master: All the crops that are cultivated. It may range from perennial, medium term like 2-3 years, annual and short term like 7-120 days. (Hydroponic production of microgreens, takes only 7 days from seed to harvest)
   - Questions: would this be equivalent to the manufacturing process. So each crop would create a "work in progress" warehouse that is just for that specific crop?
   - Name (text)
   - Variety (text)
@@ -97,7 +97,7 @@
 
 
 
-- Labour Master: All labour data and class of employee – permanent, temperory, casual etc.. The labour is estate specific and hence the master has to be estate specific. We cannot have a labour master for the company as a whole. (part of HR Module)
+- Labour Master: All labour data and class of employee – permanent, temporary, casual etc.. The labour is estate specific and hence the master has to be estate specific. We cannot have a labour master for the company as a whole. (part of HR Module)
 
 - Staff Master: Similar to labour master
 
@@ -113,7 +113,7 @@
 - Calculate Wages
 - All records tagged to a land asset
 - time logs for machines, task work. tagged to a land asset meaning?
-- labour report - attendance, work done for a certain period consolidated for full labour foce at estate level and also individual labour wise report.
+- labour report - attendance, work done for a certain period consolidated for full labour force at estate level and also individual labour wise report.
 - we need to generate all reports with comparative data for the same period last year or for two years. if this is possible it would help a lot. for eg. on a daily basis we get the crop figures for the day, for the month, for the year. The same is compared with the current year last month and also for the last year. please give it a thought.
 - Field
   - Name of field.
@@ -129,11 +129,11 @@
   - Absolute values of fertilisers added Vs time 
   - Drop down to select Crop, to select date, to select field
   - check box on: 
-    - type of application (drench, foliar, overhead)
+    - type of application (drench, foliar, overhead, hydroponic)
     - type of nutrient (N, P, K, S, Ca, etc.)
     - Cumulative values of fertilisers added Vs time 
   - Drop down to select Crop, to select date, to select field
-  - Calendar (with summary of all agrochem applied) - Gant style
+  - Calendar (with summary of all agrochem applied) - Gantt style
     - check box to select any kind of products (Fertilizers, fungicide, insecticide, adjuvants, Biological products) + different color for each type of product.
 
 - Crops expenses (analytics)
@@ -146,7 +146,7 @@
 ### 4. Weather Reporting
 
 - Weather Reading (type of measure, value)
-Type of measure to be flexible. for eg. we measure rain in one place in cents and inches and in another place in mm.
+Unit of measure to be flexible. Eg. we measure rain in one place in cents and inches and in another place in mm.
 
 ### 5. Inventory Management
 
@@ -157,7 +157,7 @@ Type of measure to be flexible. for eg. we measure rain in one place in cents an
 
 ### 6. Checklists
 
-- Checklists for various activities like Nursery etc.
+- Checklists for various activities like Nursery, Transplanting, etc.
 - Checklist Template
 - Checklist
 - Tagged to Land Asset good idea. we can expand the scope to other activities too like spraying, fertilizer application etc.. can be kept optional so users can decide if they want to use it or not.
@@ -168,11 +168,11 @@ let the hr data be estate/ farm wise from which we can generate a company wise c
 
 ### Fleet Management
 
-details of vehicle usage - kms run / day, fuel consumption, service records, major repairs etcc. something similar for machinery too like sprayers, weeding machines, pruning machines, chain saws etcc. 
+details of vehicle usage - kms run / day, fuel consumption, service records, major repairs, hours, etc. something similar for machinery too like sprayers, weeding machines, pruning machines, chain saws etc. 
 
 ### Other
 
-- Field Operation Diary: More of a report complied with all the above data recorded. Gives an idea what is happening for a day. This should have details for all the fields, divisions etc.. The farming operation in totality.
+- Field Operation Diary: More of a report complied with all the above data recorded. Gives an idea what is happening for a day. This should have details for all the fields, divisions etc. The farming operation in totality.
 
 - Post Harvest Management/ Production: In case value addition is done at the farm itself. I think the current software can handle this part.
 
