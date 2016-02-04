@@ -54,7 +54,7 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
   - Coordinate options
      - One placemark or coordinate
      - Polygon defined in Google Earth or other GIS software (In such a way that the corners of the polygon can be aggregated with other field or block polygons to create a temporary, single, large polygon to represent field, division or farm.  This can be uploaded in .kml or other format, to be manipulated by JSON or similar in the ERPNext app. An option to download the data would be fantastic. 
-     - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)  This is determined by 
+     - Size + UoM (among others: sq meter, sq feet, acres, Ha, etc.)  This is determined by loaded polygon, or if absent, MUST be entered by user manually.
   - Soil Texture values for field as a number.  The resulting proportion will yield the textural classification as per
 [Soil Texture Map](https://en.wikipedia.org/wiki/Soil_texture#/media/File:SoilTextureTriangle.jpg).  A nifty addition would be the triangle graph displaying the soil texture classification with a marker on the graph, using the numbers below. The graph should automatically update as numbers are entered.  The graph should be exportable in a .jpg or .pdf or by using reports.
     - date
@@ -73,7 +73,7 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 
 A crop cycle is a combination of activities and inputs, that occurs in between two dates. There can be many crop cycles on each block, but never overlapping on the same block. This can yield information on block availability for efficient use of agricultural real estate.
 
-Crops can be:
+## Crops can be:
     1. Perennial:  Planted once, harvested continuously (ex. Bananas, Rubber)
     2. Period based:  Planted once, harvested once. They can be 
       * Long term  (2-3 years)
@@ -81,7 +81,7 @@ Crops can be:
     Regardless of the class of crop, both perennial and period based crops are "work in progress"  Where the manufacturing process begins on one date, and ends on another. In between, one can harvest several times, for those plants which are perennial,
  or plants whose harvested product regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until the stock is too old and must be completely harvested, ending the particular crop cycle.
 
-Crop Cycle creation page:
+### Crop Cycle creation page:
  - Location (Single or multiple blocks or fields)
  - Beginning method (This is used to select a predetermined set of activities for each crop cycle, customizable by user)
    - Planting (if selected, a planting date created, and a new planting activity opens with preloaded tasks and inputs, of course, customizable)
@@ -91,71 +91,31 @@ Crop Cycle creation page:
  - Estimated final harvest date (Depending on the days to final harvest, it estimates date end)
  - % overrun per cycle (a factor that helps in adjusting each cycle's duration for a longer period) (can have limits set by administrator)
 
-Crop Cycle editing page:
+### Crop Cycle editing page:
  - Add activity (Select an activity to be added to the crop cycle)
  - End crop cycle date (Actually ends the cycle, using today's date by default, or allowing another date entry.
  - End method (Select wether you harvested or the crop failed)
    - Harvest (Generates a transfer to a sale warehouse with all activity and input costs up to that date. Sets warehouse expiration date before total decay,  which is used to alert user of inventory pending for shipping)
    - Crop failure (Generates a transfer to an "crop failure" expense account)
- 
-Record is saved
+
+Once a crop cycle has been created, one can begin entering data activity according to sequences that pre-load with each cycle, or create activities manually.
 
 ## Activities
 - Beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop cycle needs to have these activities preset:
   1. Planting  (obligatory, unless plants are transplanted, in which case, Transplanting is obligatory)
   2. Irrigation
   3. Transplanting
-  4. Agrochemical applications
-  5. Harvesting (obligatory to end the crop cycle)
+  4. Agrochemical application
+  5. Harvesting (obligatory to end the crop cycle) or
   6. Crop failure (If not harvesting, crop failure will end the crop cycle and post a value to a specified account)
 
-Each activity must capture labor and input costs.
+### Activity creation Page
 
-## Inputs: 
-A crop cycle will have agricultural and labor inputs, and will use tools. For every Activity, inputs must be given to help in estimating the cost of the crop. As an example, one activity, planting, would involve at a minimum:
-  1. Agricultural Inputs  (to be selected from Ag warehouse, a warehouse whose items are
-     1. Substrate
-     2. Water
-     3. Planting Trays
-     4. Other Expendables (gloves, masks, etc.)
-  2. Tools 
-
-
-
- 
-
-Once a crop cycle has been created, one can begin entering data activity according to sequences that pre-load with each cycle, or create activities manually.
-
-- Agricultural products [just another kind of item of type “raw material”]
-  - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
-    - if fertilizer needs % composition for each nutrients
-    - if fungicide, insecticide, adjuvant need the name of the active ingredients with UoM per UoM
-  - Name
-  - MoA group
-  - Packaging type (dropdown menu with possibility to add more)
-  - Quantity in package  (number)
-  - UoM (lookup for UoM)
-  - Labelled application rate (UoM per UoM)
-  - Link to label  (website link, link to a file)  
-  - Link to safety sheet
-
-- Crop table
- - Name
- - Scientific name
- - Number of harvests (if only one harvest, this becomes the final harvest)
- - Average Days to first, second, ... final harvest (For n number of harvests, each n has how many days from planting, the final harvest sets number of total days from start to finish of plant)
- - Attached document (such as crop specifications, such as variety details)
- - Image
-
-
-
-
-
-- Work Master: All the various activities that are involved like plucking, weeding, spraying etc..
-  - Agrochem application [it should be instead of the item {products} in manufacturing]
+ - Agrochemical application
+**[it should be instead of the item {products} in manufacturing]**  ??
     - Name (auto)
-    - Crop (lookup to crop/name)
-    - Date, (date)
+    - Crop (lookup to crop cycle, where crop cycle shows breadcrumb location in farm Division>Field>Block)
+    - Date of activity (date)
     - start time (hh:mm)
     - end time (hh:mm)
     - Type of application: foliar, drench, overhead irrigation (foliar + drench)
@@ -170,6 +130,43 @@ Once a crop cycle has been created, one can begin entering data activity accordi
     - each of this application should create a costs for the product used, like for manufacturing
     - each of these application should create an inventory change with the amount of product used
 
+
+
+
+## Inputs: 
+A crop cycle will have agricultural and labor inputs, and will use tools. For every Activity, inputs must be given to help in estimating the cost of the crop. As an example, one activity, planting, would involve at a minimum:
+  1. Agricultural Inputs  (to be selected from Ag warehouse, a warehouse whose items are
+     1. Substrate
+     2. Water
+     3. Planting Trays
+     4. Other Expendables (gloves, masks, etc.)
+  2. Tools 
+
+# 4. Dependencies 
+
+## Crop table
+ - Name
+ - Scientific name
+ - Number of harvests (if only one harvest, this becomes the final harvest)
+ - Average Days to first, second, ... final harvest (For n number of harvests, each n has how many days from planting, the final harvest sets number of total days from start to finish of plant)
+ - Attached document (such as crop specifications, such as variety details)
+ - Image
+
+## Agricultural inputs
+**[just another kind of item of type “raw material”]**
+  - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
+    - if fertilizer needs % composition for each nutrients
+    - if fungicide, insecticide, adjuvant need the name of the active ingredients with UoM per UoM
+  - Name
+  - MoA group
+  - Packaging type (dropdown menu with possibility to add more)
+  - Quantity in package  (number)
+  - UoM (lookup for UoM)
+  - Labelled application rate (UoM per UoM)
+  - Link to label  (website link, link to a file)  
+  - Link to safety sheet
+
+ 
   - Crop related Task (employee should be related to time log & task).  This is really to help calculate the costs involved in growing that crop
     - Name
     - Crop (lookup to Crop/name)
