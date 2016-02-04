@@ -1,11 +1,11 @@
-This document has the Blueprint or desired functions related to ERPNext and Agricultural operations.
+This document has the Blueprint or desired functions related to ERPNext and Agricultural operations.  For now the blueprint refers to plants.  But I am sure it could be used for cattle operations, fisheries, and other agricultural operations.
 
 # 1. Land Assets (Tree# )
 
-- **Estate (the physical Farm)**. For a Company having more than one estate or farm and in multiple localities
-- **Division.**  Estate may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency.
-- **Field.**  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos.
-- **Blocks** Further divisions of fields. Soil, water and plant analysis can be done in specific blocks of a field. Work happens at a field level, encompassing several blocks.  However progress can be assigned per block.
+- **Estate (the physical Farm)**. For a Company having more than one estate or farm and in multiple localities. Accounting wise, it is a factory within Assets.
+- **Division.**  Estate may be divided into divisions or may not be divided depending on the organisation structure. Generally its divided for operational efficiency. Accounting-wise, it is a factory warehouse.
+- **Field.**  Divisions are further divided into fields like field 1, 2 etc. This is for work allocation. Work is always allotted based on field nos. Accounting-wise it is a warehouse within the factory warehouse.
+- **Blocks** Further divisions of fields. Soil, water and plant analysis can be done in specific blocks of a field. Work happens at a field level, encompassing several blocks.  However progress can be assigned per block. Accounting-wise it is a child warehouse of the parent warehouse "Field".
 
 ### Example:
 
@@ -39,7 +39,7 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
      - Polygon defined in Google Earth or other GIS software (In such a way that the corners of the polygon are either uploaded directly as a.kml of the _estate_, or, if present and an option selected, aggregated from individual block or field polygons to create a temporary, single, large polygon to represent the estate. To be manipulated by JSON or similar in the ERPNext app. An option to download the data would be fantastic.
 
 ## Division Master.
-  - Parent MUST BE an an Estate or Farm.
+  - Parent MUST BE an an Estate or Farm, which must be selected.
   - Name of estate or farm
   - Coordinate options
      - One placemark or coordinate or,
@@ -47,7 +47,8 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 
   
 ## Field Master.
-   - Allows the entryBlocks created from the field master will inherit the most recent field master properties such as soil analysis, soil texture, placemark generated from field loaded polygon)
+  - Parent MUST BE a division. If no division exists, one is created named exactly like farm or estate.
+  - Blocks created from the field master will inherit the most recent field master properties such as soil analysis, soil texture, placemark generated from field loaded polygon)
   - Name (text)
   - Location
   - Coordinate options
@@ -72,6 +73,33 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 
 A crop cycle is a combination of activities and inputs, that occurs in between two dates. There can be many crop cycles on each block, but never overlapping on the same block. This can yield information on block availability for efficient use of agricultural real estate.
 
+Crops can be:
+    1. Perennial:  Planted once, harvested continuously (ex. Bananas, Rubber)
+    2. Period based:  Planted once, harvested once. They can be 
+      * Long term  (2-3 years)
+      * Short term (7 days)
+    Regardless of the class of crop, both perennial and period based crops are "work in progress"  Where the manufacturing process begins on one date, and ends on another. In between, one can harvest several times, for those plants which are perennial,
+ or plants whose harvested product regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until the stock is too old and must be completely harvested, ending the particular crop cycle.
+
+Crop Cycle creation page:
+ - Location (Single or multiple blocks or fields)
+ - Beginning method (This is used to select a predetermined set of activities for each crop cycle, customizable by user)
+   - Planting (if selected, a planting date created, and a new planting activity opens with preloaded tasks and inputs, of course, customizable)
+   - Transplanting (if selected, a transplanting date is created, and user is prompted for input block or field for warehouse transfer. A new transplanting activity opens with preloaded tasks and inputs, of course, customizable)
+ - Beginning date
+ - Crop (Select from a table of available crops, which has an average days to harvest constant)
+ - Estimated final harvest date (Depending on the days to final harvest, it estimates date end)
+ - % overrun per cycle (a factor that helps in adjusting each cycle's duration for a longer period) (can have limits set by administrator)
+
+Crop Cycle editing page:
+ - Add activity (Select an activity to be added to the crop cycle)
+ - End crop cycle date (Actually ends the cycle, using today's date by default, or allowing another date entry.
+ - End method (Select wether you harvested or the crop failed)
+   - Harvest (Generates a transfer to a sale warehouse with all activity and input costs up to that date. Sets warehouse expiration date before total decay,  which is used to alert user of inventory pending for shipping)
+   - Crop failure (Generates a transfer to an "crop failure" expense account)
+ 
+Record is saved
+
 ## Activities
 - Beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop cycle needs to have these activities preset:
   1. Planting  (obligatory, unless plants are transplanted, in which case, Transplanting is obligatory)
@@ -81,13 +109,7 @@ A crop cycle is a combination of activities and inputs, that occurs in between t
   5. Harvesting (obligatory to end the crop cycle)
   6. Crop failure (If not harvesting, crop failure will end the crop cycle and post a value to a specified account)
 
-  Crops can be:
-    1. Perennial:  Planted once, harvested continuously (ex. Bananas, Rubber)
-    2. Period based:  Planted once, harvested once. They can be 
-      * Long term  (2-3 years)
-      * Short term (7 days)
-    Regardless of the class of crop, both perennial and period based crops are "work in progress"  Where the manufacturing process begins on one date, and ends on another. In between, one can harvest several times, for those plants which are perennial,
- or plants whose harvested product regenerates on the same plant, such as Basil, which can be harvested (pruned) several times until the stock is too old and must be completely harvested, ending the particular crop cycle.
+Each activity must capture labor and input costs.
 
 ## Inputs: 
 A crop cycle will have agricultural and labor inputs, and will use tools. For every Activity, inputs must be given to help in estimating the cost of the crop. As an example, one activity, planting, would involve at a minimum:
@@ -96,16 +118,13 @@ A crop cycle will have agricultural and labor inputs, and will use tools. For ev
      2. Water
      3. Planting Trays
      4. Other Expendables (gloves, masks, etc.)
-  2. Tools
-  3. Labor
-
-Each Crop Cycle
- - Location (Single or multiple blocks or fields)
- - Date begin
- - Crop (Select from a table of available crops, which has an average days to harvest constant)
- - Estimated date end  (Depending on the crop, the amount of harvests crop has, 
+  2. Tools 
 
 
+
+ 
+
+Once a crop cycle has been created, one can begin entering data activity according to sequences that pre-load with each cycle, or create activities manually.
 
 - Agricultural products [just another kind of item of type “raw material”]
   - Type of product (Fertilisers, Fungicide / insecticide, adjuvants, Biological product)
