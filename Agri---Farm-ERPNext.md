@@ -143,7 +143,7 @@ A typical crop cycle would look like:
       - Select from categorized warehouse and add inputs:  Type, Quantity x UOM
         - Example: Water, 20 x Liters, NPK Fertilizer 45 x Kilograms
         - Warehouse categorized or filtered by inputs, fertilisers, fungicide, insecticide, adjuvants, Biological products
-      - Once created, it estimates labor cost and input cost, adding it to the tally that will be totalled at the end of the crop cycle to report on particular crop cycle costs. It removes inputs from the warehouse upon creation, and charges hours only to crop cycle.  Payroll is calculated from entry to exit time per day, at a determined rate.  
+      - Once created, it estimates labor cost and input cost, adding it to the tally that will be totalled at the end of the crop cycle to report on particular crop cycle costs. It removes inputs from the warehouse upon creation, and charges hours only to crop cycle.  Payroll is calculated from entry to exit time per day, at a determined rate.  If it is a harvest activity, user must select the products from the harvest, Qty + UOM. These numbers will got to a storage warehouse.
     
     Each activity should be able to save a "template" activity, such that crop cycles can refer to these template activities.
 
@@ -163,15 +163,17 @@ A crop cycle will have agricultural and labor inputs, and will use tools. For ev
  - Scientific name
  - Attached document (such as crop specifications, such as variety details)
  - Image
- - Harvest objectives and average days to objective. Each crop can serve for different harvest purposes. Since yields are dependent on the harvest purpose, and the harvest purpose is a function of time, several harvest purposes must be defined. A default purpose should be "Final harvest", where the plant is completely harvested. Each harvest that happens before the final harvest can yield different varieties of products. This is easier understood with an example.  Basil seeds can serve for at least three harvest objectives:
+ - Harvest objectives and average days to objective. Each crop can serve for different harvest purposes. Since yields are dependent on the harvest purpose, and the harvest purpose is a function of time, several harvest purposes must be defined. A default purpose should be "Final harvest", where the plant is completely harvested. Each harvest, including the final harvest can yield different varieties of products (A tree can yield fruit and wood). This is easier understood with an example. Basil seeds can serve for at least three harvest objectives:
    - Microgreens:  From planting to Final harvest, 15 days. Average yield: 2 Oz. microgreen basil sprouts per 3 gm of seed.
    - Baby basil+big leaves:  From planting to first baby basil harvest, 20 days. Avg yield .04 Oz. baby basil leaves per plant(seed). To second harvest (pruning)  60 days  Avg yield 1 Oz. baby Basil leaves per plant(seed).  To (n < Final Harvest) harvest 90 days. Avg Yield 2 Oz. basil leaves per plant(seed) + 1 Oz. baby basil leaves per plant. To final harvest  120 days. Avg yield 1.5 Oz. per plant (seed). Notice that for the "complex" harvest objective, at 90 days we can harvest 2 Oz. large basil leaves per plant, and an additional 1 Oz. baby basil leaves per plant. Each harvest objective table shall have:
-Harvest objective for Baby basil+big leaves:
-Harvest_Number - Days Since Planting - Object_1 - Yield_1 - UOM/seed_1 - Object_2 - Yield_2 - UOM/seed_2 - IsFinalHarvest?
-Harvest 1      -        20            baby basil    .04       Oz.                                               NO
-Harvest 2      -        60            baby basil   1.0        Oz.                                               NO
-Harvest n      -        90            basil        2.0        Oz.        baby basil   2.0        Oz.            NO
-Harvest n+1    -        120           basil        1.5        Oz.                                               YES
+Harvest objective for Baby basil+big leaves
+separated by commas, first line is header, each additional line is data:
+
+Harvest_Number,Days Since Planting,Product_1,Yield_1,UOM/seed_1,Product_2,Yield_2,UOM/seed_2,IsFinalHarvest?
+Harvest 1,20,baby basil,.04,Oz.,,,,NO
+Harvest 2,60,baby basil,1.0,Oz.,,,,NO
+harvest n,,90,basil,2.0,Oz.,baby basil,2.0,Oz.,NO
+Harvest n+1,120,basil,1.5,Oz.,,,,YES
 
 This table is important, because when one is picking an activity from the Crop Cycle Activities, it shall be populated by the default activities, and THESE activities.  Perhaps even as a reminder.  Displaying these on gantt charts would be great.
 
@@ -195,29 +197,6 @@ A table where crop cycle templates can be saved, for referral in the future. Mai
   - Link to label  (website link, link to a file)  
   - Link to safety sheet
 
-
-
- 
-  - Crop related Task (employee should be related to time log & task).  This is really to help calculate the costs involved in growing that crop
-
-  - Harvest.  [the finished product].  This is when the final products go from “crop” warehouse to a storage “warehouse” waiting to be sold.
-    - Name (text)
-    - Date (date)
-    - Crop (lookup to crop).   
-    - Note that the harvest of a crop can be done over multiple days.  So it should be possible to have multiple “harvest record” for a specific crop.
-    - Start time
-    - End time
-    - Supervisor(s)
-    - Employee(s)
-    - Harvested products (child table)
-      - Name (lookup item)
-      - one harvest can lead to several type of products.  Example, we harvest oranges, and we get oranges Large, oranges Medium and oranges Small (each one are a different  item)
-      - Quantity
-      - UoM
-      - Comments (on the quality of the product harvested)
-    - Each harvest record will create inventory changes, from the "field" warehouse to the "storage warehouse".
-
-
 - Labour Master: All labour data and class of employee – permanent, temporary, casual etc.. The labour is estate specific and hence the master has to be estate specific. We cannot have a labour master for the company as a whole. (part of HR Module)
 
 - Staff Master: Similar to labour master
@@ -227,20 +206,11 @@ A table where crop cycle templates can be saved, for referral in the future. Mai
 - Allowances Master: Wages and salaries include various components of allowances which need to be flexible as they change from time to time, season to season etc..
 
 
-- Name (text)
-  - Variety (text)
-  - Field or block option (Select and lookup to field or block/name). If field is selected, all blocks associated with a field will be assigned this crop.
-  - Direct Seed or Transplant  (If direct seed, choose the warehouse where seeds and inputs are kept.  If transplanted, choose the originating block, field.)
-  - Date planted (Date) "Date_Px" (If being transplanted, select Planting date from the crop master record that originated the planting date.)
-  - Date Transplanted (Date) "Date_Tx" (Generates an inventory change from originating block warehouse to destination block warehouse)
-  - Date Harvested / Cut (date) "Date_Cx" (Generates an inventory change
-  
-  - Comments (text)
-
-
 ### 3. Activity Reporting
 
 - Time Logs (extending existing functionality - work done etc)
+- Crop Cycles in calendar (start to end date)
+- Crop Cycles in maps (with selector for crop cycles running right now, crop cycles to end before x date
 - Activity Master
 - Calculate Wages
 - All records tagged to a land asset
@@ -273,7 +243,6 @@ A table where crop cycle templates can be saved, for referral in the future. Mai
   - Drop down to select Crop, to select date, to select field
   - Cumulative values of Direct Costs Vs time (bar chart with different color for type of costs such as tasks, fertilizers, fungicide, adjuvants, Biological, etc.)
   - Drop down to select Crop, to select date, to select field
-
 
 ### 4. Weather Reporting
 
@@ -315,14 +284,16 @@ details of vehicle usage - kms run / day, fuel consumption, service records, maj
 - Calculators: labour required for a particular task, spraying calculators, fertiliser calculators
 
 #### Reports:
-- Crop report (shows activities, estimated harvest date calculated from selected crop, labor, inputs)
+- Crop cycle report in gantt format (shows activities, estimated harvest date calculated from selected crop, labor, inputs  similar to a video editing screen, with "layers"  representing the start and end of each activity)
+- Crop cycle overview in map (shows the polygon for the block or field area in such a way that one can select crop cycles active now, or crop cycles about to end in x days, or crop cycles about to begin in x days.  Another option would be to select week blocks in a slider and have it show in color coding which blocks or fields will be with a crop cycle beginning, crop cycle about to end, or no crop cycle.
+- Crop variety report (shows crops in map by variety)
 - Irrigation report
 - Work report: separate report for each work activity like plucking, spraying etc..
 - Rainfall and other weather data report
 - Labour attendance report
 - Harvesting Report
 
-### Map reports  (incomplete requirements)
+### Map reports details (incomplete requirements)
 
   - Show an aggregate of all fields and blocks created, displayed on a google map or similar, with a clickable layer that opens the related record, using these display options:
   - **Option 1.** Show one entire polygon representing the entire farm, sourced from Geographical polygon data at field or block level.
