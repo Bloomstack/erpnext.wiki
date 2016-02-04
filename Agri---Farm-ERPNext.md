@@ -95,8 +95,8 @@ A crop cycle is a combination of activities and inputs, that occurs in between t
  - Add activity (Select an activity to be added to the crop cycle)
  - End crop cycle date (Actually ends the cycle, using today's date by default, or allowing another date entry.
  - End method (Select wether you harvested or the crop failed)
-   - Harvest (Generates a transfer to a sale warehouse with all activity and input costs up to that date. Sets warehouse expiration date before total decay,  which is used to alert user of inventory pending for shipping)
-   - Crop failure (Generates a transfer to an "crop failure" expense account)
+   - Harvest (Generates a transfer to a sale warehouse. Sets warehouse expiration date before total decay,  which is used to alert user of inventory pending for shipping.)
+   - Crop failure (Generates a transfer to an "crop failure" expense account, where the inputs that were expensed during the cycle are transferred to.  Labor costs are estimated here too.)
 
 Once a crop cycle has been created, one can begin entering data activity according to sequences that pre-load with each cycle, or create activities manually.
 
@@ -106,12 +106,20 @@ Once a crop cycle has been created, one can begin entering data activity accordi
   2. Irrigation
   3. Transplanting
   4. Agrochemical application
-  5. Harvesting (obligatory to end the crop cycle) or
-  6. Crop failure (If not harvesting, crop failure will end the crop cycle and post a value to a specified account)
+  5. Harvesting
+  6. Final Harvesting (obligatory to end the crop cycle) or
+  7. Crop failure (If not harvesting, crop failure will end the crop cycle)
 
-### Activity creation Page
+A typical crop cycle would look like:
 
- - Agrochemical application
+  1. Planting  (obligatory, unless plants are transplanted, in which case, Transplanting is obligatory)
+  2. Irrigation
+  3. Transplanting
+  4. Agrochemical application
+  5. Harvesting
+  6. Final Harvesting (obligatory to end the crop cycle)
+  
+### Crop Cycle Activity
 **[it should be instead of the item {products} in manufacturing]**  ??
     - Name (auto)
     - Crop (lookup to crop cycle, where crop cycle shows breadcrumb location in farm Division>Field>Block)
@@ -119,13 +127,18 @@ Once a crop cycle has been created, one can begin entering data activity accordi
     - start time (hh:mm)
     - end time (hh:mm)
     - Type of application: foliar, drench, overhead irrigation (foliar + drench)
-    - Amount of water (Quantity + UoM)
-    - Products (table)
-      - drop-down menu: fertilisers, fungicide, insecticide, adjuvants, Biological products
-      - Product (lookup to agricultural products)
-      - Quantity (in term of UoM of item)
-    - Supervisor(s)
-    - Worker(s) (lookup to Employee(s) can be more than 1 person) (or relation to task)
+    - **LABOR**
+      - Select from Employees
+      - Add role for each from dropdown (Supervisor, field 1, field 2, field 3)
+      - Add main task for each from dropdown or new entry (Tractor driver, Harvester, Irrigator)
+    - **INPUTS**
+      - Select from categorized warehouse and add inputs:  Type, Quantity x UOM
+        - Example: Water, 20 x Liters, NPK Fertilizer 45 x Kilograms
+        - Warehouse categorized or filtered by inputs, fertilisers, fungicide, insecticide, adjuvants, Biological products
+      - Once created, it estimates labor cost and input cost, adding it to the tally that will be totalized at the end of the crop cycle to report on particular crop cycle costs. It removes inputs from the warehouse upon creation, and charges hours only to crop cycle.  Payroll is calculated from entry to exit time per day, at a determined rate.  
+    
+    
+  
     - can automatically create a time log for that crop task or for that application of products
     - each of this application should create a costs for the product used, like for manufacturing
     - each of these application should create an inventory change with the amount of product used
