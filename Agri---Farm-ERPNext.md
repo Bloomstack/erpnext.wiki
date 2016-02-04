@@ -83,17 +83,19 @@ A crop cycle is a combination of activities and inputs, that occurs in between t
 
 ### Crop Cycle creation page:
  - Location (Single or multiple blocks or fields)
+ - Crop (Select from a table of available crops)
+ - Harvest objective (Select from a predetermined list of crop harvest objectives, which will assign activities for harvesting as per the harvest objectives)
  - Beginning method (This is used to select a predetermined set of activities for each crop cycle, customizable by user)
-   - Planting (if selected, a planting date created, and a new planting activity opens with preloaded tasks and inputs, of course, customizable)
-   - Transplanting (if selected, a transplanting date is created, and user is prompted for input block or field for warehouse transfer. A new transplanting activity opens with preloaded tasks and inputs, of course, customizable)
- - Beginning date
- - Crop (Select from a table of available crops, which has an average days to harvest constant)
- - Estimated final harvest date (Depending on the days to final harvest, it estimates date end)
+   - Planting (if selected, a planting date is created, and a new planting activity opens with preloaded tasks and inputs, of course, customizable)
+   - Transplanting (if selected, a transplanting date is created, and user is prompted for input block or field for warehouse transfer. A new transplanting activity opens with preloaded tasks and inputs, of course, customizable) 
+ - Beginning date (defaults to today, but can be set to another date in the past or future)
+ - Estimated final harvest date (Depending on the harvest objectives, it estimates when the crop cycle ends)
  - % overrun per cycle (a factor that helps in adjusting each cycle's duration for a longer period) (can have limits set by administrator)
 
 ### Crop Cycle editing page:
+ - Can edit everything above, plus
  - Add activity (Select an activity to be added to the crop cycle)
- - Harvest (Generates a transfer to a sale warehouse. Sets warehouse expiration date before total decay of plant products.
+   - Harvest (Generates a transfer to a sale warehouse. Sets warehouse expiration date before total decay of plant products.
    - Select products harvested (Type, Quantity x UOM) Ideally, select from a table, or add on the go.
      - Each harvest can yield different products. For Basil, one can harvest Microgreens, Baby leaves, Large leaves
  leaves
@@ -111,31 +113,28 @@ Once a crop cycle has been created, one can begin entering data activity accordi
 ## Activities
 - Beginning on a specific date, and ending on a future date. Each crop is comprised of separate activities. At a minimum, each crop cycle needs to have these activities preset:
   1. Planting  (obligatory, unless plants are transplanted, in which case, Transplanting is obligatory)
-  2. Irrigation
-  3. Transplanting
-  4. Agrochemical application
-  5. Harvesting
-  6. Final Harvesting (obligatory to end the crop cycle) or
-  7. Crop failure (If not harvesting, crop failure will end the crop cycle)
+  2. Intermediate Harvests
+  3. Final Harvesting (obligatory to end the crop cycle)
 
 A typical crop cycle would look like:
 
   1. Planting  (obligatory, unless plants are transplanted, in which case, Transplanting is obligatory)
   2. Irrigation
   3. Transplanting
-  4. Agrochemical application
-  5. Harvesting
-  6. Final Harvesting (obligatory to end the crop cycle)
+  4. Irrigation 2
+  5. Agrochemical application
+  6. Harvesting
+  7. Final Harvesting (obligatory to end the crop cycle)
   
-### Crop Cycle Activity
+### Crop Cycle Activity (Any activity, including harvest)
 **[it should be instead of the item {products} in manufacturing]**  ??
    At a minimum, each crop cycle activity should have:
-    - Name (auto)
-    - Crop (lookup to crop cycle, where crop cycle shows breadcrumb location in farm Division>Field>Block)
-    - Date of activity (date)
-    - start time (hh:mm)
-    - end time (hh:mm)
-    - Type of application: foliar, drench, overhead irrigation (foliar + drench)
+    - Type of activity: insecticide application, irrigation, harvest, final harvest, planting, transplanting
+    - Crop (lookup to crop location, where crop cycle shows breadcrumb location in farm Division>Field>Block)
+    - Date and time of activity start (dd-mm-yyyy hh:mm)  UTC?
+    - Date and time of activity END (dd-mm-yyyy hh:mm)  UTC?
+    - notes or comments: details about the activity.
+    - attach images or documents for activity.
     - **LABOR**
       - Select from Employees
       - Add role for each from dropdown (Supervisor, field 1, field 2, field 3)
@@ -146,45 +145,41 @@ A typical crop cycle would look like:
         - Warehouse categorized or filtered by inputs, fertilisers, fungicide, insecticide, adjuvants, Biological products
       - Once created, it estimates labor cost and input cost, adding it to the tally that will be totalled at the end of the crop cycle to report on particular crop cycle costs. It removes inputs from the warehouse upon creation, and charges hours only to crop cycle.  Payroll is calculated from entry to exit time per day, at a determined rate.  
     
-    
-  
-    - can automatically create a time log for that crop task or for that application of products
-    - each of this application should create a costs for the product used, like for manufacturing
-    - each of these application should create an inventory change with the amount of product used
-
-
-
+    Each activity should be able to save a "template" activity, such that crop cycles can refer to these template activities.
 
 ## Inputs: 
 A crop cycle will have agricultural and labor inputs, and will use tools. For every Activity, inputs must be given to help in estimating the cost of the crop. As an example, one activity, planting, would involve at a minimum:
-  1. Agricultural Inputs  (to be selected from Ag warehouse, a warehouse whose items are
+  1. Agricultural Inputs  (to be selected from Ag warehouse, a warehouse whose items are objects from purchasing)
      1. Substrate
      2. Water
      3. Planting Trays
      4. Other Expendables (gloves, masks, etc.)
-  2. Tools 
+  2. Tools /Machinery (To be selected from Tools/Machinery warehouse, a warehouse whose items are objects that depreciate)
 
 # 4. Dependencies 
 
 ## Crop table
  - Name
  - Scientific name
- - Number of harvests (if only one harvest, this becomes the final harvest)
- - Average Days to first, second, ... final harvest (For n number of harvests, each n has how many days from planting, the final harvest sets number of total days from start to finish of plant)
  - Attached document (such as crop specifications, such as variety details)
  - Image
- - Harvest types
-  - A table where one can enter the harvest specifications coming from a particular crop.
-  - For example, green basil seeds serve as a base for:
+ - Harvest objectives and average days to objective. Each crop can serve for different harvest purposes. Since yields are dependent on the harvest purpose, and the harvest purpose is a function of time, several harvest purposes must be defined. A default purpose should be "Final harvest", where the plant is completely harvested. Each harvest that happens before the final harvest can yield different varieties of products. This is easier understood with an example.  Basil seeds can serve for at least three harvest objectives:
+   - Microgreens:  From planting to Final harvest, 15 days. Average yield: 2 Oz. microgreen basil sprouts per 3 gm of seed.
+   - Baby basil+big leaves:  From planting to first baby basil harvest, 20 days. Avg yield .04 Oz. baby basil leaves per plant(seed). To second harvest (pruning)  60 days  Avg yield 1 Oz. baby Basil leaves per plant(seed).  To (n < Final Harvest) harvest 90 days. Avg Yield 2 Oz. basil leaves per plant(seed) + 1 Oz. baby basil leaves per plant. To final harvest  120 days. Avg yield 1.5 Oz. per plant (seed). Notice that for the "complex" harvest objective, at 90 days we can harvest 2 Oz. large basil leaves per plant, and an additional 1 Oz. baby basil leaves per plant. Each harvest objective table shall have:
+Harvest objective for Baby basil+big leaves:
+Harvest_Number - Days Since Planting - Object_1 - Yield_1 - UOM/seed_1 - Object_2 - Yield_2 - UOM/seed_2 - IsFinalHarvest?
+Harvest 1      -        20            baby basil    .04       Oz.                                               NO
+Harvest 2      -        60            baby basil   1.0        Oz.                                               NO
+Harvest n      -        90            basil        2.0        Oz.        baby basil   2.0        Oz.            NO
+Harvest n+1    -        120           basil        1.5        Oz.                                               YES
 
-    - Microgreens 7 days old
-    - Microgreens 15 days old
-    - Baby Basil 30 days old
-    - Basil Prunings 50 days old
-    - Basil Prunings >60 days
-    - Basil with 2 inch stalks
-    - Basil with 1 inch stalks
-  - 
+This table is important, because when one is picking an activity from the Crop Cycle Activities, it shall be populated by the default activities, and THESE activities.  Perhaps even as a reminder.  Displaying these on gantt charts would be great.
+
+## Activity templates table
+A table where activity templates can be saved, for crop cycle referral in the future, as activities are created.
+
+## Crop cycle templates table
+A table where crop cycle templates can be saved, for referral in the future. Mainly storing the duration from start to finish, according to particular crop and crop objectives.
 
 ## Agricultural inputs
 **[just another kind of item of type “raw material”]**
@@ -200,18 +195,10 @@ A crop cycle will have agricultural and labor inputs, and will use tools. For ev
   - Link to label  (website link, link to a file)  
   - Link to safety sheet
 
+
+
  
   - Crop related Task (employee should be related to time log & task).  This is really to help calculate the costs involved in growing that crop
-    - Name
-    - Crop (lookup to Crop/name)
-    - Date
-    - Start time (hh:mm)
-    - End time (hh:mm)
-    - Supervisor (lookup to Employee)
-    - Worker(s) (lookup to Employee) can be more than one
-    - Description
-    - [each of these tasks should create a costs for that crop]
-    - [all tasks should related to employee not to users.  Most labor is not erp users.]
 
   - Harvest.  [the finished product].  This is when the final products go from “crop” warehouse to a storage “warehouse” waiting to be sold.
     - Name (text)
