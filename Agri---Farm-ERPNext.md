@@ -93,6 +93,14 @@ A crop cycle is a combination of activities and inputs, that occurs in between t
 
 ### Crop Cycle editing page:
  - Add activity (Select an activity to be added to the crop cycle)
+ - Harvest (Generates a transfer to a sale warehouse. Sets warehouse expiration date before total decay of plant products.
+   - Select products harvested (Type, Quantity x UOM) Ideally, select from a table, or add on the go.
+     - Each harvest can yield different products. For Basil, one can harvest Microgreens, Baby leaves, Large leaves
+ leaves
+
+ Lbs, Kgs, Units  x Quantity
+
+one harvest can lead to several type of products.  Example, we harvest oranges, and we get oranges Large, oranges Medium and oranges Small (each one are a different  item)
  - End crop cycle date (Actually ends the cycle, using today's date by default, or allowing another date entry.
  - End method (Select wether you harvested or the crop failed)
    - Harvest (Generates a transfer to a sale warehouse. Sets warehouse expiration date before total decay,  which is used to alert user of inventory pending for shipping.)
@@ -121,6 +129,7 @@ A typical crop cycle would look like:
   
 ### Crop Cycle Activity
 **[it should be instead of the item {products} in manufacturing]**  ??
+   At a minimum, each crop cycle activity should have:
     - Name (auto)
     - Crop (lookup to crop cycle, where crop cycle shows breadcrumb location in farm Division>Field>Block)
     - Date of activity (date)
@@ -135,7 +144,7 @@ A typical crop cycle would look like:
       - Select from categorized warehouse and add inputs:  Type, Quantity x UOM
         - Example: Water, 20 x Liters, NPK Fertilizer 45 x Kilograms
         - Warehouse categorized or filtered by inputs, fertilisers, fungicide, insecticide, adjuvants, Biological products
-      - Once created, it estimates labor cost and input cost, adding it to the tally that will be totalized at the end of the crop cycle to report on particular crop cycle costs. It removes inputs from the warehouse upon creation, and charges hours only to crop cycle.  Payroll is calculated from entry to exit time per day, at a determined rate.  
+      - Once created, it estimates labor cost and input cost, adding it to the tally that will be totalled at the end of the crop cycle to report on particular crop cycle costs. It removes inputs from the warehouse upon creation, and charges hours only to crop cycle.  Payroll is calculated from entry to exit time per day, at a determined rate.  
     
     
   
@@ -164,6 +173,18 @@ A crop cycle will have agricultural and labor inputs, and will use tools. For ev
  - Average Days to first, second, ... final harvest (For n number of harvests, each n has how many days from planting, the final harvest sets number of total days from start to finish of plant)
  - Attached document (such as crop specifications, such as variety details)
  - Image
+ - Harvest types
+  - A table where one can enter the harvest specifications coming from a particular crop.
+  - For example, green basil seeds serve as a base for:
+
+    - Microgreens 7 days old
+    - Microgreens 15 days old
+    - Baby Basil 30 days old
+    - Basil Prunings 50 days old
+    - Basil Prunings >60 days
+    - Basil with 2 inch stalks
+    - Basil with 1 inch stalks
+  - 
 
 ## Agricultural inputs
 **[just another kind of item of type “raw material”]**
