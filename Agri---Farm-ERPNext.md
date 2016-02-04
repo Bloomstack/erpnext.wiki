@@ -74,8 +74,8 @@ One would be able to refer to Atlantis Farm**>**Field A**>**Block 0103
 A crop cycle is a combination of activities and inputs, that occurs in between two dates. There can be many crop cycles on each block, but never overlapping on the same block. This can yield information on block availability for efficient use of agricultural real estate.
 
 ## Crops can be:
-    1. Perennial:  Planted once, harvested continuously (ex. Bananas, Rubber)
-    2. Period based:  Planted once, harvested once. They can be 
+1. Perennial:  Planted once, harvested continuously (ex. Bananas, Rubber)
+2. Period based:  Planted once, harvested once. They can be 
       * Long term  (2-3 years)
       * Short term (7 days)
     Regardless of the class of crop, both perennial and period based crops are "work in progress"  Where the manufacturing process begins on one date, and ends on another. In between, one can harvest several times, for those plants which are perennial,
