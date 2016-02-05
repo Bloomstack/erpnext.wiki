@@ -14,7 +14,7 @@ This document has the Blueprint or desired functions related to ERPNext and Agri
     1. Atlantis Farm (contains 2 fields)
       1. **Fields:** A, B
         1. Field A (contains 7 blocks)
-          1. **Blocks:**  0101, 0102, 0103, 0104; 0201, 0202, 0203
+          1. **Blocks:**  0100, 0101, 0102, 0103; 0201, 0202, 0203
         1. Field B (contains 3 blocks)
           1. **Blocks:** 0101, 0102; 0201
     1. Mulligan Farm (contains 3 fields)
