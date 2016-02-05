@@ -45,7 +45,7 @@ Go to your erpnext sites site_config.json
 
 Add the following two lines to your site_config.json
 
-    "ssl_certificate": "/etc/letsencrypt/live/example.com/fullchain.pem" ,
+    "ssl_certificate": "/etc/letsencrypt/live/example.com/fullchain.pem",
     "ssl_certificate_key": "/etc/letsencrypt/live/example.com/privkey.pem"
 
 
