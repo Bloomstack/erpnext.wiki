@@ -254,6 +254,7 @@ Unit of measure to be flexible. Eg. we measure rain in one place in cents and in
 - Planning (fertlizer etc) - BOM? should be fine
   - BOM should have a date on each item added.
 - Harvesting (Stock Entry) some crops are harvested and sold immediately. eg. tea leaves, fruits etc. how do we handle the same?
+- Plant nursery barcode labels for pots
 - All records tagged to a land asset so that reports can be made
 
 ### 6. Checklists
