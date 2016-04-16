@@ -16,10 +16,11 @@ tar xvf [FILES BACKUP.tar]
 ### Version 5/6 (Frappe Bench)
 
 * Go to the `frappe-bench` folder
-* Run the following `frappe` commands (to restore db and run latest)
+* Run the following `bench` commands (to restore db and run latest)
 * Note: You can also restore using `mysql`
 ```
 bench --site [sitename] --force restore /path/to/SQLFILE
+bench --site [sitename] remove-from-installed-apps frappe_subscription
 bench --site [sitename] migrate
 ```
 
@@ -34,9 +35,8 @@ cp /tmp/[FILES BACKUP EXTRACTED FOLDER/---/public/files/*] [BENCH]/sites/[SITENA
 * Run the following `frappe` commands (to restore db and run latest)
 * Note: You can also restore using `mysql`
 ```
-bench restore [sitename] SQLFILE
-bench --site [sitename] remove-from-installed-apps frappe_subscription
-bench --site [sitename] migrate
+bench frappe --restore DBNAME SQLFILE
+bench frappe [SITENAME] --latest
 ```
 
 * Restore Files
