@@ -34,8 +34,9 @@ cp /tmp/[FILES BACKUP EXTRACTED FOLDER/---/public/files/*] [BENCH]/sites/[SITENA
 * Run the following `frappe` commands (to restore db and run latest)
 * Note: You can also restore using `mysql`
 ```
-bench frappe --restore DBNAME SQLFILE
-bench frappe [SITENAME] --latest
+bench restore [sitename] SQLFILE
+bench --site [sitename] remove-from-installed-apps frappe_subscription
+bench --site [sitename] migrate
 ```
 
 * Restore Files
