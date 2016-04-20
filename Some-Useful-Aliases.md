@@ -1,35 +1,49 @@
-#### Add these to your ~/.bashrc file (or ~/.profile for MacOSX users)
+startdev() {
+	mysql.server start
+}
 
-```
-# mysql alias
-alias msq='mysql -u root -pPASSWORD'
+stopdev() {
+	mysql.server stop
+}
 
-# useful utils aliases
-alias grpy='grep -RHn --include=*.py --color'
-alias grjs='grep -RHn --include=*.js --color'
-alias grtxt='grep -RHn --include=*.txt --color'
-alias grall='grep -RHn --include=*.js --include=*.py --include=*.txt --include=*.html --include=*.css --color'
-
-alias gs='git status'
-alias gb='git branch'
-alias gc='git commit'
-alias gp='git push'
-alias gpl='git pull'
-alias ga='git add'
-alias gm='git merge'
-alias gco='git checkout'
-alias gd="git diff"
-alias gdc="git diff --cached"
+# git
+alias gs="git status -s"
+alias ga="git add"
 alias gap="git add -p"
+alias gc="git commit"
+alias gpl="git pull --rebase upstream HEAD"
+alias gdw="git diff --word-diff"
+alias gdc="git diff --cached"
+alias gdcw="git diff --cached --word-diff"
 
-alias wgs='./lib/wnf.py --git status'
-alias wgb='./lib/wnf.py --git branch'
-alias wgd="./lib/wnf.py --git diff"
-alias wgdc="./lib/wnf.py --git 'diff --cached'"
-alias wgap="./lib/wnf.py --git 'add -p'"
-alias wnf='./lib/wnf.py'
+# github
+alias pullhub="hub pull-request -b frappe:develop -h [username]:\$(current_branch)"
 
-export LC_CTYPE="en_US.utf8"
-export LANG="en_US.utf8"
-export PYTHONIOENCODING="utf-8"
-```
+pullreq() {
+	# pull request to frappe organization to a particular branch instead of develop
+	hub pull-request -b frappe:$1 -h [username]:$(current_branch)
+}
+
+alias pushme="git push origin HEAD"
+alias pushup="git push upstream HEAD"
+alias pullup="git pull --rebase upstream HEAD"
+alias uc="uncommitted ."
+
+# Remove all pyc files in directory
+alias rmpyc='find . -name "*.pyc" -exec rm -rf {} \;'
+
+# Starts a SMTP server
+alias smtpd="sudo python -m smtpd -n -c DebuggingServer localhost:25"
+
+
+benchstatus() {
+	ls -1 | xargs -n1 -I{app} sh -c 'cd {app} && echo "-----" && echo {app} && echo "-----" && git status -s && cd ..'
+}
+
+# Disables command history between tabs
+unsetopt share_history
+
+# simple python server
+serve() {
+	python -m SimpleHTTPServer $1
+}
