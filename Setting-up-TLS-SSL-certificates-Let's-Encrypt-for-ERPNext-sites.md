@@ -1,1 +1,0 @@
-Moved to [https://github.com/frappe/bench/wiki/Setting-up-TLS-SSL-certificates-Let's-Encrypt-for-Bench-sites](https://github.com/frappe/bench/wiki/Setting-up-TLS-SSL-certificates-Let's-Encrypt-for-Bench-sites)
