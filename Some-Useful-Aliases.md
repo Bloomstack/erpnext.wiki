@@ -1,3 +1,4 @@
+```
 startdev() {
 	mysql.server start
 }
@@ -47,3 +48,4 @@ unsetopt share_history
 serve() {
 	python -m SimpleHTTPServer $1
 }
+```
