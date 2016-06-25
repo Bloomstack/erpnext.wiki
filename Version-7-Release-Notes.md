@@ -41,6 +41,7 @@
 
 ### Minor
 
+- Selling Price calculation based on Margin defined in the Pricing Rule
 - Document flow-chart on Sales / Purchase Transactions
 - Domain specific desktop views on startup
 - Removed Is Sales Item, Is Purchase Item, Is Manufacturing Item checks
@@ -64,6 +65,8 @@
 ### Celery to RQ
 
 ### Quick Entry
+
+### Razorpay Integration
 
 ### Passwords
 
@@ -97,4 +100,3 @@
 - test chat
 - test Collaborative PM
 - test cart
-
