@@ -1,3 +1,5 @@
+_Note: This post applies to an older version of ERPNext_
+
 ## Version 4
 
 Use [Frappe Bench](https://github.com/frappe/frappe-bench)
