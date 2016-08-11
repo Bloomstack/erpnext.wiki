@@ -1,7 +1,7 @@
 #### Wiki Navigation
 
-[Home](Home)
-[Pages](https://github.com/frappe/erpnext/wiki/_pages)
+* [Home](Home)
+* [Pages](https://github.com/frappe/erpnext/wiki/_pages)
 
 #### Installation Guides
 
@@ -44,9 +44,10 @@
 * [Setting up TLS SSL certificates Let's Encrypt for ERPNext sites](Setting up TLS SSL certificates Let's Encrypt for ERPNext sites)
 * [Ubuntu HA Cluster with lsyncd, remote MariaDB, Apache Reverse Proxy Setup Guide](Ubuntu HA Cluster with lsyncd, remote MariaDB, Apache Reverse Proxy Setup Guide)
 * [Updating ERPNext Instance](Updating ERPNext Instance)
+
 #### Blueprints
 
-[Agri Farm ERPNext](Agri Farm ERPNext)
+* [Agri Farm ERPNext](Agri Farm ERPNext)
 
 
 
