@@ -1,3 +1,6 @@
+###ERPNext Community Wiki
+![](https://erpnext.com/assets/frappe_theme/img/erp-icon.svg)
+
 #### External Links
 * [ERPNext Homepage](https://www.erpnext.com/)
 * [Frappe Wiki](https://github.com/frappe/frappe/wiki)
