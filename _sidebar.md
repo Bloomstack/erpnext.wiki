@@ -1,6 +1,54 @@
+[Home](Home)
+<br>
+#### Installation Guides
+
+- [Install ERPNext on Debian based systems](Install ERPNext on Debian based systems)
+- [Install ERPNext on RedHat based systems](Install ERPNext on RedHat based systems)
+
 #### Release Notes
+
 [V7 Release Notes](https://github.com/frappe/erpnext/wiki/Version-7-Release-Notes)<br>
 [V5 Release Notes](https://github.com/frappe/erpnext/wiki/Version-5-Release-Notes)<br>
 <br>
+
+#### Information Pages
+
+[Country wise Chart of Accounts](Country wise Chart of Accounts)
+[Developer Docs](Developer Docs)
+
 #### Legacy Print Formats
+
 [Legacy Print Formats (Category)](Legacy Print Formats (Category))
+<br>
+
+#### Legacy Information Pages
+
+[WSGI Production Deployment](WSGI Production Deployment)
+[Version 4 Permission Use Cases](Version 4 Permission Use Cases)
+[Adding Custom Form to Website](Adding Custom Form to Website)
+[Apache HTTP Settings for Mac OS](Apache HTTP Settings for Mac OS)
+[ERPNext Upgrade to Version 5](ERPNext Upgrade to Version 5)
+[Feature Suggestions](Feature Suggestions)
+[How to Install ERPNext Version 3](How to Install ERPNext Version 3)
+
+#### Blueprints
+
+[Agri Farm ERPNext](Agri Farm ERPNext)
+
+
+[Future Development: Tracking Productivity](Future Development: Tracking Productivity)
+
+[Improve Precision of Stock Valuation](Improve Precision of Stock Valuation)
+
+[Integrating Emails in ERPNext](Integrating Emails in ERPNext)
+[Migrating your erpnext instance to wsgi](Migrating your erpnext instance to wsgi)
+[MySQL configuration file](MySQL configuration file)
+[Restoring From ERPNext Backup](Restoring From ERPNext Backup)
+[Setting up Backup Manager](Setting up Backup Manager)
+[Setting up TLS SSL certificates Let's Encrypt for ERPNext sites](Setting up TLS SSL certificates Let's Encrypt for ERPNext sites)
+[Some Useful Aliases](Some Useful Aliases)
+
+[Test Checklists](Test Checklists)
+[Ubuntu HA Cluster with lsyncd, remote MariaDB, Apache Reverse Proxy Setup Guide](Ubuntu HA Cluster with lsyncd, remote MariaDB, Apache Reverse Proxy Setup Guide)
+[Updating ERPNext Instance](Updating ERPNext Instance)
+
