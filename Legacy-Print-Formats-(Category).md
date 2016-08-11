@@ -27,3 +27,8 @@
 - [Purchase Order Classic](Purchase Order Classic - Legacy Print Format)
 - [Purchase Order Modern](Purchase Order Modern - Legacy Print Format)
 - [Purchase Order Spartan](Purchase Order Spartan - Legacy Print Format)
+
+#### Other
+
+-[Standard Print Header Code](Standard Print Header Code)
+-[Standard With Columns Print Format](Standard With Columns Print Format)
