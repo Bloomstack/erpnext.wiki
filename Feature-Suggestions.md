@@ -1,3 +1,6 @@
+_Note: This is an archived post.  To make a feature request, please go to the [Enhancement](https://discuss.erpnext.com/c/enhancement)  category on the ERPNext forums and make a new thread._<br>
+***
+
 Features Suggestions and Comments.
 
 **Note:** Please update feature request in the correct section so that its easier to link requests to one another.
