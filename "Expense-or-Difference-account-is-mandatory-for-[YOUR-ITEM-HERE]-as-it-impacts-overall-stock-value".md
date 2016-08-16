@@ -13,8 +13,8 @@ Please follow the following steps to rectify the problem:
 
 ***
 ####ERPNext Forum Links
-https://discuss.erpnext.com/t/help-in-preparing-delivery-note/14179
-https://discuss.erpnext.com/t/solved-expense-or-difference-account-is-mandatory/1048
-https://discuss.erpnext.com/t/solved-unable-to-create-pos-purchase-expense-or-difference-account-is-mandatory/11372
-https://discuss.erpnext.com/t/solved-expense-or-difference-account-is-mandatory-for-item/7703
-https://discuss.erpnext.com/t/solved-problem-in-stock-delivery-note-when-pressing-submit-botton/6395
+* https://discuss.erpnext.com/t/help-in-preparing-delivery-note/14179
+* https://discuss.erpnext.com/t/solved-expense-or-difference-account-is-mandatory/1048
+* https://discuss.erpnext.com/t/solved-unable-to-create-pos-purchase-expense-or-difference-account-is-mandatory/11372
+* https://discuss.erpnext.com/t/solved-expense-or-difference-account-is-mandatory-for-item/7703
+* https://discuss.erpnext.com/t/solved-problem-in-stock-delivery-note-when-pressing-submit-botton/6395
