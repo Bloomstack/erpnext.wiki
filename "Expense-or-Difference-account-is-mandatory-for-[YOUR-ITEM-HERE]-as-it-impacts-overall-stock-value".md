@@ -1,10 +1,13 @@
-If you receive the error:
+### Summary of error
+When saving a Delivery Note, the following error occurs:
 
 ```
 "Expense or Difference account is mandatory for [YOUR ITEM HERE] as it impacts
 overall stock value"
 ```
-Please follow the following steps to rectify the problem:
+
+***
+### Steps to rectify
 
 1. Open the item detail for the item
 2. Scroll to the 'Warehouse and Reference' section
