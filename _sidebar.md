@@ -60,6 +60,10 @@
 
 * [Agri Farm ERPNext](Agri Farm ERPNext)
 
+#### Troubleshooting Guides
+* [Troubleshooting Guide Template](Troubleshooting Guide Template)
+* ["Expense or Difference account is mandatory for [YOUR ITEM HERE] as it impacts overall stock value"]("Expense or Difference account is mandatory for [YOUR ITEM HERE] as it impacts overall stock value")
+
 
 
 
