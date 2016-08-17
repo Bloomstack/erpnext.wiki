@@ -57,3 +57,28 @@ This script takes attachments identified in specific custom fields of an Item do
                         count = count + 1
                         save_url(attach, document["doctype"], document["name"], "Home/Attachments")
         frappe.msgprint("Attached {0} files".format(count))
+
+###Manual Dropbox Backup
+Add this to Setup > Custom Script > New  
+Doctype : Dropbox Backup  
+Script :
+```
+frappe.ui.form.on("Dropbox Backup", "refresh", function(frm){
+	if(frm.doc.send_backups_to_dropbox){
+		frm.add_custom_button(__("Take Backup"), function() {
+			frappe.call({
+				method: "frappe.integrations.doctype.dropbox_backup.dropbox_backup.take_backups_dropbox",
+				freeze: true,
+				freeze_message: __("Taking backup"),
+				callback: function(r){
+					if(!r.exc) {
+						frappe.msgprint(__("Backup taken successfully"));
+					} else {
+						frappe.msgprint(__("Error while taking backup. <br /> " + r.exc));
+					}
+				}
+			});
+		})	
+	}
+});
+```
