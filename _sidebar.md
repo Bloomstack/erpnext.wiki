@@ -31,6 +31,7 @@
 * [Developer Docs](Developer Docs)
 * [Some Useful Aliases](Some Useful Aliases)
 * [Test Checklists](Test Checklists)
+* [Community Developed Custom Scripts](Community Developed Custom Scripts)
 
 #### Legacy Print Formats
 
@@ -63,7 +64,7 @@
 #### Troubleshooting Guides
 * [Troubleshooting Guide Template](Troubleshooting Guide Template)
 * ["Expense or Difference account is mandatory for [YOUR ITEM HERE] as it impacts overall stock value"]("Expense or Difference account is mandatory for [YOUR ITEM HERE] as it impacts overall stock value")
-* [Community Developed Custom Scripts](Community Developed Custom Scripts)
+
 
 
 
