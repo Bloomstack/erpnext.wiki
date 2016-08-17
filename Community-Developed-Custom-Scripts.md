@@ -58,6 +58,7 @@ This script takes attachments identified in specific custom fields of an Item do
                         save_url(attach, document["doctype"], document["name"], "Home/Attachments")
         frappe.msgprint("Attached {0} files".format(count))
 
+***
 ###Manual Dropbox Backup
 Add this to Setup > Custom Script > New  
 Doctype : Dropbox Backup  
@@ -83,6 +84,7 @@ frappe.ui.form.on("Dropbox Backup", "refresh", function(frm){
 });
 ```
 
+***
 ### Fetch child table
 
 The following fetches all entries in a child table from another document.
