@@ -1,54 +1,61 @@
-### New POS
-
+#### New POS
 - Offline
-- Multiple Payment Methods
-- Standard documents cannot be edited as POS
+- Multiple Payment Modes
+- Standard documents cannot be edited in POS view
 
-### Request for Quotation
+#### Payment Entry
+- Dedicated form for managing Payments
+- Designed for normal users who do not have accounting background
 
-### Fixed Asset Depreciation
+#### Request for Quotation
+- Updated workflow: Material Request -> **Request for Quotation** -> Supplier Quotation -> Purchase Order
 
-### Navigation -> Item, Customer, Supplier, Employee
+#### Fixed Asset Management
+- Manage fixed asset records and their depreciation
 
+#### Improved Navigation
 - Heatmaps
-- Transaction view on Masters
+- Centralized navigation from Masters like Item, Customer, Supplier, Employee etc.
 
-### Graphs in Reports
+#### Timesheets
+- New grid
+- Multiple time logs in one timesheets
+- Linked to Payroll and Billing
 
-### Timesheets
+#### Graphs in Reports
+- Added graphs in some important reports like Balance Sheet, Accounts Receivable etc.
 
-- Now grid
-- Linked to Payroll
+#### Sub-warehouse
+- Tree view for Warehouse
 
-### Sub-warehouse
-
-- Warehouse as tree
-
-### New Portal Design
-
+#### New Portal Design
 - New Homepage Design
 - Sidebar in Portal View
 - New Cart View
 
-### Collaborative Project Management
-
-- Add users
+#### Collaborative Project Management
 - Web View
-- Add / edit issues
-- View Timesheets
+- Customers/Suppliers can add/edit issues and view timesheets
 
-### Check Printing Format
+#### Budget
+- Dedicated budget form
+- Budget can be assigned against Cost Center Group
 
-### Minor
+#### Check Printing Format
+- Ability to customize Cheque Printing Format for any bank
+
+#### Schools application is now part of ERPNext
+
+#### Minor
 
 - Selling Price calculation based on Margin defined in the Pricing Rule
 - Document flow-chart on Sales / Purchase Transactions
-- Domain specific desktop views on startup
-- Removed Is Sales Item, Is Purchase Item, Is Manufacturing Item checks
-- Add opening Stock and Rate in new Item
-- Cash Invoices in Purchase
-- Show Products as List on Website
-- Features Setup is gone. Settings moved to individual module setup views
+- Domain specific desktop views
+- Add opening Stock and Rate while creating a new Item
+- Book payments and update stock directly from Purchase Invoice
+- List view for Products on Website
+- Features Setup is deprecated, settings moved to individual module setup views
+- Added Safety Stock to Item Master
 
 ---
 
