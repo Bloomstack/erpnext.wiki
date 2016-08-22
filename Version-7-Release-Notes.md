@@ -61,35 +61,31 @@
 
 ## Frappe
 
-### UI
-
+#### UI
 - Editable Grids
 - Image Field in DocType, form and list
 - Dashboard, Heatmap, Graphs on Form View
 - Document Flow in forms
 - List views: remembers user settings
 
-### Celery to RQ
+#### Celery to RQ
 
-### Quick Entry
+#### Quick Entry
 
-### Razorpay Integration
+#### Razorpay Integration
 
-### Passwords
+#### Passwords
 
-### Portals
-
+#### Portals
 - Statics (`www` folder): directly served from templates
 - New Routing
 - Web Forms
 
-### Limits
-
+#### Limits
 - Expiry, space etc
 - Usage Info Page
 
-### Minor
-
+#### Minor
 - **Rename:** Bulk Email is now Email Queue
 - `frappe.require` is async
 - `flot.js` replaced by `c3.js`
