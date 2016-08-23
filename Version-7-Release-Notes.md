@@ -97,9 +97,3 @@
 - Cleanup UI for chat
 - New default user icons (based on initials)
 - Multiple assign (add a document to multiple users)
-
-### To Do
-
-- test chat
-- test Collaborative PM
-- test cart
