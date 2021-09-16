@@ -1,10 +1,10 @@
-Fixes are small changes, but they also require better description. This template is recommended while raising Pull requests.
+Fixes are small changes, but they also require better description. This template is recommended while writing pull request descriptions.
 
 <hr>
  
 TODO:
 - [x] Fixes
-- [x] Patches(If requires)
+- [x] Patches(If required)
 - [ ] Test Cases(If required)
 
 <h3>Traceback/Bug Report</h3> 
