@@ -12,7 +12,7 @@ This is one line explanation for my bug report.
 
 Ex: On clicking the Select All, it selects only half of all items.
 
-> Put traceback, screenshot, or Explain the unexpected behavior. The status of the default Project will fetch from the Projects table.
+> Put traceback, screenshot, or Explain the unexpected behavior.
 
 <h3>Steps to replicate</h3>
 
