@@ -1,5 +1,3 @@
-
-# Guidelines for writing better pull request descriptions for features.
 As we know the description written for the pull request is all you have got to explain. It also helps the reviewer while reviewing your Pull Request. Writing a better description may take time but it is essential. This is the template recommended to follow.
 
 <hr>
