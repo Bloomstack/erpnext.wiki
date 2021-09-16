@@ -5,6 +5,7 @@
 
 #### Guidelines
 * [Writing better Pull request description - 1](https://github.com/Bloomstack/erpnext/wiki/Guidelines-for-writing-better-pull-request-description-for-features.)
+* [Writing better Pull request description - 1](https://github.com/Bloomstack/erpnext/wiki/Guidelines-for-writing-better-pull-request-description-for-fixes.)
 
 #### Community
 * [ERPNext Forum](https://discuss.erpnext.com/c/community)
