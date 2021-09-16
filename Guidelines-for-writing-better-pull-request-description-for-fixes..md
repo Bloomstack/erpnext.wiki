@@ -24,7 +24,7 @@ Ex: On clicking the Select All, it selects only half of all items.
 <h3>Expected Behaviour/Fixes</h3>
 This is the behaviour after fixes.
 
-Ex: This pull request ensures that on clicking the Select all button, it will select all.
+Ex: This pull request ensures that on clicking the Select all button, it will select all items.
 
 <hr>
 
