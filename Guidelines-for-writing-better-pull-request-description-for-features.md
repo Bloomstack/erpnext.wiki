@@ -70,7 +70,7 @@ This is one line introduction (If required).
 Example:
 - User having **Interviewer Role** will only be able to submit **Interview Round, Interview, and Interview Feedback**.
 
-> Most of the time, some invalid validation is missed by the reviewer maybe. List all the validations done apart from the Standard one.
+> Most of the time, some invalid validation is missed by the reviewer. List all the validations done apart from the Standard one.
 
 <hr>
 
