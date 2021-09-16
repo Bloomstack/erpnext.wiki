@@ -12,7 +12,7 @@ This is one line explanation for my bug report.
 
 Ex: On clicking the Select All, it selects only half of all items.
 
-> Put traceback, screenshot, or Explain the unexpected behavior.
+> Put traceback, screenshot, or explain the unexpected behavior.
 
 <h3>Steps to replicate</h3>
 
