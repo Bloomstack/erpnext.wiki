@@ -15,7 +15,7 @@
 * [Pages](https://github.com/frappe/erpnext/wiki/_pages)
 
 #### Guidelines
-* [Writing better Pull request Description - 1](https://github.com/Bloomstack/erpnext/wiki/Guidelines-for-writing-better-pull-request-description-for-features.)
+* [Writing better Pull request description - 1](https://github.com/Bloomstack/erpnext/wiki/Guidelines-for-writing-better-pull-request-description-for-features.)
 
 #### Installation Guides
 
